@@ -38,7 +38,8 @@ def post_webhook(url: str, payload: dict) -> None:
         method="POST",
     )
     try:
-        urllib.request.urlopen(req, timeout=8)
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            resp.read()
     except Exception:
         return
 

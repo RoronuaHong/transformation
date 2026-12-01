@@ -1632,27 +1632,33 @@ def _score(q_tokens, m):
     # 画面 OCR 文本:独立低权重通道(见 _OCR_FIELD_WEIGHT)。
     # 权重走 _sc_tok_w:bigram 全权、单字剔除(sidecar 大段自由文本里单字重叠是纯噪声)
     q_bigram = sum(1 for t in q_tokens if t.startswith("b:"))
-    ot = _tokens(_ocr_text(m.get("id", "")))
+    # 每个 sidecar 只读一次到局部变量:原先 _tokens() 与 _score_sidecar_channel()
+    # 各读一遍文件,大批量检索时重复 I/O 翻倍。
+    ocr_text = _ocr_text(m.get("id", ""))
+    ot = _tokens(ocr_text)
     if ot:
-        s = _score_sidecar_channel(q_tokens, _ocr_text(m.get("id", "")), q_bigram)
+        s = _score_sidecar_channel(q_tokens, ocr_text, q_bigram)
         if s:
             sc += _OCR_FIELD_WEIGHT * s
     # 画面描述(VLM 生成):独立低权重通道(见 _VISUAL_FIELD_WEIGHT),与 OCR 同构
-    vt = _tokens(_visual_text(m.get("id", "")))
+    visual_text = _visual_text(m.get("id", ""))
+    vt = _tokens(visual_text)
     if vt:
-        s = _score_sidecar_channel(q_tokens, _visual_text(m.get("id", "")), q_bigram)
+        s = _score_sidecar_channel(q_tokens, visual_text, q_bigram)
         if s:
             sc += _VISUAL_FIELD_WEIGHT * s
     # 转写(同 job 字幕挂到视频/音轨):与 OCR 同权重。不写 description。
-    at = _tokens(_asr_text(m.get("id", "")))
+    asr_text = _asr_text(m.get("id", ""))
+    at = _tokens(asr_text)
     if at:
-        s = _score_sidecar_channel(q_tokens, _asr_text(m.get("id", "")), q_bigram)
+        s = _score_sidecar_channel(q_tokens, asr_text, q_bigram)
         if s:
             sc += _ASR_FIELD_WEIGHT * s
     # 受控词表自动标签(SigLIP2 zero-shot):独立低权重通道,与 OCR/visual 同构。
-    gt = _tokens(_autotags_text(m.get("id", "")))
+    autotags_text = _autotags_text(m.get("id", ""))
+    gt = _tokens(autotags_text)
     if gt:
-        s = _score_sidecar_channel(q_tokens, _autotags_text(m.get("id", "")), q_bigram)
+        s = _score_sidecar_channel(q_tokens, autotags_text, q_bigram)
         if s:
             sc += _AUTOTAG_FIELD_WEIGHT * s
     return sc
@@ -2233,10 +2239,6 @@ def _mark_hit(q, m):
             m["hit_end"] = b
         return m
     return m
-
-
-def _has_cjk(s):
-    return bool(re.search(r'[\u4e00-\u9fff\u3400-\u4dbf]', s or ""))
 
 
 _TRANSLATE_CACHE = {"model": None, "probed": False}
@@ -3542,7 +3544,7 @@ QUERY_SYNONYMS = {
     "实例": ["instance"],
     "源文件": ["src", "source"],
     "调试": ["debug", "probe"],
-    "画质": ["quality"],
+    "画质": ["quality", "cmp", "compare"],              # 画质对比 → 前后对比图
     "结果": ["out", "final"],
     # ↓ 2026-09-26 按语料高频 token 挖掘补充(数据驱动,只收语料里真实存在的词)
     "b站": ["bilibili"],
@@ -3587,7 +3589,6 @@ QUERY_SYNONYMS = {
     "放大": ["upscale", "esrgan", "deblur"],            # esrgan x4 upscale → 去模糊成品
     "动漫": ["anime", "cartoon", "deblur", "old_sttn"], # 老动画太糊了 → deblur/STTN
     "动画": ["anime", "cartoon", "deblur", "old_sttn"],
-    "画质": ["quality", "cmp", "compare"],              # 画质对比 → 前后对比图
     "提升": ["upscale", "enhance", "deblur"],          # turn low-res into watchable / 提升至4K
     "低分辨率": ["lowres", "deblur", "upscale"],        # low res
     "低清": ["lowres", "deblur", "upscale"],
@@ -4650,6 +4651,12 @@ def ingest_external(src, source="", tags="", description="", kind=None):
 def scan_materials():
     """重新扫描 materials/ 全树,补录索引中缺失的文件(基于 sha256 id)。"""
     results = []
+    # 一次性读入已有 id 集合:避免每个文件都新建/关闭 SQLite 连接(大目录 O(N) 连接开销)
+    con = _con()
+    try:
+        existing_ids = {r[0] for r in con.execute("SELECT id FROM materials")}
+    finally:
+        con.close()
     for kind in list(KINDS) + ["other"]:
         d = os.path.join(MATERIALS, kind)
         if not os.path.isdir(d):
@@ -4659,10 +4666,7 @@ def scan_materials():
             if os.path.isfile(p):
                 sha = compute_sha256(p)
                 mid = sha[:12]
-                con = _con()
-                ex = con.execute("SELECT id FROM materials WHERE id=?", (mid,)).fetchone()
-                con.close()
-                if not ex:
+                if mid not in existing_ids:
                     add_material(
                         id=mid, kind=kind, ext=os.path.splitext(f)[1].lower(), name=f,
                         rel_path=os.path.relpath(p, HUB), size=os.path.getsize(p), sha256=sha,
@@ -4671,6 +4675,7 @@ def scan_materials():
                     )
                     normalize_name(mid)      # 入库即规范化显示名
                     results.append(mid)
+                    existing_ids.add(mid)     # 同一次扫描内避免重复处理
     return results
 
 

@@ -222,6 +222,8 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
   const [modelName, setModelName] = useState("");
   const [turns, setTurns] = useState<Turn[]>([]);
   const [pending, setPending] = useState<Attachment[]>([]);
+  /** 已创建 blob URL 的真源：只在真正删除/清空/卸载时 revoke，追加附件不撤销仍在用的预览。 */
+  const previewUrlsRef = useRef<Set<string>>(new Set());
   const [activeTaskId, setActiveTaskId] = useState<string | null>(null);
   const [threadId, setThreadId] = useState<string | null>(null);
   const [threads, setThreads] = useState<ThreadSummary[]>([]);
@@ -299,14 +301,21 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
     [refreshThreads],
   );
 
+  const clearSaveTimer = useCallback(() => {
+    if (saveTimer.current) clearTimeout(saveTimer.current);
+    saveTimer.current = null;
+  }, []);
+
   const scheduleSave = useCallback(
     (nextTurns: Turn[]) => {
-      if (saveTimer.current) clearTimeout(saveTimer.current);
+      clearSaveTimer();
+      const threadId = threadIdRef.current;
       saveTimer.current = setTimeout(() => {
-        void persistThread(nextTurns, threadIdRef.current);
+        saveTimer.current = null;
+        void persistThread(nextTurns, threadId);
       }, 400);
     },
-    [persistThread],
+    [clearSaveTimer, persistThread],
   );
 
   useEffect(() => {
@@ -352,14 +361,21 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
     requestAnimationFrame(() => taRef.current?.focus());
   }, []);
 
+  // 只在组件卸载时统一清理；pending 变化时不再撤销仍在显示的预览 URL。
   useEffect(() => {
+    const previewUrls = previewUrlsRef.current;
     return () => {
-      if (saveTimer.current) clearTimeout(saveTimer.current);
-      for (const a of pending) {
-        if (a.previewUrl) URL.revokeObjectURL(a.previewUrl);
-      }
+      clearSaveTimer();
+      for (const url of previewUrls) URL.revokeObjectURL(url);
+      previewUrls.clear();
     };
-  }, [pending]);
+  }, [clearSaveTimer]);
+
+  const revokePreview = useCallback((url?: string) => {
+    if (!url) return;
+    URL.revokeObjectURL(url);
+    previewUrlsRef.current.delete(url);
+  }, []);
 
   const scrollBottom = useCallback(() => {
     requestAnimationFrame(() =>
@@ -395,7 +411,7 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
 
   const clearChat = useCallback(() => {
     if (busy) void stopTask();
-    if (saveTimer.current) clearTimeout(saveTimer.current);
+    clearSaveTimer();
     setTurns([]);
     turnsRef.current = [];
     setThreadId(null);
@@ -403,14 +419,15 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
     setActiveTaskId(null);
     setInput("");
     setPending((prev) => {
-      for (const a of prev) if (a.previewUrl) URL.revokeObjectURL(a.previewUrl);
+      for (const a of prev) revokePreview(a.previewUrl);
       return [];
     });
-  }, [busy, stopTask]);
+  }, [busy, stopTask, revokePreview, clearSaveTimer]);
 
   const openThread = useCallback(
     async (id: string) => {
       if (busy) return;
+      clearSaveTimer();
       try {
         const data = await hubFetch<{
           thread_id?: string;
@@ -426,6 +443,10 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
             previewUrl: undefined,
           })),
         }));
+        // 切换会话会替换掉当前已渲染的附件，其 blob 预览不再使用，及时撤销。
+        for (const t of turnsRef.current) {
+          for (const a of t.attachments || []) revokePreview(a.previewUrl);
+        }
         setThreadId(data.thread_id);
         threadIdRef.current = data.thread_id;
         setTurns(msgs);
@@ -436,11 +457,12 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
         /* ignore */
       }
     },
-    [busy, scrollBottom],
+    [busy, scrollBottom, revokePreview, clearSaveTimer],
   );
 
   const deleteThread = useCallback(
     async (id: string) => {
+      clearSaveTimer();
       try {
         await hubFetch("/agent/threads", {
           method: "POST",
@@ -458,7 +480,7 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
       }
       void refreshThreads();
     },
-    [refreshThreads],
+    [refreshThreads, clearSaveTimer],
   );
 
   const onPickFiles = useCallback(
@@ -474,7 +496,10 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
           }
           next.push(await uploadMedia(f));
         }
-        if (next.length) setPending((p) => [...p, ...next]);
+        if (next.length) {
+          for (const a of next) if (a.previewUrl) previewUrlsRef.current.add(a.previewUrl);
+          setPending((p) => [...p, ...next]);
+        }
       } catch (e) {
         const msg = e instanceof Error ? e.message : "";
         const body =
@@ -501,13 +526,16 @@ export function HubAgentPanel({ copy }: { copy: HubCopy }) {
     [busy, copy.agentAttachFail, copy.agentUploadRejected, scrollBottom, uploading],
   );
 
-  const removePending = useCallback((localId: string) => {
-    setPending((prev) => {
-      const hit = prev.find((a) => a.localId === localId);
-      if (hit?.previewUrl) URL.revokeObjectURL(hit.previewUrl);
-      return prev.filter((a) => a.localId !== localId);
-    });
-  }, []);
+  const removePending = useCallback(
+    (localId: string) => {
+      setPending((prev) => {
+        const hit = prev.find((a) => a.localId === localId);
+        revokePreview(hit?.previewUrl);
+        return prev.filter((a) => a.localId !== localId);
+      });
+    },
+    [revokePreview],
+  );
 
   const runTask = useCallback(
     async (task: string, extraAttachments?: Attachment[]) => {

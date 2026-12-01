@@ -32,6 +32,11 @@ _METRICS = collections.defaultdict(
     lambda: {"count": 0, "errors": 0, "zero_hits": 0,
              "durations": collections.deque(maxlen=_DUR_WINDOW)})
 
+# /api/metrics 原本每次请求都要重读当天全部 JSONL 日志(随请求量线性放大)。
+# 给"从日志聚合"加一个进程内 TTL 缓存;内存 snapshot() 仍实时,返回结构不变。
+_AGG_CACHE_TTL = 30.0
+_AGG_CACHE = {"ts": 0.0, "days": None, "log_dir": None, "value": None}
+
 
 def new_id():
     """短请求 id(进程内递增 + 时间戳尾),够排障定位即可。"""
@@ -103,9 +108,10 @@ def snapshot():
 
 
 def reset():
-    """仅供测试:清空内存计数器(不动日志文件)。"""
+    """仅供测试:清空内存计数器与聚合缓存(不动日志文件)。"""
     with _LOCK:
         _METRICS.clear()
+        _AGG_CACHE.update(ts=0.0, days=None, log_dir=None, value=None)
 
 
 def log_files(days=1):
@@ -126,7 +132,17 @@ def aggregate_from_logs(days=1):
 
     内存 `snapshot()` 只反映当前进程(服务进程内有用),而独立 CLI 进程内存为空 ——
     所以 `python cli.py metrics` 走这里,从日志反算出调用数/失败率/零命中率/耗时分位。
+
+    结果带 30s TTL 进程内缓存:避免 /api/metrics 每次请求都重读当天全部日志。
     """
+    now = time.time()
+    log_dir = os.path.abspath(LOG_DIR)
+    with _LOCK:
+        cached = _AGG_CACHE
+        if (cached["value"] is not None and cached["days"] == days
+                and cached["log_dir"] == log_dir
+                and now - cached["ts"] < _AGG_CACHE_TTL):
+            return dict(cached["value"])
     agg = {}
     for path in log_files(days):
         try:
@@ -164,6 +180,8 @@ def aggregate_from_logs(days=1):
             "ms_p95": _pct(a["durations"], 0.95),
             "ms_max": round(float(max(a["durations"])), 2) if a["durations"] else 0.0,
         }
+    with _LOCK:
+        _AGG_CACHE.update(ts=time.time(), days=days, log_dir=log_dir, value=out)
     return out
 
 

@@ -15,7 +15,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Any, Literal
 
-from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -29,6 +29,33 @@ _scheduler = None
 # Runs started before this instant belong to a prior process; on boot they can
 # never still be in flight, so any left `running` are orphans and get sealed.
 _PROCESS_BOOT_TS = time.time()
+
+# Try 上传大小门禁：尽早按声明长度拒绝，并在分块读取时兜底；完整流式落盘仍需后续重构。
+_TRY_UPLOAD_MAX_BYTES = 500 * 1024 * 1024
+_TRY_BATCH_MAX_BYTES = 1024 * 1024 * 1024
+_TRY_FORM_OVERHEAD_BYTES = 8 * 1024 * 1024
+
+
+def reject_oversized_upload(request: Request, limit: int) -> None:
+    raw = request.headers.get("content-length", "")
+    try:
+        declared = int(raw)
+    except (TypeError, ValueError):
+        return
+    if declared > limit + _TRY_FORM_OVERHEAD_BYTES:
+        raise HTTPException(status_code=413, detail="upload too large")
+
+
+async def read_upload_limited(upload: UploadFile, limit: int) -> bytes:
+    buf = bytearray()
+    while True:
+        chunk = await upload.read(1024 * 1024)
+        if not chunk:
+            break
+        buf.extend(chunk)
+        if len(buf) > limit:
+            raise HTTPException(status_code=413, detail="upload too large")
+    return bytes(buf)
 
 
 def store() -> MongoStore:
@@ -899,7 +926,7 @@ def api_eval(body: EvalBody, background: BackgroundTasks) -> dict:
         cmd += ["--langs", *langs]
     if body.baseline:
         cmd += ["--baseline", body.baseline]
-    background.add_task(subprocess.run, cmd, cwd=str(root), check=False)
+    background.add_task(subprocess.run, cmd, cwd=str(root), check=False, timeout=3600)
     return {"accepted": True, "action": "eval", "cmd": " ".join(cmd)}
 
 
@@ -1190,6 +1217,7 @@ def try_url(body: TryUrlBody, background: BackgroundTasks) -> dict:
 
 @app.post("/api/try/uploads")
 async def try_uploads(
+    request: Request,
     background: BackgroundTasks,
     files: list[UploadFile] = File(...),
     entries: str = Form("[]"),
@@ -1216,6 +1244,7 @@ async def try_uploads(
 
     if not files:
         raise HTTPException(status_code=400, detail="no files")
+    reject_oversized_upload(request, _TRY_BATCH_MAX_BYTES)
     try:
         clip_raw = json.loads(clips or "[]")
     except json.JSONDecodeError:
@@ -1248,9 +1277,13 @@ async def try_uploads(
     clip_dicts = clip_raw if isinstance(clip_raw, list) else []
     gif_dicts = gif_raw if isinstance(gif_raw, list) else []
     items: list[dict] = []
+    total_bytes = 0
     for f in files:
         name = f.filename or "upload.mp4"
-        data = await f.read()
+        data = await read_upload_limited(f, _TRY_UPLOAD_MAX_BYTES)
+        total_bytes += len(data)
+        if total_bytes > _TRY_BATCH_MAX_BYTES:
+            raise HTTPException(status_code=413, detail="upload too large")
         entry = entry_by_name.get(name)
         dur = None
         if isinstance(entry, dict) and entry.get("duration_sec") is not None:
@@ -1348,6 +1381,7 @@ async def try_uploads(
 
 @app.post("/api/try/upload")
 async def try_upload(
+    request: Request,
     background: BackgroundTasks,
     file: UploadFile = File(...),
     topic: str = Form("general"),
@@ -1405,7 +1439,8 @@ async def try_upload(
     except json.JSONDecodeError:
         media_opts_dict = {}
     stage_s = (stages or "").strip() or None
-    data = await file.read()
+    reject_oversized_upload(request, _TRY_UPLOAD_MAX_BYTES)
+    data = await read_upload_limited(file, _TRY_UPLOAD_MAX_BYTES)
     out = submit_upload(
         data,
         file.filename or "upload.mp4",
@@ -1597,6 +1632,98 @@ def try_pack_zip(job_id: int):
         media_type="application/zip",
         headers={"Content-Disposition": f'attachment; filename="{filename}"'},
     )
+
+
+def require_loopback(request: Request) -> None:
+    """Only allow OS shell/file-manager actions from the local Next proxy."""
+    host = request.client.host if request.client else ""
+    if host not in {"127.0.0.1", "::1"}:
+        raise HTTPException(status_code=403, detail="local requests only")
+
+
+@app.post("/api/try/{job_id}/reveal", dependencies=[Depends(require_loopback)])
+def try_reveal(job_id: int, rel: str = "") -> dict:
+    """Open the job's work folder (or select a product file) in the OS file manager."""
+    from api.try_service import resolve_job_work_dir, resolve_try_pack_file
+
+    try:
+        if rel:
+            target, _, _ = resolve_try_pack_file(job_id, rel)
+            select = True
+        else:
+            target = resolve_job_work_dir(job_id)
+            select = False
+            if not target.is_dir():
+                raise FileNotFoundError(str(target))
+    except FileNotFoundError:
+        raise HTTPException(status_code=404, detail="file or folder not found") from None
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e)) from e
+    try:
+        if sys.platform == "win32":
+            subprocess.Popen(
+                ["explorer.exe", (f"/select,{target}" if select else str(target))],
+                shell=False,
+            )
+        elif sys.platform == "darwin":
+            subprocess.Popen(
+                ["open", "-R", str(target)] if select else ["open", str(target)],
+                shell=False,
+            )
+        else:
+            subprocess.Popen(
+                ["xdg-open", str(target.parent if select else target)], shell=False
+            )
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"cannot open folder: {e}") from e
+    return {"ok": True, "path": str(target)}
+
+
+@app.post("/api/try/{job_id}/open-primary", dependencies=[Depends(require_loopback)])
+def try_open_primary(job_id: int) -> dict:
+    """Open the job's primary product file with the OS default application."""
+    from api.try_service import primary_product_rel, resolve_try_pack_file
+
+    rel = primary_product_rel(job_id)
+    if not rel:
+        raise HTTPException(status_code=404, detail="no product file yet")
+    try:
+        path, _, _ = resolve_try_pack_file(job_id, rel)
+    except (FileNotFoundError, ValueError) as e:
+        raise HTTPException(status_code=404, detail=str(e)) from None
+    try:
+        if sys.platform == "win32":
+            os.startfile(path)  # type: ignore[attr-defined]
+        elif sys.platform == "darwin":
+            subprocess.Popen(["open", str(path)], shell=False)
+        else:
+            subprocess.Popen(["xdg-open", str(path)], shell=False)
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"cannot open file: {e}") from e
+    return {"ok": True, "path": str(path)}
+
+
+@app.post("/api/try/{job_id}/open-file", dependencies=[Depends(require_loopback)])
+def try_open_file(job_id: int, rel: str) -> dict:
+    """Open one pack file with the OS default application."""
+    from api.try_service import resolve_try_pack_file
+
+    try:
+        path, _, _ = resolve_try_pack_file(job_id, rel)
+    except FileNotFoundError:
+        raise HTTPException(status_code=404, detail="file not found") from None
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e)) from e
+    try:
+        if sys.platform == "win32":
+            os.startfile(path)  # type: ignore[attr-defined]
+        elif sys.platform == "darwin":
+            subprocess.Popen(["open", str(path)], shell=False)
+        else:
+            subprocess.Popen(["xdg-open", str(path)], shell=False)
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"cannot open file: {e}") from e
+    return {"ok": True, "path": str(path)}
 
 
 @app.get("/api/try/{job_id}")

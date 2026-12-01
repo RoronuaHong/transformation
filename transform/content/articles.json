@@ -2,6 +2,1704 @@
   "articles": [
     {
       "platform": "bilibili",
+      "video_id": "BV1P6N76qEuJ",
+      "topic": "general",
+      "slug": "bv1p6n76qeuj",
+      "canonical_url": "https://www.bilibili.com/video/BV1P6N76qEuJ",
+      "embed_url": "https://player.bilibili.com/player.html?bvid=BV1P6N76qEuJ&high_quality=1&danmaku=0",
+      "source_lang": "zh",
+      "title_src": "关于比赛紧张情绪与球员状态的讨论",
+      "author": null,
+      "locales": {
+        "ar": {
+          "title": "حول مناقشة التوتر والقلق لدى اللاعبين وحالهم",
+          "one_liner": "تتناول المحادثة موضوع التوتر والقلق لدى الفريق وأداء اللاعبين والتغييرات في الملعب.",
+          "summary": "تدور المحادثة حول التوتر والقلق لدى اللاعبين وحالهم. يبدأ المتحدث بسؤال المجموعة عن سبب هذا التوتر، وسعى إلى تهدئة مخاوفهم. ثم تنتقل المحادثة إلى تقييم أداء أحد اللاعبين، معبرًا عن الثقة والإيجابية. بعد ذلك، يركز النقاش على لاعب مثل دونجلوب، مع الإشارة إلى وضعه كلاعب احتياطي. يتضمن ذلك مزحة حول إمكانية تسجيل دونجلوب هدفًا، مما أدى إلى تفاعل مع مبابي. في النهاية، يتم التركيز على إقصاء دونجلوب من التشكيلة الأساسية، وتنتهي المحادثة بعبارة \"جيد يا قائد\".",
+          "outline": [
+            "تقنيات التواصل لتهدئة التوتر",
+            "تقييم إيجابي لأداء اللاعبين",
+            "مراقبة التغييرات في اللاعبين الرئيسيين"
+          ],
+          "keypoints_intro": "تتناول المحادثة موضوع التوتر والقلق لدى الفريق وأداء اللاعبين والتغييرات في الملعب.",
+          "key_points": [
+            {
+              "title": "بناء الثقة والتخفيف من الخوف",
+              "detail": "يسأل المتحدث عن سبب التوتر، ويسعى إلى تهدئة مخاوف المستمعين."
+            },
+            {
+              "title": "تقديم ملاحظات إيجابية للفريق",
+              "detail": "تقديم تأكيد عالٍ على الأداء العام، مثل استخدام عبارات مثل \"نحن بخير\" و \"ممتاز\"."
+            },
+            {
+              "title": "التركيز على دونجلوب",
+              "detail": "يركز النقاش على لاعب معين (دونجلوب) في وضعه كلاعب احتياطي."
+            },
+            {
+              "title": "التنبؤ والتفاعل",
+              "detail": "استخدام المزاح للإشارة إلى إمكانية تسجيل هدف، مما يؤدي إلى تفاعل بين الطرفين."
+            },
+            {
+              "title": "تسجيل الأحداث الرئيسية",
+              "detail": "تحديد التغييرات في تشكيلة الفريق بشكل واضح."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "تقنيات التواصل لتهدئة التوتر",
+              "detail": "كيفية استخدام الحوار لتهدئة الخوف والقلق لدى المستمعين."
+            },
+            {
+              "title": "تقييم إيجابي لأداء اللاعبين",
+              "detail": "تقديم ملاحظات إيجابية ومُعززة للفريق أو للاعبين في المناقشة."
+            },
+            {
+              "title": "مراقبة التغييرات في اللاعبين الرئيسيين",
+              "detail": "تتبع دور وتطور لاعب معين (مثل دونجلوب) في المباراة."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "أهمية إدارة المشاعر",
+              "detail": "معالجة مشاعر التوتر لدى الجمهور هي أساس التواصل الفعال."
+            },
+            {
+              "title": "صدق الملاحظات",
+              "detail": "يجب أن تتطابق الملاحظات الإيجابية (مثل \"ممتاز\") مع الواقع، وتجنب العبارات الفارغة."
+            },
+            {
+              "title": "دقة التركيز على المعلومات",
+              "detail": "يجب توجيه التركيز إلى الأحداث والوضع الحالي للاعبين بشكل دقيق، وتجنب الحديث عن أمور غير ذات صلة."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ar.srt"
+        },
+        "de": {
+          "title": "Diskussion über die Anspannung des Spiels und den Zustand der Spieler",
+          "one_liner": "Gespräch dreht sich um die Team-Anspannung, die Spielerleistungen und taktische Einwechslungen.",
+          "summary": "Das Video behandelt die Themen Anspannung und Spielerform. Die Gesprächsteilnehmer diskutieren zunächst über die Ursachen der Anspannung und versuchen, Ängste abzubauen. Anschließend wird die Leistung eines Spielers gelobt, wobei positiv hervorgehoben wird. Der Fokus liegt dann auf Dembélé, der als Ersatzspieler eingesetzt wurde. Es kommt zu einem humorvollen Kommentar über ein mögliches Tor von Dembélé, was zu einer Interaktion mit Mbappé führt. Abschließend wird die Situation angesprochen, in der Dembélé nicht im Aufgebot steht, und das Gespräch endet mit dem Satz \"Guter Offizier\".",
+          "outline": [
+            "Kommunikationstechniken zur Stressreduktion",
+            "Positive Bewertung der Spielerleistungen",
+            "Fokus auf die Veränderungen wichtiger Spieler"
+          ],
+          "keypoints_intro": "Das Gespräch dreht sich um die Team-Anspannung, die Spielerleistungen und taktische Einwechslungen.",
+          "key_points": [
+            {
+              "title": "Vertrauensaufbau und Angstabbau",
+              "detail": "Der Sprecher fragt zunächst nach den Gründen für die Anspannung und versucht, Ängste abzubauen."
+            },
+            {
+              "title": "Positives Feedback zur Teamleistung",
+              "detail": "Hervorragende Bewertung der Gesamtleistung (z.B. durch Verwendung von \"Wir sind gut\" oder \"Sehr gut\")."
+            },
+            {
+              "title": "Fokus auf Dembélé",
+              "detail": "Der Fokus des Gesprächs liegt auf der Rolle und dem Status eines spezifischen Spielers (Dembélé) als Ersatzspieler."
+            },
+            {
+              "title": "Vorhersagen und Interaktion",
+              "detail": "Durch humorvolle Andeutungen, dass ein Spieler ein Tor schießen könnte, wurde eine Interaktion zwischen beiden Seiten ausgelöst."
+            },
+            {
+              "title": "Dokumentation wichtiger Ereignisse",
+              "detail": "Klare Feststellung des Ereignisses, dass Dembélé nicht im Aufgebot steht."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Kommunikationstechniken zur Stressreduktion",
+              "detail": "Wie man durch Gespräche Ängste und Unsicherheiten der Zuhörer reduzieren kann."
+            },
+            {
+              "title": "Positive Bewertung der Spielerleistungen",
+              "detail": "Positives Feedback für das Team oder einzelne Spieler während des Gesprächs geben (z.B. \"Wir sind gut\")."
+            },
+            {
+              "title": "Beobachtung wichtiger Spielerwechsel",
+              "detail": "Konzentrierte Beobachtung der Rolle und Form spezifischer Spieler (z.B. Dembélé) im Spiel."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "Bedeutung der Emotionsregulation",
+              "detail": "Die Behandlung von Anspannung und Emotionen ist eine Grundlage für effektive Kommunikation."
+            },
+            {
+              "title": "Authentizität des Feedbacks",
+              "detail": "Positives Feedback (z.B. \"Sehr gut\") muss mit der tatsächlichen Situation übereinstimmen und darf nicht leer sein."
+            },
+            {
+              "title": "Genauigkeit der Fokussierung",
+              "detail": "Die Konzentration des Gesprächs auf spezifische Ereignisse und Spielerzustände ist wichtig, um irrelevante Themen zu vermeiden."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\de.srt"
+        },
+        "en": {
+          "title": "Discussion about Team Tension and Player Performance",
+          "one_liner": "The conversation revolves around the team's tension, player performance, and on-field substitutions.",
+          "summary": "The video content discusses tension and player performance. The speakers first asked why everyone was so tense and attempted to alleviate their fears. Subsequently, the conversation turned to evaluating a specific player's performance, stating \"We are doing well\" and providing positive feedback. The focus then shifted to Dembele, mentioning his substitution today. Someone jokingly suggested that Dembele might score, leading to an interaction about Mbappe. Finally, the discussion centered on the event of Dembele being removed from the starting lineup, concluding with the phrase \"Good captain\".",
+          "outline": [
+            "Communication techniques for reducing tension",
+            "Positive evaluation of player performance",
+            "Focusing on key players' changes"
+          ],
+          "keypoints_intro": "The conversation revolves around team tension, player performance, and on-field substitutions.",
+          "key_points": [
+            {
+              "title": "Building trust and eliminating fear",
+              "detail": "The speaker first asked everyone why they were tense and attempted to alleviate their fears."
+            },
+            {
+              "title": "Positive feedback on team status",
+              "detail": "Giving high affirmation to the overall performance, such as \"We are doing well\" and \"Very good.\""
+            },
+            {
+              "title": "Focusing on Dembele",
+              "detail": "The focus of the conversation shifted to a specific player (Dembele) in the game's substitution situation."
+            },
+            {
+              "title": "Prediction and interaction",
+              "detail": "Suggesting that players might score through joking, leading to interactions between both parties."
+            },
+            {
+              "title": "Recording key events",
+              "detail": "Clearly stating the event of Dembele being removed from the starting lineup."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Communication techniques for reducing tension",
+              "detail": "How to use dialogue to alleviate listeners' fear and anxiety."
+            },
+            {
+              "title": "Positive evaluation of player performance",
+              "detail": "Giving the team or players positive, affirming feedback in discussions."
+            },
+            {
+              "title": "Focusing on key players' changes",
+              "detail": "Tracking specific players (such as Dembele) in the game and their status."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "The importance of emotional management",
+              "detail": "In the discussion, first addressing listeners' tension is a foundation for effective communication."
+            },
+            {
+              "title": "The authenticity of feedback",
+              "detail": "Positive evaluations (such as \"Very good\") must match the actual situation and avoid empty slogans."
+            },
+            {
+              "title": "Accuracy of focused information",
+              "detail": "In the discussion, ensure that the focus is on specific events and player status, avoiding irrelevant chatter."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\en.srt"
+        },
+        "es": {
+          "title": "Discusión sobre la tensión y el estado de los jugadores",
+          "one_liner": "La conversación gira en torno a la tensión del equipo, el rendimiento de los jugadores y los cambios en el banquillo.",
+          "summary": "El contenido del video se centra en la discusión sobre la tensión y el estado de los jugadores. Los participantes primero preguntaron por qué estaban tan nerviosos y trataron de aliviar sus miedos. Posteriormente, la conversación se centró en evaluar el rendimiento de un jugador específico, afirmando que \"estamos bien\" y ofreciendo comentarios positivos. A continuación, la atención se dirigió a Dembélé, mencionando su situación como suplente. Alguien hizo una broma sobre la posibilidad de que Dembélé marcara un gol, lo que provocó una interacción con Mbappé. Finalmente, la discusión se centró en el hecho de que Dembélé había sido sacado del once inicial y terminó la conversación con la frase \"¡Buen capitán!\", resumiendo los cambios en el campo.",
+          "outline": [
+            "Técnicas de comunicación para reducir la tensión",
+            "Evaluación positiva del rendimiento de los jugadores",
+            "Seguimiento de cambios clave en los jugadores"
+          ],
+          "keypoints_intro": "La conversación gira en torno a la tensión del equipo, el rendimiento de los jugadores y los cambios en el banquillo.",
+          "key_points": [
+            {
+              "title": "Establecer confianza y eliminar el miedo",
+              "detail": "El orador primero pregunta por las razones de la tensión y trata de aliviar los miedos del público."
+            },
+            {
+              "title": "Retroalimentación positiva sobre el estado del equipo",
+              "detail": "Proporcionar una alta afirmación al rendimiento general, como \"estamos bien\" y \"muy bien\"."
+            },
+            {
+              "title": "Enfoque en Dembélé",
+              "detail": "El enfoque de la conversación se centra en la situación de Dembélé como suplente en el partido."
+            },
+            {
+              "title": "Predicción e interacción",
+              "detail": "Sugiere, a través de bromas, que un jugador podría marcar un gol, lo que provoca una interacción entre las partes."
+            },
+            {
+              "title": "Registrar eventos clave",
+              "detail": "Indica claramente el cambio en el campo: Dembélé fue sacado del once inicial."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Técnicas de comunicación para reducir la tensión",
+              "detail": "Cómo utilizar el diálogo para aliviar el miedo y la ansiedad."
+            },
+            {
+              "title": "Evaluación positiva del rendimiento de los jugadores",
+              "detail": "Ofrecer retroalimentación positiva y afirmativa al equipo o a los jugadores durante la discusión."
+            },
+            {
+              "title": "Seguimiento de cambios clave en los jugadores",
+              "detail": "Prestar atención al cambio de rol y estado de un jugador específico (como Dembélé) durante el partido."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "La importancia de la gestión emocional",
+              "detail": "En la discusión, tratar primero con la tensión de los oyentes es fundamental para establecer una comunicación efectiva."
+            },
+            {
+              "title": "Autenticidad del feedback",
+              "detail": "Las evaluaciones positivas (como \"muy bien\") deben coincidir con la realidad y evitar frases vacías."
+            },
+            {
+              "title": "Precisión de la focalización de la información",
+              "detail": "En la discusión, asegurarse de que el enfoque se centre en los eventos y estados específicos de los jugadores, evitando charlas irrelevantes."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\es.srt"
+        },
+        "fr": {
+          "title": "Discussion sur l'anxiété et l'état des joueurs pendant le match",
+          "one_liner": "La conversation porte sur la tension de l'équipe, les performances des joueurs et les changements de remplaçants sur le terrain.",
+          "summary": "Le contenu de la vidéo aborde la discussion sur l'anxiété et l'état des joueurs. L'orateur a d'abord demandé pourquoi tout le monde était nerveux et a cherché à dissiper leurs peurs. Ensuite, la conversation s'est orientée vers l'évaluation de la performance d'un joueur, exprimant « nous allons bien » et donnant un retour positif. L'attention s'est ensuite concentrée sur Dembélé, mentionnant sa situation en tant que remplaçant aujourd'hui. Quelqu'un a fait une blague suggérant que Dembélé pourrait marquer un but, provoquant une interaction avec Mbappé. La discussion s'est finalement concentrée sur le fait que Dembélé ait été retiré de la liste des titulaires, se terminant par « Bon général », résumant les changements sur le terrain.",
+          "outline": [
+            "Techniques de communication pour réduire l'anxiété",
+            "Évaluation positive des performances des joueurs",
+            "Suivre les changements chez les joueurs clés"
+          ],
+          "keypoints_intro": "La conversation porte sur la tension de l'équipe, les performances des joueurs et les changements de remplaçants sur le terrain.",
+          "key_points": [
+            {
+              "title": "Établir la confiance et éliminer la peur",
+              "detail": "L'orateur a d'abord demandé la raison de l'anxiété, puis a cherché à dissiper les craintes de l'auditoire."
+            },
+            {
+              "title": "Donner un retour positif sur l'état de l'équipe",
+              "detail": "Exprimer une grande approbation pour la performance globale, par exemple en utilisant « nous allons bien » et « très bien »."
+            },
+            {
+              "title": "L'attention se concentre sur Dembélé",
+              "detail": "La conversation s'est orientée vers la situation de remplaçant de Dembélé pendant le match."
+            },
+            {
+              "title": "Prédiction et interaction",
+              "detail": "Faire allusion au fait que le joueur pourrait marquer un but par plaisanterie, provoquant une interaction entre les deux parties."
+            },
+            {
+              "title": "Enregistrer les événements clés",
+              "detail": "Souligner clairement le changement sur le terrain concernant le retrait de Dembélé de la liste des titulaires."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Techniques de communication pour réduire l'anxiété",
+              "detail": "Comment utiliser la conversation pour soulager la peur et l'anxiété de l'auditoire."
+            },
+            {
+              "title": "Évaluation positive des performances des joueurs",
+              "detail": "Donner un retour positif et affirmatif à l'équipe ou aux joueurs pendant la discussion."
+            },
+            {
+              "title": "Suivre les changements chez les joueurs clés",
+              "detail": "Suivre l'évolution du rôle et de l'état d'un joueur spécifique (comme Dembélé) pendant le match."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "L'importance de la gestion émotionnelle",
+              "detail": "Gérer l'anxiété de l'auditoire en premier lieu est la base d'une communication efficace."
+            },
+            {
+              "title": "Authenticité du retour",
+              "detail": "Les évaluations positives (comme « très bien ») doivent correspondre à la réalité, éviter les slogans creux."
+            },
+            {
+              "title": "Précision de la focalisation de l'information",
+              "detail": "Assurer que l'attention se concentre sur des événements et l'état des joueurs spécifiques, en évitant les bavardages sans rapport."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\fr.srt"
+        },
+        "hi": {
+          "title": "खेल में तनाव और खिलाड़ियों की स्थिति पर चर्चा",
+          "one_liner": "बातचीत टीम के तनाव, खिलाड़ियों के प्रदर्शन और मैदान पर प्रतिस्थापन पर केंद्रित है।",
+          "summary": "वीडियो सामग्री तनाव और खिलाड़ियों की स्थिति पर केंद्रित है। वक्ता पहले सभी से पूछता है कि वे इतने चिंतित क्यों हैं, और उन्हें शांत करने का प्रयास करता है। इसके बाद, बातचीत किसी खिलाड़ी के प्रदर्शन पर केंद्रित होती है, जिसमें कहा जाता है \"हम बहुत अच्छे हैं\", और सकारात्मक प्रतिक्रिया दी जाती है। इसके बाद, ध्यान डेनबेले पर केंद्रित होता है, जिसमें उसकी आज प्रतिस्थापन की स्थिति का उल्लेख किया गया है। कुछ लोग मजाक में सुझाव देते हैं कि डेनबेले गोल कर सकता है, जिससे म्बापे के साथ बातचीत होती है। अंततः, चर्चा डेनबेले को शुरुआती लाइन से बाहर करने की घटना पर केंद्रित होती है, और इस भाग को \"अच्छा कप्तान\" कहकर समाप्त किया जाता है, जिसमें मैदान पर हुए परिवर्तनों का सारांश दिया गया है।",
+          "outline": [
+            "तनाव कम करने के लिए संवाद कौशल",
+            "खिलाड़ियों के प्रदर्शन पर सकारात्मक प्रतिक्रिया",
+            "महत्वपूर्ण खिलाड़ियों में बदलाव पर ध्यान देना"
+          ],
+          "keypoints_intro": "बातचीत टीम के तनाव, खिलाड़ी प्रदर्शन और मैदान पर प्रतिस्थापन पर केंद्रित है।",
+          "key_points": [
+            {
+              "title": "विश्वास स्थापित करना और डर को कम करना",
+              "detail": "वक्ता पहले सभी से पूछता है कि वे चिंतित क्यों हैं, और उन्हें शांत करने का प्रयास करता है।"
+            },
+            {
+              "title": "टीम के प्रदर्शन पर सकारात्मक प्रतिक्रिया देना",
+              "detail": "\"हम बहुत अच्छे हैं\" और \"बहुत अच्छा\" जैसे शब्दों का उपयोग करके समग्र प्रदर्शन की अत्यधिक सराहना करना।"
+            },
+            {
+              "title": "डेनबेले पर ध्यान केंद्रित करना",
+              "detail": "बातचीत किसी विशिष्ट खिलाड़ी (डेनबेले) के प्रतिस्थापन की स्थिति पर केंद्रित है।"
+            },
+            {
+              "title": "भविष्यवाणी और बातचीत",
+              "detail": "खिलाड़ियों को गोल करने का संकेत मज़ाक के माध्यम से देना, जिससे दोनों पक्षों के बीच बातचीत हुई।"
+            },
+            {
+              "title": "महत्वपूर्ण घटनाओं का रिकॉर्ड रखना",
+              "detail": "मैदान पर डेंबेले को शुरुआती लाइनअप से बाहर किए जाने वाले बदलाव को स्पष्ट रूप से बताना।"
+            }
+          ],
+          "focuses": [
+            {
+              "title": "तनाव कम करने के लिए संवाद कौशल",
+              "detail": "बातचीत के माध्यम से श्रोताओं के डर और चिंता को कम करना।"
+            },
+            {
+              "title": "खिलाड़ियों के प्रदर्शन पर सकारात्मक प्रतिक्रिया",
+              "detail": "टीम या खिलाड़ियों को सकारात्मक और आत्मविश्वासपूर्ण प्रतिक्रिया देना।"
+            },
+            {
+              "title": "महत्वपूर्ण खिलाड़ियों में बदलाव पर ध्यान देना",
+              "detail": "विशिष्ट खिलाड़ियों (जैसे डेनबेले) की भूमिका और स्थिति में बदलाव पर ध्यान केंद्रित करना।"
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "भावनाओं को प्रबंधित करने का महत्व",
+              "detail": "बातचीत में, श्रोताओं के तनाव को पहले संभालना प्रभावी संचार की नींव है।"
+            },
+            {
+              "title": "प्रतिक्रिया की प्रामाणिकता",
+              "detail": "सकारात्मक प्रतिक्रिया (जैसे \"बहुत अच्छा\") को वास्तविक स्थिति के अनुरूप होना चाहिए, और इसे खाली शब्दों से बचना चाहिए।"
+            },
+            {
+              "title": "जानकारी पर ध्यान केंद्रित करने की सटीकता",
+              "detail": "बातचीत में, यह सुनिश्चित करना कि ध्यान विशिष्ट घटनाओं और खिलाड़ियों की स्थिति पर केंद्रित है, और अप्रासंगिक बातों से बचना।"
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\hi.srt"
+        },
+        "id": {
+          "title": "Diskusi tentang Kecemasan dan Kondisi Pemain dalam Pertandingan",
+          "one_liner": "Percakapan berpusat pada kecemasan tim, performa pemain, dan perubahan pemain di lapangan.",
+          "summary": "Video ini membahas tentang kecemasan dan kondisi pemain. Pembicara pertama menanyakan mengapa ada kecemasan, lalu mencoba menghilangkan kekhawatiran. Selanjutnya, percakapan bergeser ke evaluasi kinerja seorang pemain, dengan pernyataan positif seperti \"Kami baik-baik saja\". Kemudian, fokus beralih ke pemain bernama Mbappe, membahas tentang perannya sebagai pemain pengganti. Ada yang bercanda bahwa Mbappe mungkin mencetak gol, yang memicu interaksi dengan pemain lain. Akhirnya, diskusi berpusat pada kejadian Mbappe tidak masuk dalam daftar starting eleven, dan diakhiri dengan pernyataan \"Baiklah, Kapten\". Ringkasan perubahan yang terjadi di lapangan.",
+          "outline": [
+            "Teknik komunikasi untuk mengurangi kecemasan",
+            "Penilaian positif terhadap performa pemain",
+            "Perhatian pada perubahan pemain kunci"
+          ],
+          "keypoints_intro": "Diskusi berpusat pada kecemasan tim, performa pemain, dan perubahan pemain di lapangan.",
+          "key_points": [
+            {
+              "title": "Membangun Kepercayaan dan Mengurangi Kecemasan",
+              "detail": "Pembicara pertama bertanya tentang penyebab kecemasan, lalu mencoba menghilangkan kekhawatiran pendengar."
+            },
+            {
+              "title": "Memberikan Umpan Balik Positif terhadap Kondisi Tim",
+              "detail": "Memberikan pujian dan afirmasi tinggi untuk kinerja secara keseluruhan, seperti \"Kami baik-baik saja\" dan \"Sangat bagus\"."
+            },
+            {
+              "title": "Fokus pada Mbappe",
+              "detail": "Perhatian beralih ke peran dan situasi pemain pengganti (Mbappe) dalam pertandingan."
+            },
+            {
+              "title": "Prediksi dan Interaksi",
+              "detail": "Menggunakan cara bercanda untuk menyiratkan bahwa seorang pemain mungkin mencetak gol, yang memicu interaksi antara kedua belah pihak."
+            },
+            {
+              "title": "Merekam Kejadian Penting",
+              "detail": "Menyatakan secara jelas kejadian Mbappe tidak masuk dalam daftar starting eleven."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Teknik Komunikasi untuk Mengurangi Kecemasan",
+              "detail": "Bagaimana menggunakan percakapan untuk meredakan ketakutan dan kekhawatiran pendengar."
+            },
+            {
+              "title": "Penilaian Positif terhadap Performa Pemain",
+              "detail": "Memberikan umpan balik positif dan afirmatif kepada tim atau pemain dalam diskusi."
+            },
+            {
+              "title": "Perhatian pada Perubahan Pemain Kunci",
+              "detail": "Memfokuskan perhatian pada perubahan peran dan kondisi pemain tertentu (seperti Mbappe) selama pertandingan."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "Pentingnya Pengelolaan Emosi",
+              "detail": "Mengatasi kecemasan pendengar adalah dasar untuk membangun komunikasi yang efektif."
+            },
+            {
+              "title": "Keaslian Umpan Balik",
+              "detail": "Umpan balik positif (seperti \"Sangat bagus\") harus sesuai dengan situasi sebenarnya, dan tidak boleh hanya berupa slogan kosong."
+            },
+            {
+              "title": "Akurasi Fokus Informasi",
+              "detail": "Memastikan fokus pada peristiwa dan kondisi pemain tertentu selama diskusi, menghindari percakapan yang tidak relevan."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\id.srt"
+        },
+        "it": {
+          "title": "关于比赛紧张情绪与球员状态的讨论",
+          "one_liner": "对话围绕团队的紧张感、球员表现以及场上替补变动展开。",
+          "summary": "视频内容围绕紧张情绪和球员状态展开讨论。发言者首先询问了大家为何如此紧张，并试图消除大家的恐惧感。随后，对话转向对某位球员的表现评价，表示“我们很好”，并给予了积极的反馈。接着，焦点集中到了登贝莱身上，提到他今天当替补的情况。有人开玩笑地暗示登贝莱可能会进一球，引发了对姆巴佩的互动。最终，讨论落在了登贝莱被踢出首发名单的事件上，并以一句“好的将军”结束了这一段对话，总结了场上的变化。",
+          "outline": [
+            "消除紧张情绪的沟通技巧",
+            "对球员表现的积极评价",
+            "关注关键球员的变化"
+          ],
+          "keypoints_intro": "对话围绕团队的紧张感、球员表现以及场上替补变动展开。",
+          "key_points": [
+            {
+              "title": "建立信任与消除恐惧",
+              "detail": "发言者首先询问大家紧张的原因，并试图消除听众的恐惧感。"
+            },
+            {
+              "title": "积极反馈团队状态",
+              "detail": "对整体表现给予高度肯定，例如使用“我们很好”和“非常好”。"
+            },
+            {
+              "title": "焦点集中于登贝莱",
+              "detail": "对话的重点转向了特定球员（登贝莱）在比赛中的替补情况。"
+            },
+            {
+              "title": "预测与互动",
+              "detail": "通过开玩笑的方式暗示球员可能进球，引发了双方的互动。"
+            },
+            {
+              "title": "记录关键事件发生",
+              "detail": "明确指出登贝莱被踢出首发名单这一场上的变化。"
+            }
+          ],
+          "focuses": [
+            {
+              "title": "消除紧张情绪的沟通技巧",
+              "detail": "如何通过对话来缓解听众的恐惧和焦虑感。"
+            },
+            {
+              "title": "对球员表现的积极评价",
+              "detail": "在讨论中给予团队或球员积极、肯定的反馈。"
+            },
+            {
+              "title": "关注关键球员的变化",
+              "detail": "重点追踪特定球员（如登贝莱）在比赛中的角色变化和状态。"
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "情绪管理的重要性",
+              "detail": "在讨论中，首先处理听众的紧张情绪是建立有效沟通的基础。"
+            },
+            {
+              "title": "反馈的真实性",
+              "detail": "积极的评价（如“非常好”）需要与实际情况相匹配，避免空洞的口号。"
+            },
+            {
+              "title": "信息聚焦的准确性",
+              "detail": "在讨论中，确保焦点集中在具体的事件和球员状态上，避免无关的闲聊。"
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\it.srt"
+        },
+        "ja": {
+          "title": "試合前の緊張と選手の状況に関する議論",
+          "one_liner": "チームの緊張感、選手のパフォーマンス、および試合中の控え選手交代について話し合う。",
+          "summary": "この動画は、緊張感と選手の状況を中心に議論を展開しています。最初に、参加者に緊張している理由を尋ね、不安を取り除くことを試みます。その後、特定の選手のパフォーマンスについて評価し、「素晴らしい」という肯定的なフィードバックを与えます。次に、デボンレに焦点を当て、控え選手として出場したことについて言及します。これにより、メッシとの会話が生まれました。最後に、デボンレが先発から外された件について話し合い、「良い将軍」という言葉で締めくくり、試合中の変化をまとめます。",
+          "outline": [
+            "緊張感を和らげるコミュニケーションのテクニック",
+            "選手のパフォーマンスに対する肯定的な評価",
+            "重要な選手の状況の変化に注目する"
+          ],
+          "keypoints_intro": "この議論は、チームの緊張感、選手のパフォーマンス、および試合中の控え選手交代を中心に展開されています。",
+          "key_points": [
+            {
+              "title": "信頼関係の構築と不安の解消",
+              "detail": "最初に、参加者に緊張している理由を尋ね、聴衆の不安を取り除くことを試みます。"
+            },
+            {
+              "title": "チームの状態に対する肯定的なフィードバック",
+              "detail": "全体的なパフォーマンスに対して、高い評価を与える（例：「素晴らしい」「非常に良い」）。"
+            },
+            {
+              "title": "デボンレへの注目",
+              "detail": "特定の選手（デボンレ）の試合中の控え選手としての状況に焦点を当てる。"
+            },
+            {
+              "title": "予測と相互作用",
+              "detail": "冗談を交えながら、選手がゴールを決める可能性を示唆し、互いの意見交換を行う。"
+            },
+            {
+              "title": "重要なイベントの記録",
+              "detail": "登ベレが先発リストから外されたという試合の変化を明確に示す。"
+            }
+          ],
+          "focuses": [
+            {
+              "title": "緊張感を和らげるコミュニケーションのテクニック",
+              "detail": "会話を通じて、聴衆の恐怖や不安を軽減する方法。"
+            },
+            {
+              "title": "選手のパフォーマンスに対する肯定的な評価",
+              "detail": "議論の中でチームや選手に肯定的で前向きなフィードバックを与えること"
+            },
+            {
+              "title": "重要な選手の状況の変化に注目する",
+              "detail": "特定の選手（例：デボンレ）の試合中の役割や状態を重点的に追跡する。"
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "感情管理の重要性",
+              "detail": "議論において、最初に聴衆の緊張感を処理することは、効果的なコミュニケーションの基礎となる。"
+            },
+            {
+              "title": "フィードバックの真実性",
+              "detail": "肯定的な評価（例：「素晴らしい」）は、実際の状況と一致している必要があり、空虚な言葉を避ける必要がある。"
+            },
+            {
+              "title": "情報への焦点を当てる正確さ",
+              "detail": "議論において、特定のイベントや選手の状況に焦点を当て、不要な雑談を避けることが重要である。"
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ja.srt"
+        },
+        "ko": {
+          "title": "경기 중 긴장감과 선수 컨디션에 대한 토론",
+          "one_liner": "대화는 팀의 긴장감, 선수들의 경기력 및 경기 내 교체 선수 변화를 중심으로 진행됩니다.",
+          "summary": "영상 내용은 긴장감과 선수 컨디션에 대한 논의를 중심으로 전개됩니다. 발언자는 먼저 왜 이렇게 긴장하는지 질문하며, 청중의 불안감을 해소하려고 노력합니다. 이후 대화는 특정 선수의 경기력을 평가하며 긍정적인 피드백을 제공합니다. 다음으로, 데콩베레 선수에 대한 언급이 집중되며, 그가 교체로 출전한 상황이 논의됩니다. 이는 무바페와의 상호작용으로 이어집니다. 마지막으로, 데콩베레 선수가 주전 명단에서 제외된 사건에 대해 이야기하며, \"좋은 군사\"라는 말로 대화를 마무리합니다. 경기 내 변화를 요약합니다.",
+          "outline": [
+            "긴장감을 해소하는 소통 기술",
+            "선수들의 경기력에 대한 긍정적인 평가",
+            "핵심 선수 변화 관찰"
+          ],
+          "keypoints_intro": "대화는 팀의 긴장감, 선수들의 경기력 및 경기 내 교체 선수 변화를 중심으로 진행됩니다.",
+          "key_points": [
+            {
+              "title": "신뢰 구축 및 불안 해소",
+              "detail": "발언자는 먼저 긴장하는 이유를 질문하고, 청중의 불안감을 해소하려고 노력합니다."
+            },
+            {
+              "title": "팀 상태에 대한 긍정적인 피드백",
+              "detail": "전체 경기력을 높이 평가하며, 구체적인 표현 (예: \"우리는 잘 해내고 있어\", \"훌륭해\")을 사용합니다."
+            },
+            {
+              "title": "데콩베레 선수에 대한 집중",
+              "detail": "대화의 초점이 특정 선수(데콩베레)의 경기 중 교체 출전에 맞춰집니다."
+            },
+            {
+              "title": "예측 및 상호작용",
+              "detail": "유머를 사용하여 선수들의 득점을 예측하고, 서로 상호작용합니다."
+            },
+            {
+              "title": "핵심 사건 기록",
+              "detail": "데콩베레 선수가 주전 명단에서 제외된 경기 내 중요한 변화를 명확하게 기록합니다."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "긴장감을 해소하는 소통 기술",
+              "detail": "대화를 통해 청중의 두려움과 불안감을 완화하는 방법."
+            },
+            {
+              "title": "선수들의 경기력에 대한 긍정적인 평가",
+              "detail": "논의 중에 팀이나 선수들에게 긍정적이고 확신을 주는 피드백을 제공하기"
+            },
+            {
+              "title": "핵심 선수 변화 관찰",
+              "detail": "특정 선수(예: 데콩베레)의 경기 중 역할 변화 및 컨디션을 집중적으로 파악."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "감정 관리의 중요성",
+              "detail": "대화에서 청중의 긴장감을 먼저 처리하는 것이 효과적인 소통의 기반입니다."
+            },
+            {
+              "title": "피드백의 진실성",
+              "detail": "긍정적인 평가(예: \"훌륭해\")는 실제 경기 상황과 일치해야 하며, 억지스러운 표현은 피해야 합니다."
+            },
+            {
+              "title": "정보 집중의 정확성",
+              "detail": "대화에서 특정 사건 및 선수 컨디션에 초점을 맞추고, 불필요한 이야기는 피해야 합니다."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ko.srt"
+        },
+        "ms": {
+          "title": "Tentang Ketegangan dan Kondisi Pemain dalam Pertandingan",
+          "one_liner": "Percakapan berpusat pada perasaan tegang dalam tim, performa pemain, dan perubahan pemain di lapangan.",
+          "summary": "Video ini membahas tentang ketegangan dan kondisi pemain. Pembicara pertama menanyakan mengapa semua orang merasa begitu tegang dan mencoba menghilangkan kekhawatiran mereka. Kemudian, percakapan beralih ke evaluasi terhadap seorang pemain tertentu, dengan pernyataan positif seperti \"Kami baik-baik saja\", memberikan umpan balik yang mendukung. Selanjutnya, fokus tertuju pada pemain bernama Dembele, yang membahas tentang perannya sebagai pemain pengganti. Ada seseorang yang bercanda menyarankan bahwa Dembele mungkin mencetak gol, yang memicu interaksi dengan Mbappe. Pada akhirnya, diskusi berpusat pada kejadian di mana Dembele dikeluarkan dari daftar pemain inti, dan percakapan berakhir dengan pernyataan \"Baiklah, Tuan\". Ini merangkum perubahan yang terjadi di lapangan.",
+          "outline": [
+            "Teknik Komunikasi untuk Mengurangi Ketegangan",
+            "Penilaian Positif terhadap Performa Pemain",
+            "Memantau Perubahan pada Pemain Kunci"
+          ],
+          "keypoints_intro": "Percakapan berpusat pada perasaan tegang dalam tim, performa pemain, dan perubahan pemain di lapangan.",
+          "key_points": [
+            {
+              "title": "Membangun Kepercayaan dan Mengurangi Ketakutan",
+              "detail": "Pembicara pertama bertanya kepada semua orang tentang alasan ketegangan mereka, dan mencoba menghilangkan kekhawatiran mereka."
+            },
+            {
+              "title": "Memberikan Umpan Balik Positif terhadap Kondisi Tim",
+              "detail": "Memberikan pujian yang tinggi untuk performa secara keseluruhan, seperti menggunakan \"Kami baik-baik saja\" dan \"Sangat bagus\"."
+            },
+            {
+              "title": "Fokus pada Dembele",
+              "detail": "Fokus percakapan beralih ke peran pemain tertentu (Dembele) sebagai pemain pengganti dalam pertandingan."
+            },
+            {
+              "title": "Prediksi dan Interaksi",
+              "detail": "Memberikan saran dengan bercanda tentang kemungkinan seorang pemain mencetak gol, yang memicu interaksi antara kedua belah pihak."
+            },
+            {
+              "title": "Merekam Kejadian Penting",
+              "detail": "Menyatakan secara jelas kejadian di mana Dembele dikeluarkan dari daftar pemain inti."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Teknik Komunikasi untuk Mengurangi Ketegangan",
+              "detail": "Bagaimana menggunakan percakapan untuk meredakan ketakutan dan kecemasan pendengar."
+            },
+            {
+              "title": "Penilaian Positif terhadap Performa Pemain",
+              "detail": "Memberikan umpan balik positif dan mendukung kepada tim atau pemain dalam diskusi."
+            },
+            {
+              "title": "Memantau Perubahan pada Pemain Kunci",
+              "detail": "Memfokuskan perhatian pada perubahan peran dan kondisi pemain tertentu (seperti Dembele) selama pertandingan."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "Pentingnya Pengelolaan Emosi",
+              "detail": "Mengatasi perasaan tegang audiens adalah dasar untuk membangun komunikasi yang efektif."
+            },
+            {
+              "title": "Keaslian Umpan Balik",
+              "detail": "Umpan balik positif (seperti \"Sangat bagus\") harus sesuai dengan situasi sebenarnya, dan tidak boleh hanya berupa slogan kosong."
+            },
+            {
+              "title": "Akurasi Fokus Informasi",
+              "detail": "Memastikan fokus pada peristiwa dan kondisi pemain tertentu selama diskusi, untuk menghindari percakapan yang tidak relevan."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ms.srt"
+        },
+        "nl": {
+          "title": "Over de spanning en de prestaties van spelers",
+          "one_liner": "Het gesprek draait om de spanning binnen het team, de prestaties van de spelers en wisselende opstellingen.",
+          "summary": "De video behandelt de spanning en de prestaties van de spelers. De sprekers beginnen met vragen over de oorzaak van de spanning en proberen dit te verminderen. Vervolgens wordt er gesproken over de prestaties van een bepaalde speler, waarbij positieve feedback wordt gegeven. Het gesprek verschuift naar de rol van Mbappé en de invloed daarvan op de opstelling. Uiteindelijk wordt het gesprek afgesloten met een discussie over de situatie waarin een speler niet in de basisopstelling stond.",
+          "outline": [
+            "Communicatietechnieken om spanning te verminderen",
+            "Positieve feedback over prestaties",
+            "Aandacht voor veranderingen bij belangrijke spelers"
+          ],
+          "keypoints_intro": "Het gesprek draait om de spanning, de prestaties van de spelers en wisselende opstellingen.",
+          "key_points": [
+            {
+              "title": "Vertrouwen opbouwen en angst verminderen",
+              "detail": "De spreker vraagt naar de oorzaak van de spanning en probeert dit te verminderen."
+            },
+            {
+              "title": "Positieve feedback over het team",
+              "detail": "Geef veel complimenten over de algehele prestaties, bijvoorbeeld door te zeggen: \"We zijn goed.\""
+            },
+            {
+              "title": "Focus op Mbappé",
+              "detail": "Het gesprek richt zich op de rol en het vervangingsmoment van een specifieke speler (Mbappé)."
+            },
+            {
+              "title": "Voorspellingen en interactie",
+              "detail": "Maak grappige opmerkingen over mogelijke doelpunten, wat leidt tot interactie."
+            },
+            {
+              "title": "Belangrijke gebeurtenissen vastleggen",
+              "detail": "Noteer de verandering waarin een speler niet in de basisopstelling stond."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Communicatietechnieken om spanning te verminderen",
+              "detail": "Hoe je door gesprekken angst en onzekerheid kan wegnemen."
+            },
+            {
+              "title": "Positieve feedback over prestaties",
+              "detail": "Geef team of spelers positieve en bevestigende feedback tijdens het gesprek."
+            },
+            {
+              "title": "Aandacht voor veranderingen bij belangrijke spelers",
+              "detail": "Volg specifiek de rol en status van bepaalde spelers (zoals Mbappé) tijdens het spel."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "De belangrijkheid van emotiebeheer",
+              "detail": "Het omgaan met de spanning van het publiek is essentieel voor effectieve communicatie."
+            },
+            {
+              "title": "Authenticiteit van feedback",
+              "detail": "Positieve feedback (zoals \"zeer goed\") moet overeenkomen met de werkelijke prestaties, en niet leeg zijn."
+            },
+            {
+              "title": "Nauwkeurigheid van focus",
+              "detail": "Zorg ervoor dat het gesprek zich richt op specifieke gebeurtenissen en spelers, en vermijd irrelevante gesprekken."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\nl.srt"
+        },
+        "pl": {
+          "title": "O dyskusji na temat napięcia i stanu zawodników podczas meczu",
+          "one_liner": "Rozmowa skupiała się na napięciu w zespole, wydajności zawodników oraz zmianach w składzie.",
+          "summary": "Wideo omawia napięcie i stan zawodników. Uczestnicy dyskusji początkowo pytają o przyczyny napięcia i starają się go złagodzić. Następnie rozmawiają o wydaniu konkretnego zawodnika, wyrażając pozytywne opinie. Kolejnym punktem skupienia jest Dembélé, a rozmowa dotyczy jego roli w meczu jako rezerwowego. Pojawiają się żarty dotyczące potencjalnego strzału Dembélé, co prowadzi do interakcji z Mbappé. Ostatecznie dyskusja koncentruje się na sytuacji Dembélé, który nie wystąpił w podstawowym składzie, a rozmowa kończy się stwierdzeniem \"Dobry kapitan\", podsumowując zmiany na boisku.",
+          "outline": [
+            "Techniki komunikacji mające na celu złagodzenie napięcia",
+            "Pozytywna ocena wydajności zawodników",
+            "Śledzenie zmian w kluczowych zawodnikach"
+          ],
+          "keypoints_intro": "Rozmowa skupia się na napięciu, wydajności i zmianach w składzie.",
+          "key_points": [
+            {
+              "title": "Budowanie zaufania i eliminacja strachu",
+              "detail": "Uczestnicy pytają o przyczyny napięcia, starając się go złagodzić."
+            },
+            {
+              "title": "Pozytywna ocena wydajności zespołu",
+              "detail": "Wyrażanie wysokiej wartości dla ogólnej wydajności, np. poprzez stwierdzenia \"Jesteśmy w dobrej formie\" i \"Świetnie!\"."
+            },
+            {
+              "title": "Skupienie się na Dembélé",
+              "detail": "Rozmowa koncentruje się na konkretnym zawodniku (Dembélé) i jego roli jako rezerwowego w meczu."
+            },
+            {
+              "title": "Przewidywanie i interakcje",
+              "detail": "Wykorzystanie żartów, aby zasugerować potencjalne strzały, co prowadzi do interakcji między zawodnikami."
+            },
+            {
+              "title": "Rejestrowanie kluczowych wydarzeń",
+              "detail": "Zauważenie, że Dembélé nie wystąpił w podstawowym składzie."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Techniki komunikacji mające na celu złagodzenie napięcia",
+              "detail": "Jak poprzez rozmowę zmniejszyć strach i niepokój słuchaczy."
+            },
+            {
+              "title": "Pozytywna ocena wydajności zawodników",
+              "detail": "Wyrażanie pozytywnego feedbacku dla zespołu lub indywidualnych zawodników podczas dyskusji."
+            },
+            {
+              "title": "Śledzenie zmian w kluczowych zawodnikach",
+              "detail": "Skupienie się na konkretnych zawodnikach (np. Dembélé) i ich roli oraz stanie w trakcie meczu."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "Znaczenie zarządzania emocjami",
+              "detail": "Pierwszym krokiem w efektywnej komunikacji jest radzenie sobie z napięciem wśród uczestników."
+            },
+            {
+              "title": "Autentyczność feedbacku",
+              "detail": "Pozytywna ocena (np. \"Świetnie!\" ) musi być zgodna z rzeczywistą sytuacją, aby nie była pusta."
+            },
+            {
+              "title": "Dokładność skupienia informacji",
+              "detail": "Podczas rozmowy należy skupić się na konkretnych wydarzeniach i stanie zawodników, unikając zbędnych rozmów."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\pl.srt"
+        },
+        "pt": {
+          "title": "Discussão sobre a tensão da partida e o estado dos jogadores",
+          "one_liner": "A conversa gira em torno da tensão da equipe, do desempenho dos jogadores e das substituições em campo.",
+          "summary": "O vídeo discute a tensão e o estado dos jogadores. Os participantes começaram perguntando sobre a causa da tensão, buscando aliviar o medo. Em seguida, a conversa se voltou para a avaliação do desempenho de um jogador específico, expressando positivamente que \"estamos bem\". A atenção foi então direcionada ao jogador Dembélé, mencionando sua substituição. Houve uma brincadeira sobre a possibilidade de ele marcar, o que gerou interação com Mbappé. Finalmente, a discussão focou na exclusão de Dembélé da escalação inicial, concluindo com um elogio (\"bom capitão\").",
+          "outline": [
+            "Técnicas de comunicação para reduzir a tensão",
+            "Avaliação positiva do desempenho dos jogadores",
+            "Acompanhamento das mudanças em jogadores-chave"
+          ],
+          "keypoints_intro": "A discussão gira em torno da tensão, do desempenho dos jogadores e das substituições no campo.",
+          "key_points": [
+            {
+              "title": "Construir confiança e eliminar o medo",
+              "detail": "O orador pergunta sobre a causa da tensão, buscando aliviar o medo dos ouvintes."
+            },
+            {
+              "title": "Feedback positivo sobre o desempenho da equipe",
+              "detail": "Dar um feedback positivo e encorajador sobre o desempenho geral, como \"estamos bem\" e \"ótimo\"."
+            },
+            {
+              "title": "Foco em Dembélé",
+              "detail": "A conversa se concentra no jogador Dembélé e em sua substituição."
+            },
+            {
+              "title": "Previsões e interação",
+              "detail": "Usar brincadeiras para sugerir que um jogador marcará, gerando interação entre os participantes."
+            },
+            {
+              "title": "Registrar eventos importantes",
+              "detail": "Destacar a exclusão de Dembélé da escalação inicial."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Técnicas de comunicação para reduzir a tensão",
+              "detail": "Como usar o diálogo para aliviar o medo e a ansiedade."
+            },
+            {
+              "title": "Avaliação positiva do desempenho dos jogadores",
+              "detail": "Fornecer feedback positivo e encorajador à equipe ou aos jogadores durante a discussão."
+            },
+            {
+              "title": "Acompanhamento das mudanças em jogadores-chave",
+              "detail": "Focar no papel e na condição de jogadores específicos (como Dembélé) durante o jogo."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "A importância do gerenciamento emocional",
+              "detail": "Lidar com as emoções dos participantes é fundamental para uma comunicação eficaz."
+            },
+            {
+              "title": "Autenticidade do feedback",
+              "detail": "O feedback positivo (como \"ótimo\") deve ser baseado na realidade, evitando frases vazias."
+            },
+            {
+              "title": "Precisão no foco da informação",
+              "detail": "Concentrar a discussão em eventos e estados de jogadores específicos, evitando conversas irrelevantes."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\pt.srt"
+        },
+        "ru": {
+          "title": "Обсуждение напряженности и состояния игроков во время матча",
+          "one_liner": "Диалог посвящен напряжению в команде, состоянию игроков и изменениям на поле.",
+          "summary": "Видео содержит обсуждение напряжения и состояния игроков. Участники сначала спрашивают о причинах напряжения и пытаются успокоить всех. Затем переходят к оценке игры конкретного игрока, выражая позитивную обратную связь. Особое внимание уделяется Денбеле, его роли в качестве запасного игрока. Возникают шутки о возможном голе Денбеле, что приводит к обсуждению с Мбаппе. В итоге разговор переходит к ситуации, когда Денбеле был исключен из стартового состава, и диалог завершается фразой «Хороший капитан», суммируя изменения на поле.",
+          "outline": [
+            "Техники общения для снятия напряжения",
+            "Позитивная оценка игры",
+            "Отслеживание изменений ключевых игроков"
+          ],
+          "keypoints_intro": "Диалог посвящен напряжению в команде, состоянию игроков и изменениям на поле.",
+          "key_points": [
+            {
+              "title": "Создание доверия и снятие страха",
+              "detail": "Говорящий сначала спрашивает причину нервозности, пытаясь устранить страх у аудитории."
+            },
+            {
+              "title": "Позитивная обратная связь команде",
+              "detail": "Выражение высокой оценки общей игры (например, «Мы хорошо играем», «Прекрасно»)."
+            },
+            {
+              "title": "Фокус на Денбеле",
+              "detail": "Переход к обсуждению конкретного игрока (Денбеле) и его роли в качестве запасного."
+            },
+            {
+              "title": "Прогнозирование и взаимодействие",
+              "detail": "Использование шуток для намека на возможность гола, что приводит к взаимодействию между участниками."
+            },
+            {
+              "title": "Фиксация ключевых событий",
+              "detail": "Четкое указание на изменение ситуации с Денбеле (исключение из стартового состава)."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Техники общения для снятия напряжения",
+              "detail": "Как использовать диалог для снижения страха и тревоги у слушателей."
+            },
+            {
+              "title": "Позитивная оценка игры",
+              "detail": "Выражение позитивной обратной связи команде или игрокам в ходе обсуждения (например, «Мы хорошо играем», «Отлично»)."
+            },
+            {
+              "title": "Отслеживание изменений ключевых игроков",
+              "detail": "Фокусировка на конкретных игроках (например, Денбеле) и их роли во время матча."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "Важность управления эмоциями",
+              "detail": "Первым шагом в эффективном общении является обработка эмоционального состояния участников."
+            },
+            {
+              "title": "Искренность обратной связи",
+              "detail": "Позитивная оценка (например, «Прекрасно») должна соответствовать реальной ситуации и не быть пустой фразой."
+            },
+            {
+              "title": "Точность фокусировки информации",
+              "detail": "В обсуждении необходимо сосредоточиться на конкретных событиях и состоянии игроков, избегая лишних разговоров."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ru.srt"
+        },
+        "th": {
+          "title": "关于比赛紧张情绪与球员状态的讨论",
+          "one_liner": "对话围绕团队的紧张感、球员表现以及场上替补变动展开。",
+          "summary": "视频内容围绕紧张情绪和球员状态展开讨论。发言者首先询问了大家为何如此紧张，并试图消除大家的恐惧感。随后，对话转向对某位球员的表现评价，表示“我们很好”，并给予了积极的反馈。接着，焦点集中到了登贝莱身上，提到他今天当替补的情况。有人开玩笑地暗示登贝莱可能会进一球，引发了对姆巴佩的互动。最终，讨论落在了登贝莱被踢出首发名单的事件上，并以一句“好的将军”结束了这一段对话，总结了场上的变化。",
+          "outline": [
+            "消除紧张情绪的沟通技巧",
+            "对球员表现的积极评价",
+            "关注关键球员的变化"
+          ],
+          "keypoints_intro": "对话围绕团队的紧张感、球员表现以及场上替补变动展开。",
+          "key_points": [
+            {
+              "title": "建立信任与消除恐惧",
+              "detail": "发言者首先询问大家紧张的原因，并试图消除听众的恐惧感。"
+            },
+            {
+              "title": "积极反馈团队状态",
+              "detail": "对整体表现给予高度肯定，例如使用“我们很好”和“非常好”。"
+            },
+            {
+              "title": "焦点集中于登贝莱",
+              "detail": "对话的重点转向了特定球员（登贝莱）在比赛中的替补情况。"
+            },
+            {
+              "title": "预测与互动",
+              "detail": "通过开玩笑的方式暗示球员可能进球，引发了双方的互动。"
+            },
+            {
+              "title": "记录关键事件发生",
+              "detail": "明确指出登贝莱被踢出首发名单这一场上的变化。"
+            }
+          ],
+          "focuses": [
+            {
+              "title": "消除紧张情绪的沟通技巧",
+              "detail": "如何通过对话来缓解听众的恐惧和焦虑感。"
+            },
+            {
+              "title": "对球员表现的积极评价",
+              "detail": "在讨论中给予团队或球员积极、肯定的反馈。"
+            },
+            {
+              "title": "关注关键球员的变化",
+              "detail": "重点追踪特定球员（如登贝莱）在比赛中的角色变化和状态。"
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "情绪管理的重要性",
+              "detail": "在讨论中，首先处理听众的紧张情绪是建立有效沟通的基础。"
+            },
+            {
+              "title": "反馈的真实性",
+              "detail": "积极的评价（如“非常好”）需要与实际情况相匹配，避免空洞的口号。"
+            },
+            {
+              "title": "信息聚焦的准确性",
+              "detail": "在讨论中，确保焦点集中在具体的事件和球员状态上，避免无关的闲聊。"
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\th.srt"
+        },
+        "tr": {
+          "title": "Maçtaki Gerginlik ve Oyuncu Durumu Hakkında Tartışma",
+          "one_liner": "Sohbet, takımın gerginliği, oyuncuların performansı ve saha içindeki yedek değişiklikler üzerine odaklanmaktadır.",
+          "summary": "Videoda gerginlik ve oyuncu durumu tartışılıyor. Konuşmacılar öncelikle neden bu kadar gergin olduklarını sormaya çalışıyor ve herkesin korkularını gidermeye yardımcı oluyor. Ardından, sohbet bir oyuncunun performansına odaklanarak \"Biz iyiyiz\" gibi olumlu geri bildirimler veriyor. Daha sonra, dikkat, Dembele'ye çekiliyor ve onun yedek olarak oyuna girmesi üzerine yorumlar yapılıyor. Bu durum, Mbappe ile etkileşime yol açıyor. Son olarak, tartışma Dembele'nin ilk 11'den çıkarılması olayına odaklanarak, sahadaki değişiklikleri özetliyor.",
+          "outline": [
+            "Gerginliği Azaltmanın İletişim Teknikleri",
+            "Oyuncu Performansına Olumlu Değerlendirme",
+            "Önemli Oyuncuların Değişimlerine Odaklanma"
+          ],
+          "keypoints_intro": "Sohbet, takımın gerginliği, oyuncu performansı ve saha içindeki yedek değişiklikler üzerine odaklanmaktadır.",
+          "key_points": [
+            {
+              "title": "Güven Oluşturmak ve Korkuları Gidermek",
+              "detail": "Konuşmacılar, gerginliğin nedenini sorarak ve dinleyicilerin korkularını gidermeye çalışıyor."
+            },
+            {
+              "title": "Takımın Durumuna Olumlu Değerlendirme",
+              "detail": "Genel performansı yüksekten değerlendirmek, örneğin \"Biz iyiyiz\" veya \"Çok iyi oynuyoruz\" gibi ifadeler kullanmak."
+            },
+            {
+              "title": "Dembele'ye Odaklanma",
+              "detail": "Sohbetin odak noktası, Dembele'nin yedek olarak oyuna girmesi üzerine yoğunlaşmaktadır."
+            },
+            {
+              "title": "Tahmin ve Etkileşim",
+              "detail": "Oyuncuların gol atabileceği konusunda esprili yorumlar yaparak karşılıklı etkileşime yol açmak."
+            },
+            {
+              "title": "Önemli Olayları Kaydetmek",
+              "detail": "Dembele'nin ilk 11'den çıkarılması gibi sahadaki önemli değişiklikleri açıkça belirtmek."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Gerginliği Azaltmanın İletişim Teknikleri",
+              "detail": "Konuşma yoluyla dinleyicilerin korkularını ve endişelerini giderme yöntemleri."
+            },
+            {
+              "title": "Oyuncu Performansına Olumlu Değerlendirme",
+              "detail": "Tartışmada takım veya oyuncuya olumlu ve destekleyici geri bildirimler verme."
+            },
+            {
+              "title": "Önemli Oyuncuların Değişimlerine Odaklanma",
+              "detail": "Belirli oyuncuların (örneğin Dembele) maçtaki rol değişikliklerini ve durumunu takip etme."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "Duygu Yönetiminin Önemi",
+              "detail": "Tartışmada, dinleyicilerin gerginliğini ele almak, etkili iletişimin temelidir."
+            },
+            {
+              "title": "Geri Bildirimin Gerçekliği",
+              "detail": "Olumlu değerlendirmeler (örneğin \"Çok iyi\") gerçeklikle uyumlu olmalı ve boş ifadelerden kaçınılmalıdır."
+            },
+            {
+              "title": "Bilgi Odaklılığının Doğruluğu",
+              "detail": "Tartışmada, belirli olaylara ve oyuncuların durumuna odaklanmak, gereksiz sohbetlerden kaçınmak önemlidir."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\tr.srt"
+        },
+        "vi": {
+          "title": "Về cuộc thảo luận về căng thẳng và tình trạng của cầu thủ",
+          "one_liner": "Cuộc trò chuyện xoay quanh cảm giác căng thẳng của đội, hiệu suất của cầu thủ và sự thay đổi trên sân.",
+          "summary": "Nội dung video tập trung vào việc thảo luận về căng thẳng và tình trạng của cầu thủ. Người phát biểu ban đầu đã hỏi mọi người tại sao họ lại cảm thấy căng thẳng và cố gắng xoa dịu những lo lắng của họ. Sau đó, cuộc trò chuyện chuyển sang đánh giá hiệu suất của một cầu thủ cụ thể, bày tỏ sự hài lòng và đưa ra phản hồi tích cực. Tiếp theo, trọng tâm được đặt vào cầu thủ Dembélé, đề cập đến việc anh ấy đã vào sân thay thế. Một người đã đùa rằng Dembélé có thể ghi bàn, điều này dẫn đến cuộc trò chuyện với Mbappé. Cuối cùng, cuộc thảo luận tập trung vào sự kiện Dembélé bị loại khỏi danh sách xuất phát và kết thúc bằng câu nói \"Chúc mừng\". Tóm lại, cuộc thảo luận đã làm nổi bật những thay đổi trên sân.",
+          "outline": [
+            "Kỹ năng giao tiếp để giảm căng thẳng",
+            "Đánh giá tích cực về hiệu suất của cầu thủ",
+            "Theo dõi sự thay đổi của các cầu thủ quan trọng"
+          ],
+          "keypoints_intro": "Cuộc trò chuyện xoay quanh cảm giác căng thẳng của đội, hiệu suất của cầu thủ và sự thay đổi trên sân.",
+          "key_points": [
+            {
+              "title": "Xây dựng lòng tin và giảm lo lắng",
+              "detail": "Người phát biểu ban đầu hỏi mọi người tại sao họ lại cảm thấy căng thẳng và cố gắng xoa dịu những lo lắng của họ."
+            },
+            {
+              "title": "Đánh giá tích cực về tình trạng của đội",
+              "detail": "Cung cấp sự khẳng định cao cho hiệu suất tổng thể, ví dụ như \"Chúng ta rất tốt\" hoặc \"Tuyệt vời!\""
+            },
+            {
+              "title": "Tập trung vào Dembélé",
+              "detail": "Trọng tâm của cuộc trò chuyện chuyển sang tình hình thay thế của cầu thủ Dembélé trong trận đấu."
+            },
+            {
+              "title": "Dự đoán và tương tác",
+              "detail": "Sử dụng cách nói đùa để gợi ý về khả năng ghi bàn của một cầu thủ, dẫn đến sự tương tác giữa các bên."
+            },
+            {
+              "title": "Ghi lại các sự kiện quan trọng",
+              "detail": "Nhấn mạnh sự thay đổi trên sân: Dembélé bị loại khỏi danh sách xuất phát."
+            }
+          ],
+          "focuses": [
+            {
+              "title": "Kỹ năng giao tiếp để giảm căng thẳng",
+              "detail": "Cách sử dụng cuộc trò chuyện để giảm bớt nỗi sợ hãi và lo lắng cho người nghe."
+            },
+            {
+              "title": "Đánh giá tích cực về hiệu suất của cầu thủ",
+              "detail": "Cung cấp phản hồi tích cực và khẳng định cho đội hoặc cầu thủ trong cuộc thảo luận."
+            },
+            {
+              "title": "Theo dõi sự thay đổi của các cầu thủ quan trọng",
+              "detail": "Tập trung theo dõi vai trò và tình trạng của một cầu thủ cụ thể (ví dụ: Dembélé) trong trận đấu."
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "Tầm quan trọng của việc quản lý cảm xúc",
+              "detail": "Trong cuộc thảo luận, việc xử lý cảm xúc căng thẳng của người nghe là nền tảng để thiết lập giao tiếp hiệu quả."
+            },
+            {
+              "title": "Tính xác thực của phản hồi",
+              "detail": "Phản hồi tích cực (ví dụ: \"Tuyệt vời\") cần phù hợp với tình hình thực tế, tránh những lời lẽ trống rỗng."
+            },
+            {
+              "title": "Độ chính xác của việc tập trung thông tin",
+              "detail": "Trong cuộc thảo luận, hãy đảm bảo rằng trọng tâm được đặt vào các sự kiện và tình trạng cầu thủ cụ thể, tránh những cuộc trò chuyện vô nghĩa."
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\vi.srt"
+        },
+        "zh": {
+          "title": "关于比赛紧张情绪与球员状态的讨论",
+          "one_liner": "对话围绕团队的紧张感、球员表现以及场上替补变动展开。",
+          "summary": "视频内容围绕紧张情绪和球员状态展开讨论。发言者首先询问了大家为何如此紧张，并试图消除大家的恐惧感。随后，对话转向对某位球员的表现评价，表示“我们很好”，并给予了积极的反馈。接着，焦点集中到了登贝莱身上，提到他今天当替补的情况。有人开玩笑地暗示登贝莱可能会进一球，引发了对姆巴佩的互动。最终，讨论落在了登贝莱被踢出首发名单的事件上，并以一句“好的将军”结束了这一段对话，总结了场上的变化。",
+          "outline": [
+            "消除紧张情绪的沟通技巧",
+            "对球员表现的积极评价",
+            "关注关键球员的变化"
+          ],
+          "keypoints_intro": "对话围绕团队的紧张感、球员表现以及场上替补变动展开。",
+          "key_points": [
+            {
+              "title": "建立信任与消除恐惧",
+              "detail": "发言者首先询问大家紧张的原因，并试图消除听众的恐惧感。"
+            },
+            {
+              "title": "积极反馈团队状态",
+              "detail": "对整体表现给予高度肯定，例如使用“我们很好”和“非常好”。"
+            },
+            {
+              "title": "焦点集中于登贝莱",
+              "detail": "对话的重点转向了特定球员（登贝莱）在比赛中的替补情况。"
+            },
+            {
+              "title": "预测与互动",
+              "detail": "通过开玩笑的方式暗示球员可能进球，引发了双方的互动。"
+            },
+            {
+              "title": "记录关键事件发生",
+              "detail": "明确指出登贝莱被踢出首发名单这一场上的变化。"
+            }
+          ],
+          "focuses": [
+            {
+              "title": "消除紧张情绪的沟通技巧",
+              "detail": "如何通过对话来缓解听众的恐惧和焦虑感。"
+            },
+            {
+              "title": "对球员表现的积极评价",
+              "detail": "在讨论中给予团队或球员积极、肯定的反馈。"
+            },
+            {
+              "title": "关注关键球员的变化",
+              "detail": "重点追踪特定球员（如登贝莱）在比赛中的角色变化和状态。"
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "情绪管理的重要性",
+              "detail": "在讨论中，首先处理听众的紧张情绪是建立有效沟通的基础。"
+            },
+            {
+              "title": "反馈的真实性",
+              "detail": "积极的评价（如“非常好”）需要与实际情况相匹配，避免空洞的口号。"
+            },
+            {
+              "title": "信息聚焦的准确性",
+              "detail": "在讨论中，确保焦点集中在具体的事件和球员状态上，避免无关的闲聊。"
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\zh.srt"
+        },
+        "zh-Hant": {
+          "title": "關於比賽緊張情緒與球員狀態的討論",
+          "one_liner": "對話圍繞團隊的緊張感、球員表現以及場上的替補變動展開。",
+          "summary": "影片內容圍繞緊張情緒和球員狀態展開討論。發言者首先詢問大家為何如此緊張，並試圖消除大家的恐懼感。隨後，對話轉向對某位球員的表現評價，表示「我們很好」，並給予了積極的回饋。接著，焦點集中到了登貝萊身上，提到他今天當替補的情況。有人開玩笑地暗示登貝萊可能會進一球，引發了對姆巴佩的互動。最終，討論落在了登貝萊被踢出首發名單的事件上，並以一句「好的將軍」結束了這一段對話，總結了場上的變化。",
+          "outline": [
+            "消除緊張情緒的溝通技巧",
+            "對球員表現的積極評價",
+            "關注關鍵球員的變化"
+          ],
+          "keypoints_intro": "對話圍繞團隊的緊張感、球員表現以及場上的替補變動展開。",
+          "key_points": [
+            {
+              "title": "建立信任與消除恐懼",
+              "detail": "發言者首先詢問大家緊張的原因，並試圖消除聽眾的恐懼感。"
+            },
+            {
+              "title": "積極回饋團隊狀態",
+              "detail": "對整體表現給予高度肯定，例如使用「我們很好」和「非常好」。"
+            },
+            {
+              "title": "焦點集中於登貝萊",
+              "detail": "對話的重點轉向了特定球員（登貝萊）在比賽中的替補情況。"
+            },
+            {
+              "title": "預測與互動",
+              "detail": "透過開玩笑的方式暗示球員可能進球，引發了雙方的互動。"
+            },
+            {
+              "title": "記錄關鍵事件發生",
+              "detail": "明確指出登貝萊被踢出首發名單這一場上的變化。"
+            }
+          ],
+          "focuses": [
+            {
+              "title": "消除緊張情緒的溝通技巧",
+              "detail": "如何透過對話來緩解聽眾的恐懼和焦慮感。"
+            },
+            {
+              "title": "對球員表現的積極評價",
+              "detail": "在討論中給予團隊或球員積極、肯定的回饋。"
+            },
+            {
+              "title": "關注關鍵球員的變化",
+              "detail": "重點追蹤特定球員（如登貝萊）在比賽中的角色變化和狀態。"
+            }
+          ],
+          "hard_points": [
+            {
+              "title": "情緒管理的重要性",
+              "detail": "在討論中，首先處理聽眾的緊張情緒是建立有效溝通的基礎。"
+            },
+            {
+              "title": "回饋的真實性",
+              "detail": "積極的評價（如「非常好」）需要與實際情況相匹配，避免空洞的口號。"
+            },
+            {
+              "title": "資訊聚焦的準確性",
+              "detail": "在討論中，確保焦點集中在具體的事件和球員狀態上，避免不相關的閒聊。"
+            }
+          ],
+          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\zh-Hant.srt"
+        }
+      },
+      "cue_clock": "source",
+      "cues": [
+        {
+          "start": "00:00:00,000",
+          "end": "00:00:01,867",
+          "text": {
+            "ar": "لماذا الجميع متوتر للغاية؟",
+            "de": "Warum sind alle so angespannt?",
+            "en": "Why is everyone so nervous?",
+            "es": "¿Por qué todos están tan nerviosos?",
+            "fr": "Pourquoi tout le monde est si tendu ?",
+            "hi": "लोग इतने क्यों परेशान हैं",
+            "id": "Kenapa semua orang jadi begitu tegang?",
+            "it": "Perché tutti sono così tesi?",
+            "ja": "なぜみんなそんなに緊張してるの？",
+            "ko": "왜 다들 그렇게 긴장해?",
+            "ms": "Kenapa semua orang begitu tegang?",
+            "nl": "Waarom zijn jullie allemaal zo gespannen?",
+            "pl": "Dlaczego wszyscy są tak napięci?",
+            "pt": "Por que todos estão tão nervosos?",
+            "ru": "Почему все такие нервные?",
+            "th": "ทำไมทุกคนถึงตื่นตระหนก",
+            "tr": "Neden herkes bu kadar gergin?",
+            "vi": "Tại sao mọi người lại căng thẳng vậy?",
+            "zh": "为什么大家都这么紧张",
+            "zh-Hant": "為什麼大家都這麼紧張"
+          }
+        },
+        {
+          "start": "00:00:03,933",
+          "end": "00:00:06,533",
+          "text": {
+            "ar": "لا يوجد سبب يجعلكم خائفين مني",
+            "de": "Es gibt keinen Grund, warum ihr Angst haben solltet.",
+            "en": "There's no reason for you to be afraid.",
+            "es": "Supongo que no hay razón para tener miedo de mí.",
+            "fr": "Vous devriez ne pas avoir de raison de craindre",
+            "hi": "मुझे डरने का कोई कारण नहीं होना चाहिए",
+            "id": "Sepertinya tidak ada alasan bagi kalian untuk takut, kan?",
+            "it": "Non dovete avere motivo di paura di me, vero?",
+            "ja": "みんな、私を恐れる理由はないはずだ。",
+            "ko": "다들 나를 두려워할 이유가 없잖아",
+            "ms": "Mungkin tiada alasan untuk anda berasa takut, kan?",
+            "nl": "Jullie zouden geen reden moeten hebben om bang te zijn, toch?",
+            "pl": "Niektórzy nie mają powodu, by się bać mnie, prawda?",
+            "pt": "Vocês não deveriam ter medo de mim, certo?",
+            "ru": "У вас нет причин бояться меня, верно?",
+            "th": "ฉันไม่คิดว่ามีใครต้องกลัวฉัน",
+            "tr": "Herkesin bana korkacak bir sebebi yok, değil mi?",
+            "vi": "Các bạn không có lý do để sợ tôi nhỉ?",
+            "zh": "大家应该没有害怕我的理由吧",
+            "zh-Hant": "大家應該沒有害怕我的理由吧"
+          }
+        },
+        {
+          "start": "00:00:06,733",
+          "end": "00:00:07,733",
+          "text": {
+            "ar": "لا، ليس كذلك",
+            "de": "Nicht wirklich.",
+            "en": "No, no.",
+            "es": "No, no",
+            "fr": "Non, non",
+            "hi": "नहीं",
+            "id": "Tidak sama sekali",
+            "it": "No, non è vero.",
+            "ja": "なし",
+            "ko": "아니야",
+            "ms": "Tidak",
+            "nl": "Nee",
+            "pl": "Nie",
+            "pt": "Não, não",
+            "ru": "Нет, нет.",
+            "th": "ไม่มี",
+            "tr": "Yok",
+            "vi": "Không, không.",
+            "zh": "没没有",
+            "zh-Hant": "沒沒有"
+          }
+        },
+        {
+          "start": "00:00:08,200",
+          "end": "00:00:09,000",
+          "text": {
+            "ar": "نحن بخير",
+            "de": "Wir sind gut.",
+            "en": "We're fine.",
+            "es": "Estamos bien.",
+            "fr": "On va bien",
+            "hi": "हम ठीक हैं",
+            "id": "Kami baik-baik saja",
+            "it": "Stiamo bene.",
+            "ja": "私たちは大丈夫です",
+            "ko": "우리는 괜찮아",
+            "ms": "Kami baik-baik sahaja",
+            "nl": "We zijn goed",
+            "pl": "Jesteśmy w porządku",
+            "pt": "Estamos bem",
+            "ru": "Мы в порядке.",
+            "th": "พวกเราสบายดี",
+            "tr": "Biz iyiyiz",
+            "vi": "Chúng ta ổn thôi.",
+            "zh": "我们很好",
+            "zh-Hant": "我們很好"
+          }
+        },
+        {
+          "start": "00:00:09,200",
+          "end": "00:00:10,067",
+          "text": {
+            "ar": "ممتاز",
+            "de": "Sehr gut.",
+            "en": "Very good.",
+            "es": "Muy bien.",
+            "fr": "Très bien",
+            "hi": "बहुत अच्छा",
+            "id": "Sangat baik",
+            "it": "Molto bene.",
+            "ja": "とてもいい",
+            "ko": "아주 좋아",
+            "ms": "Sangat baik",
+            "nl": "Heel goed",
+            "pl": "Bardzo dobrze",
+            "pt": "Muito bem",
+            "ru": "Очень хорошо.",
+            "th": "ดีมาก",
+            "tr": "Çok iyi",
+            "vi": "Rất tốt.",
+            "zh": "非常好",
+            "zh-Hant": "非常好"
+          }
+        },
+        {
+          "start": "00:00:12,333",
+          "end": "00:00:12,960",
+          "text": {
+            "ar": "نعم",
+            "de": "Ja.",
+            "en": "Yes.",
+            "es": "Sí.",
+            "fr": "Oui",
+            "hi": "हाँ",
+            "id": "Ya",
+            "it": "Sì.",
+            "ja": "うん",
+            "ko": "응",
+            "ms": "Ya",
+            "nl": "Ja",
+            "pl": "Tak",
+            "pt": "Sim",
+            "ru": "Да.",
+            "th": "ใช่",
+            "tr": "Evet",
+            "vi": "Vâng.",
+            "zh": "是的",
+            "zh-Hant": "是的"
+          }
+        },
+        {
+          "start": "00:00:13,000",
+          "end": "00:00:14,267",
+          "text": {
+            "ar": "ممتاز",
+            "de": "Sehr gut.",
+            "en": "Very good.",
+            "es": "Muy bien.",
+            "fr": "Très bien",
+            "hi": "बहुत अच्छा",
+            "id": "Sangat baik",
+            "it": "Molto bene.",
+            "ja": "とてもいい",
+            "ko": "아주 좋아",
+            "ms": "Sangat baik",
+            "nl": "Heel goed",
+            "pl": "Bardzo dobrze",
+            "pt": "Muito bem",
+            "ru": "Очень хорошо.",
+            "th": "ดีมาก",
+            "tr": "Çok iyi",
+            "vi": "Rất tốt.",
+            "zh": "非常好",
+            "zh-Hant": "非常好"
+          }
+        },
+        {
+          "start": "00:00:15,067",
+          "end": "00:00:16,400",
+          "text": {
+            "ar": "ديمبيلي",
+            "de": "Dembélé",
+            "en": "Dembélé",
+            "es": "Dembélé",
+            "fr": "Dembélé",
+            "hi": "डेम्बेले",
+            "id": "Dembele",
+            "it": "Dembélé",
+            "ja": "デンベレ",
+            "ko": "뎀벨레",
+            "ms": "Dembele",
+            "nl": "Dembélé",
+            "pl": "Dembélé",
+            "pt": "Dembélé",
+            "ru": "Дембеле",
+            "th": "เดมเบเล่",
+            "tr": "Dembélé",
+            "vi": "Dembélé",
+            "zh": "登贝莱",
+            "zh-Hant": "登贝莱"
+          }
+        },
+        {
+          "start": "00:00:16,533",
+          "end": "00:00:19,133",
+          "text": {
+            "ar": "هل ستسجل هدفًا اليوم وتستمتع؟",
+            "de": "Du wirst heute ein Tor schießen, genieße es!",
+            "en": "You might score a goal today, enjoy it.",
+            "es": "Hoy puedes marcar un gol y disfrutar, ¿verdad?",
+            "fr": "Tu vas marquer aujourd'hui, profite-en",
+            "hi": "आज तुम एक गोल कर सकते हो, इसका आनंद लो",
+            "id": "Hari ini kamu mungkin mencetak gol, nikmati saja",
+            "it": "Oggi potresti segnare, goditi il momento.",
+            "ja": "今日はゴールを決めて楽しんでね",
+            "ko": "오늘 득점해서 즐기도록 해",
+            "ms": "Hari ini awak mungkin mencetak gol dan berseronok, ya?",
+            "nl": "Vandaag ga je misschien een goal maken, geniet ervan",
+            "pl": "Dziś możesz strzelić gola i dobrze się bawić",
+            "pt": "Você vai marcar um gol hoje e se divertir, certo?",
+            "ru": "Сегодня ты можешь забить гол, наслаждайся!",
+            "th": "วันนี้คุณอาจจะได้ทำประตูและสนุกกับมัน",
+            "tr": "Bugün gol atıp keyif alabilirsin",
+            "vi": "Hôm nay cậu có thể ghi bàn và tận hưởng nhé.",
+            "zh": "今天你可能会进一球好好享受吧",
+            "zh-Hant": "今天你可能會進一球好好享受吧"
+          }
+        },
+        {
+          "start": "00:00:19,467",
+          "end": "00:00:21,267",
+          "text": {
+            "ar": "حقاً؟ شكراً لك مبابي",
+            "de": "Wirklich? Danke, Mbappé.",
+            "en": "Really? Thank you, Mbappé.",
+            "es": "¿En serio? Gracias, Mbappé.",
+            "fr": "Vraiment ? Merci Mbappé",
+            "hi": "सच में? धन्यवाद, म्बापे",
+            "id": "Benarkah? Terima kasih, Mbappe",
+            "it": "Davvero? Grazie, Mbappé.",
+            "ja": "本当に？ありがとう、エムバペ",
+            "ko": "정말? 고마워, 姆바페",
+            "ms": "Benarkah? Terima kasih, Mbappe",
+            "nl": "Echt? Bedankt, Mbappé",
+            "pl": "Naprawdę? Dzięki, Mbappé",
+            "pt": "Sério? Obrigado, Mbappé",
+            "ru": "Правда? Спасибо, Мбапэ.",
+            "th": "จริงเหรอ ขอบคุณนะ มัปเป",
+            "tr": "Gerçekten mi? Teşekkürler Mbappé",
+            "vi": "Thật sao? Cảm ơn cậu, Mbappé.",
+            "zh": "真的吗谢谢你姆巴佩",
+            "zh-Hant": "真的吗谢谢你姆巴佩"
+          }
+        },
+        {
+          "start": "00:00:22,267",
+          "end": "00:00:23,067",
+          "text": {
+            "ar": "مبا",
+            "de": "Mbappé",
+            "en": "Mbapp",
+            "es": "Mbappé",
+            "fr": "Mbappé",
+            "hi": "म्बा",
+            "id": "Mbappé",
+            "it": "Mbappé",
+            "ja": "エムバ",
+            "ko": "姆바",
+            "ms": "Mbappe",
+            "nl": "Mbappé",
+            "pl": "Mbappé",
+            "pt": "Mbappé",
+            "ru": "Мба",
+            "th": "มบาเป่",
+            "tr": "Mbappé",
+            "vi": "Mbapp",
+            "zh": "姆巴",
+            "zh-Hant": "姆巴"
+          }
+        },
+        {
+          "start": "00:00:23,867",
+          "end": "00:00:24,667",
+          "text": {
+            "ar": "بي",
+            "de": "Pé",
+            "en": "Pe",
+            "es": "Pé",
+            "fr": "Pé",
+            "hi": "पे",
+            "id": "Pe",
+            "it": "Pe",
+            "ja": "ペ",
+            "ko": "페",
+            "ms": "Pe",
+            "nl": "Pé",
+            "pl": "Pé",
+            "pt": "Pé",
+            "ru": "Пэ",
+            "th": "เป",
+            "tr": "Pe",
+            "vi": "Pe",
+            "zh": "佩",
+            "zh-Hant": "佩"
+          }
+        },
+        {
+          "start": "00:00:25,600",
+          "end": "00:00:27,400",
+          "text": {
+            "ar": "من الذي تعتقد أنك تتحدث إليه؟",
+            "de": "Wer glaubst du, mit wem du sprichst?",
+            "en": "Who do you think you're talking to?",
+            "es": "¿A quién crees que estás hablando?",
+            "fr": "Qui pensez-vous que vous parlez ?",
+            "hi": "तुम किससे बात कर रहे हो?",
+            "id": "Siapa yang menurutmu sedang kamu bicarakan?",
+            "it": "Chi pensi di star parlando?",
+            "ja": "誰と話していると思ってるの？",
+            "ko": "누구랑 말하고 있는 건 생각해?",
+            "ms": "Siapa yang anda fikir anda bercakap?",
+            "nl": "Wie denk je dat je aan het woord bent?",
+            "pl": "Kogo myślisz, że rozmawiasz?",
+            "pt": "Quem você acha que está falando?",
+            "ru": "Кто вы думаете, с кем разговариваете?",
+            "th": "คุณคิดว่าคุณกำลังคุยกับใคร",
+            "tr": "Kiminle konuştuğunu sanıyorsun?",
+            "vi": "Các bạn đang nói chuyện với ai vậy?",
+            "zh": "你以为你在跟谁说话",
+            "zh-Hant": "你以為你在跟誰說話"
+          }
+        },
+        {
+          "start": "00:00:29,333",
+          "end": "00:00:30,133",
+          "text": {
+            "ar": "دوشان",
+            "de": "Deschamps",
+            "en": "Deschamps",
+            "es": "Deschamps",
+            "fr": "Deschamps",
+            "hi": "डेशम्प्स",
+            "id": "Deschamps",
+            "it": "Deschamps",
+            "ja": "デシャン",
+            "ko": "데샹",
+            "ms": "Deschamps",
+            "nl": "Deschamps",
+            "pl": "Deschamps",
+            "pt": "Deschamps",
+            "ru": "Дешам",
+            "th": "เดชอง",
+            "tr": "Deschamps",
+            "vi": "Deschamps",
+            "zh": "德尚",
+            "zh-Hant": "德尚"
+          }
+        },
+        {
+          "start": "00:00:30,733",
+          "end": "00:00:32,133",
+          "text": {
+            "ar": "ديمبيلي يلعب كبديل اليوم",
+            "de": "Dembélé ist heute Ersatzspieler.",
+            "en": "Dembélé is on the bench today.",
+            "es": "Dembélé es suplente hoy.",
+            "fr": "Dembélé est sur le banc aujourd'hui",
+            "hi": "डेम्बेले आज सब्सी के रूप में खेल रहा है",
+            "id": "Dembele jadi pemain pengganti hari ini",
+            "it": "Dembélé è in panchina oggi.",
+            "ja": "デンベレは今日控え",
+            "ko": "데렝베는 오늘 교체 출전",
+            "ms": "Dembele bermain sebagai pemain gantian hari ini",
+            "nl": "Dembélé speelt vandaag als reserve",
+            "pl": "Dembélé dzisiaj jest rezerwistą",
+            "pt": "Dembélé está no banco hoje",
+            "ru": "Дембеле сегодня в запасе.",
+            "th": "เดมเบเล่เป็นตัวสำรองวันนี้",
+            "tr": "Dembélé bugün yedek kulübede",
+            "vi": "Dembélé sẽ vào thay thế hôm nay.",
+            "zh": "登贝莱今天当替补",
+            "zh-Hant": "登贝莱今天當替補"
+          }
+        },
+        {
+          "start": "00:00:32,467",
+          "end": "00:00:34,133",
+          "text": {
+            "ar": "أخرجه من القائمة الأساسية",
+            "de": "Nimm ihn aus der Startelf",
+            "en": "Get him off the starting lineup.",
+            "es": "Llévalo fuera de la alineación titular.",
+            "fr": "Tu peux le sortir de la première équipe",
+            "hi": "उसे स्टार्टिंग लाइनअप से बाहर करो",
+            "id": "Keluarkan dia dari daftar starting",
+            "it": "Mettilo fuori dalla formazione titolare.",
+            "ja": "彼はスターティングメンバーから外す",
+            "ko": "그를 선발에서 제외해",
+            "ms": "Buang dia daripada senarai utama",
+            "nl": "Zet hem uit de basisopstelling",
+            "pl": "Wypchnij go z podstawowego składu",
+            "pt": "Tire-o da lista principal",
+            "ru": "Выпусти его из стартового состава.",
+            "th": "เอาเขาออกจากรายชื่อผู้เล่น",
+            "tr": "Onu ilk 11'den çıkarın",
+            "vi": "Hãy loại bỏ cậu khỏi danh sách chính thức.",
+            "zh": "把他踢出首发名单",
+            "zh-Hant": "把他踢出首發名單"
+          }
+        },
+        {
+          "start": "00:00:35,600",
+          "end": "00:00:36,467",
+          "text": {
+            "ar": "حسنًا، يا قائد",
+            "de": "Okay, General.",
+            "en": "Okay, General.",
+            "es": "De acuerdo, General.",
+            "fr": "D'accord, Général",
+            "hi": "ठीक है, जनरल",
+            "id": "Bagus, komandan",
+            "it": "Ok, Generale.",
+            "ja": "わかりました、将軍",
+            "ko": "알았어, 장군",
+            "ms": "Baik, General",
+            "nl": "Goede generaal",
+            "pl": "Dobry dowódco",
+            "pt": "Ok, General",
+            "ru": "Хорошо, генерал.",
+            "th": "ท่านแม่ทัพที่ดี",
+            "tr": "İyi komutan",
+            "vi": "Tướng quân tốt.",
+            "zh": "好的将军",
+            "zh-Hant": "好的将军"
+          }
+        }
+      ]
+    },
+    {
+      "platform": "bilibili",
       "video_id": "BV14hAEzRENh",
       "topic": "manual:cli",
       "slug": "第七代导演峰爷原创ai作品的创作与版权实践",
@@ -1357,110 +3055,6 @@
           }
         },
         {
-          "start": "00:00:30,867",
-          "end": "00:00:31,227",
-          "text": {
-            "ar": "عمل أصلي من بطولة المخرج \"فينغ\" (جيل 7)",
-            "de": "Siebte Generation Regisseur Feng Ye Original A",
-            "en": "Original AI work by Director Feng (7th generation)",
-            "es": "Original de la séptima generación, \"Peak",
-            "fr": "Le premier original de Fengye, le septième réalisateur",
-            "hi": "सातवीं पीढ़ी के निर्देशक \"पेन\" का मूल A",
-            "id": "Karya orisinal dari sutradara generasi ke-7, Feng Ye",
-            "it": "Opera originale A del regista della settima generazione Fengye",
-            "ja": "第7代監督峰のオリジナルA",
-            "ko": "7세대 감독 '峰爷'의 원작 A",
-            "ms": "Karya asli oleh Peng Director generasi ke-7 A",
-            "nl": "Original A van de 7e generatie regisseur, Feng Ye",
-            "pl": "Oryginalny A autorstwa 7-ego pokolenia reżysera, Feng Ye",
-            "pt": "A criação original A do Diretor Fengye da 7ª Geração",
-            "ru": "Седьмой режиссер Фэнъе - оригинальный A",
-            "th": "ผู้กำกับรุ่นที่เจ็ด ฟงเย่ หนึ่งสร้างสรรค์ A",
-            "tr": "Yediinci nesil yönetmen \"峰爷\"nin özgün A",
-            "vi": "Đạo diễn thế hệ thứ bảy Phong gia gốc A",
-            "zh": "第七代导演峰爷一原创A",
-            "zh-Hant": "第七代導演峰爷一原创A"
-          }
-        },
-        {
-          "start": "00:00:31,267",
-          "end": "00:00:34,200",
-          "text": {
-            "ar": "عمل اصلي من بطولة المخرج \"فينغ\" (جيل 7)",
-            "de": "Original AI-Kunstwerk, Urheberrechtlich geschützt",
-            "en": "Original AI work by Director Feng (7th generation)",
-            "es": "Obra original de IA del séptimo director Fengye",
-            "fr": "L'œuvre originale IA de Fengye, le septième réalisateur",
-            "hi": "सातवीं पीढ़ी के निर्देशक \"पेन\" का मूल AI कलाकृति",
-            "id": "Karya AI orisinal dari sutradara generasi ke-7, Feng Ye",
-            "it": "Opera AI originale del regista della settima generazione Fengye",
-            "ja": "第7代監督峰のオリジナルAI作品",
-            "ko": "7세대 감독 '峰爷'의 원작 AI 작품",
-            "ms": "Karya AI asal Fengye satu pengarah generasi ketujuh",
-            "nl": "Het originele AI-werk van de Zevende Generatie Regisseur Fengye",
-            "pl": "Oryginalna AI autorstwa 7-ego pokolenia reżysera, Feng Ye",
-            "pt": "Obra original de IA do Diretor Fengye da 7ª Geração",
-            "ru": "Седьмой режиссер Фэнъе - оригинальная AI-работа",
-            "th": "ผลงาน AI สร้างสรรค์โดยผู้กำกับรุ่นที่เจ็ด ฟงเย่ หนึ่ง",
-            "tr": "Yediinci nesil yönetmen \"峰爷\"nin özgün AI eseri",
-            "vi": "Tác phẩm AI gốc của đạo diễn thế hệ thứ bảy Phong gia",
-            "zh": "第七代导演峰爷一原创AI作品",
-            "zh-Hant": "第七代導演峰爷一原创AI作品"
-          }
-        },
-        {
-          "start": "00:00:38,467",
-          "end": "00:00:38,827",
-          "text": {
-            "ar": "صاحب حقوق العمل الأصلي",
-            "de": "Original AI-Kunstwerk, Urheberrechtsinhaber",
-            "en": "Copyright owner of original AI work",
-            "es": "Propietario del derecho de autor de la obra original de IA",
-            "fr": "Propriétaire du droit d'auteur de l'œuvre AI originale",
-            "hi": "मूल AI कलाकृति, कॉपीराइट स्वामी",
-            "id": "Pemilik hak cipta karya AI orisinal",
-            "it": "Proprietario dei diritti dell'opera AI originale",
-            "ja": "オリジナルAI作品　著作権所有者",
-            "ko": "원작 AI 작품, 저작권 소유자",
-            "ms": "Pemilik hak cipta karya AI asli",
-            "nl": "Eigenaar van het originele AI-werk",
-            "pl": "Właściciel oryginalnego dzieła AI",
-            "pt": "Obra original de IA, proprietário dos direitos",
-            "ru": "Оригинальная AI-работа, авторские права принадлежат",
-            "th": "ผู้สร้างสรรค์ผลงาน AI ต้นฉบับ เจ้าของลิขสิทธิ์",
-            "tr": "Özgün AI eseri, telif hakkı sahibi",
-            "vi": "Chủ sở hữu bản quyền tác phẩm AI gốc",
-            "zh": "原创AI作品 版权所有者",
-            "zh-Hant": "原创AI作品 版权所有者"
-          }
-        },
-        {
-          "start": "00:00:38,867",
-          "end": "00:00:39,667",
-          "text": {
-            "ar": "صاحب حقوق العمل الأصلي",
-            "de": "Ein Original-KI-Werk, Urheberrechte vorbehalten.",
-            "en": "Owner of copyright for original AI work",
-            "es": "Propietario del derecho de autor de la obra original de IA",
-            "fr": "Propriétaire du droit d'auteur de l'œuvre AI originale",
-            "hi": "मूल AI कलाकृति, कॉपीराइट स्वामी",
-            "id": "Pemilik hak cipta karya AI orisinal",
-            "it": "Proprietario dei diritti dell'opera AI originale",
-            "ja": "オリジナルAI作品　権利所有者",
-            "ko": "원작 AI 작품, 저작권 소유자",
-            "ms": "Pemilik hak cipta karya AI asli",
-            "nl": "Beheerder van de rechten voor het originele AI-werk",
-            "pl": "Właściciel praw do oryginalnej AI",
-            "pt": "Obra original de IA, proprietário dos direitos",
-            "ru": "Оригинальная работа, авторские права принадлежат владельцу.",
-            "th": "ผู้สร้างสรรค์ผลงาน AI ต้นฉบับ เจ้าของลิขสิทธิ์",
-            "tr": "Özgün AI eseri, telif hakkı sahibi",
-            "vi": "Chủ sở hữu quyền sử dụng tác phẩm AI gốc",
-            "zh": "一原创AI作品 服权所有者",
-            "zh-Hant": "一原创AI作品 服权所有者"
-          }
-        },
-        {
           "start": "00:00:55,000",
           "end": "00:00:57,000",
           "text": {
@@ -1484,1660 +3078,6 @@
             "vi": "HẾT",
             "zh": "剧终",
             "zh-Hant": "劇終"
-          }
-        }
-      ]
-    },
-    {
-      "platform": "bilibili",
-      "video_id": "BV1P6N76qEuJ",
-      "topic": "general",
-      "slug": "bv1p6n76qeuj",
-      "canonical_url": "https://www.bilibili.com/video/BV1P6N76qEuJ",
-      "embed_url": "https://player.bilibili.com/player.html?bvid=BV1P6N76qEuJ&high_quality=1&danmaku=0",
-      "source_lang": "zh",
-      "title_src": "如何管理紧张情绪与积极肯定",
-      "author": null,
-      "locales": {
-        "ar": {
-          "title": "حوار مريح: التخفيف من التوتر ومناقشة رياضية",
-          "one_liner": "من خلال التفاعل الإيجابي، تم التعبير عن تخفيف التوتر والتحدث بشكل مريح حول المنافسات الرياضية.",
-          "summary": "تركز هذه المقاطع على سؤال رئيسي وهو \"لماذا الجميع متوتر؟\". يحاول المتحدث الرد على هذا التوتر، مع التأكيد على أنه لا يوجد سبب للخوف. ثم ينتقل الحوار إلى محادثة إيجابية، حيث يعبر الطرفان عن مشاعر \"نحن بخير\" و \"ممتاز\". في المحادثات اللاحقة، تم ذكر اللاعب ديمبيلي، وتم التطرق إليه بطريقة مريحة، بالإضافة إلى التعبير عن الامتنان لمباب. وأخيرًا، انتقلت المحادثة إلى مناقشة بشأن خط الفريق الاحتياطي، حيث تم ذكر أن ديمبيلي لعب كبديل وفُصل من التشكيلة الأساسية، وانتهى الحوار بعبارة \"جيد يا قائد\".",
-          "outline": [
-            "التخفيف من القلق والخوف",
-            "التأكيد العاطفي الإيجابي",
-            "مناقشة رياضية مركزة"
-          ],
-          "keypoints_intro": "من خلال التفاعل الإيجابي، تم التعبير عن تخفيف التوتر والتحدث بشكل مريح حول المنافسات الرياضية.",
-          "key_points": [
-            {
-              "title": "التخفيف من التوتر",
-              "detail": "يتناول المتحدث سؤال \"لماذا الجميع متوتر؟\" ويؤكد على عدم وجود سبب للخوف."
-            },
-            {
-              "title": "تأكيد المشاعر المتبادلة",
-              "detail": "يعبر الطرفان عن مشاعر إيجابية من خلال التفاعل، مثل \"نحن بخير\" و \"ممتاز\"."
-            },
-            {
-              "title": "ذكر اللاعبين",
-              "detail": "تم ذكر اللاعب ديمبيلي والتعبير عن الامتنان لمباب."
-            },
-            {
-              "title": "معلومات بشأن خط الفريق الاحتياطي",
-              "detail": "تم مناقشة أن ديمبيلي لعب كبديل وفُصل من التشكيلة الأساسية."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "التخفيف من القلق والخوف",
-              "detail": "يركز الحوار على الرد على سؤال \"لماذا الجميع متوتر؟\" وتقديم الراحة النفسية."
-            },
-            {
-              "title": "التأكيد العاطفي الإيجابي",
-              "detail": "يعبر الطرفان عن مشاعر إيجابية من خلال التعبير عن \"نحن بخير\" و \"ممتاز\"."
-            },
-            {
-              "title": "مناقشة رياضية مركزة",
-              "detail": "يتضمن المحتوى تفاعلات مريحة مع اللاعبين (ديمبيلي ومباب)، بالإضافة إلى مناقشة بشأن خط الفريق الاحتياطي."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "فهم طبيعة المحتوى",
-              "detail": "هذا المحتوى ليس تعليميًا أو تقنيًا، بل هو محادثة عاطفية مريحة."
-            },
-            {
-              "title": "تركيز المعلومات",
-              "detail": "يركز على المشاعر والتفاعلات الاجتماعية بدلاً من استراتيجيات أو تحليل البيانات الرياضية."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ar.srt"
-        },
-        "de": {
-          "title": "Wie man Spannungsgefühle und positive Affirmationen bewältigt",
-          "one_liner": "Durch positive Selbstbestätigungen können Ängste beseitigt und entschlossene Entscheidungen getroffen werden.",
-          "summary": "Das Video beginnt mit der Untersuchung der Ursachen von Spannungsgefühlen und betont, dass es keinen Grund für Angst geben sollte. Anschließend wird auf positive Affirmationen eingegangen, insbesondere auf die Aussage 'Wir sind gut', und diese wird noch verstärkt durch die Aussage 'Sehr gut'. Als Antwort darauf wird 'Ja' bestätigt und die Bewertung erneut auf 'Sehr gut' gesetzt. Im Anschluss wird der spezifische Fall des Fußballspielers Dembélé erwähnt, nämlich dass er 'heute als Ersatzspieler eingesetzt wurde'. Abschließend gibt das Video eine klare Anweisung: 'Er muss aus dem Kader entfernt werden', zusammengefasst mit der kraftvollen Aussage 'Guter General'.",
-          "outline": [
-            "Psychologische Grundlagen zur Beseitigung von Angst",
-            "Die Kraft positiver Affirmationen",
-            "Transformation von Emotionen in Handlungen"
-          ],
-          "keypoints_intro": "Durch positive Selbstbestätigungen können Ängste beseitigt und entschlossene Entscheidungen getroffen werden.",
-          "key_points": [
-            {
-              "title": "Der Ausgangspunkt zur Beseitigung von Angst",
-              "detail": "Die Bestätigung, dass es keinen Grund für Angst gibt, ist der erste Schritt zur Bewältigung von Spannungsgefühlen."
-            },
-            {
-              "title": "Positive Affirmationen",
-              "detail": "Durch die Verwendung von Begriffen wie 'Wir sind gut' und 'Sehr gut' wird ein positiver Zustand ausgedrückt."
-            },
-            {
-              "title": "Bestätigung und Verstärkung",
-              "detail": "Durch bestätigende Antworten wird der aktuelle Zustand weiter bestätigt und mit einer höheren Bewertung versehen."
-            },
-            {
-              "title": "Klare Anweisungen",
-              "detail": "Nach der positiven Einstellung werden klare, entschlossene Handlungsanweisungen gegeben, z. B. die Forderung, Dembélé aus dem Kader zu entfernen."
-            },
-            {
-              "title": "Kraftvolle Zusammenfassung",
-              "detail": "Mit einer kraftvollen Zusammenfassung wird die Handlung mit Autorität versehen."
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Psychologische Grundlagen zur Beseitigung von Angst",
-              "detail": "Zunächst muss bestätigt werden, dass es keinen Grund für Angst gibt, um ein selbstbewusstes Gefühl zu entwickeln."
-            },
-            {
-              "title": "Die Kraft positiver Bestätigung",
-              "detail": "Durch die wiederholte Verwendung positiver Begriffe kann das eigene Gefühl und den Zustand verstärkt werden."
-            },
-            {
-              "title": "Transformation von Emotionen in Handlungen",
-              "detail": "Die positive Einstellung muss in klare, entschlossene Anweisungen und Handlungen umgewandelt werden."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Trennung von Emotionen und Fakten",
-              "detail": "Es ist wichtig, die Quelle der Spannungsgefühle von den tatsächlich existierenden objektiven Gründen zu unterscheiden, um Fehler aufgrund von Angst zu vermeiden."
-            },
-            {
-              "title": "Die Authentizität positiver Begriffe",
-              "detail": "Es ist sicherzustellen, dass die verwendeten positiven Begriffe aufrichtig sind und nicht nur leere Phrasen, um ihre psychologische Wirkung zu entfalten."
-            },
-            {
-              "title": "Die Entschlossenheit der Anweisungen",
-              "detail": "Nach dem Ausdruck von Emotionen müssen die Handlungsanweisungen klar und eindeutig sein, um Mehrdeutigkeiten zu vermeiden."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\de.srt"
-        },
-        "en": {
-          "title": "How to manage nervous emotions and positive affirmation",
-          "one_liner": "By using positive self-affirmations, you can eliminate fear and make decisive decisions.",
-          "summary": "The video first explores the reasons behind anxiety, emphasizing that there is no reason to be afraid. It then transitions to positive affirmations, such as saying 'We are good' and further reinforcing this with 'We are very good'. A confirmatory response of 'Yes' is used, followed by another affirmation of 'Very good'. The video then introduces the specific context of player Dembele, mentioning that he 'is playing as a substitute today'. Finally, the video concludes with a decisive instruction to 'kick him out of the starting lineup', ending with a powerful summary: 'Good general'.",
-          "outline": [
-            "Psychological basis for eliminating fear",
-            "The power of positive affirmations",
-            "Transforming emotions into action"
-          ],
-          "keypoints_intro": "By using positive self-affirmations, you can eliminate fear and make decisive decisions.",
-          "key_points": [
-            {
-              "title": "The starting point for eliminating fear",
-              "detail": "Confirm that you have no reason to be afraid, which is the first step in managing anxiety."
-            },
-            {
-              "title": "Creating positive affirmations",
-              "detail": "Use phrases such as 'We are good' and 'We are very good' to express a positive state."
-            },
-            {
-              "title": "Confirming and reinforcing",
-              "detail": "Further confirm the current situation and give higher-level evaluations through affirmative responses."
-            },
-            {
-              "title": "Clear instructions",
-              "detail": "After expressing emotions, provide clear and decisive action instructions, such as requesting to kick him out of the starting lineup."
-            },
-            {
-              "title": "Summarize with power",
-              "detail": "End with a powerful summary to give the action authority."
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Psychological basis for eliminating fear",
-              "detail": "First, confirm that there is no reason to be afraid, establishing a confident mindset."
-            },
-            {
-              "title": "The power of positive affirmations",
-              "detail": "Use positive vocabulary repeatedly to reinforce your feelings and state."
-            },
-            {
-              "title": "Transforming emotions into action",
-              "detail": "Convert a positive mindset into clear, decisive instructions and actions."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Separating emotions from facts",
-              "detail": "Distinguish between the source of anxiety and the actual objective reasons, avoiding making incorrect judgments based on fear."
-            },
-            {
-              "title": "The authenticity of affirmation vocabulary",
-              "detail": "Ensure the positive affirmations used are sincere, not empty slogans, to exert their psychological effect."
-            },
-            {
-              "title": "The decisiveness of instructions",
-              "detail": "After expressing emotions, the action instructions must be clear and unambiguous."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\en.srt"
-        },
-        "es": {
-          "title": "Cómo gestionar la ansiedad y afirmar positivamente",
-          "one_liner": "A través de afirmaciones positivas, se puede eliminar el miedo y tomar decisiones firmes.",
-          "summary": "El video explora primero las causas de la ansiedad, enfatizando que no hay motivos para tener miedo. Luego, se centra en las afirmaciones positivas, utilizando frases como 'nosotros estamos bien' y reforzando esto con 'estamos muy bien'. Posteriormente, se confirma con un 'sí', seguido de una nueva valoración positiva. A continuación, el video introduce un contexto específico: el jugador Dembélé, mencionando que 'hoy está en la banca'. Finalmente, el contenido concluye con una instrucción directa: 'quítalo del once titular', y termina con una conclusión poderosa: '¡Buen general!'",
-          "outline": [
-            "Las bases psicológicas para eliminar el miedo",
-            "El poder de las afirmaciones positivas",
-            "La transformación de la emoción en acción"
-          ],
-          "keypoints_intro": "A través de afirmaciones positivas, se puede eliminar el miedo y tomar decisiones firmes.",
-          "key_points": [
-            {
-              "title": "El punto de partida para eliminar el miedo",
-              "detail": "Confirmar que no hay motivos para tener miedo es el primer paso para superar la ansiedad."
-            },
-            {
-              "title": "Crear afirmaciones positivas",
-              "detail": "Utilizar frases como 'nosotros estamos bien' y 'estamos muy bien' para expresar un estado positivo."
-            },
-            {
-              "title": "Confirmación y refuerzo",
-              "detail": "Confirmar la situación actual y darle una valoración aún mayor a través de respuestas afirmativas."
-            },
-            {
-              "title": "Instrucciones claras",
-              "detail": "Después de expresar las emociones, dar instrucciones de acción claras y precisas, como exigir que se elimine del once titular."
-            },
-            {
-              "title": "Conclusión poderosa",
-              "detail": "Terminar con una conclusión poderosa para darle autoridad a la acción."
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Las bases psicológicas para eliminar el miedo",
-              "detail": "Primero, es necesario confirmar que no hay motivos para tener miedo, lo que ayuda a construir la confianza en uno mismo."
-            },
-            {
-              "title": "El poder de las afirmaciones positivas",
-              "detail": "Utilizar repetidamente palabras y frases positivas para reforzar los sentimientos y el estado de ánimo."
-            },
-            {
-              "title": "La transformación de la emoción en acción",
-              "detail": "Convertir la mentalidad positiva en instrucciones y acciones claras y firmes."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Separar las emociones de los hechos",
-              "detail": "Distinguir entre las causas de la ansiedad y las razones objetivas reales, evitando tomar decisiones basadas en el miedo."
-            },
-            {
-              "title": "La autenticidad de las palabras positivas",
-              "detail": "Asegurarse de que las afirmaciones positivas sean genuinas y no solo frases vacías, para que tengan un efecto psicológico real."
-            },
-            {
-              "title": "La claridad de las instrucciones",
-              "detail": "Las instrucciones deben ser claras e inequívocas después de expresar las emociones, evitando la ambigüedad."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\es.srt"
-        },
-        "fr": {
-          "title": "Comment gérer le stress et renforcer la confiance en soi",
-          "one_liner": "En utilisant des affirmations positives, il est possible d'éliminer la peur et de prendre des décisions décisives.",
-          "summary": "La vidéo commence par explorer les causes du stress et souligne qu'il n'y a aucune raison de craindre quoi que ce soit. Ensuite, elle se concentre sur l'utilisation d'affirmations positives telles que « nous sommes bien » et « c'est très bien », en insistant sur leur importance. Un exemple concret est donné avec le joueur Dembélé, qui fait une apparition en tant qu'entrant. Enfin, la vidéo se termine par une instruction claire : « Le faire sortir de la première équipe », suivie d'une conclusion puissante : « Bon général ».",
-          "outline": [
-            "Les bases psychologiques pour surmonter la peur",
-            "La puissance des affirmations positives",
-            "Transformer les émotions en actions"
-          ],
-          "keypoints_intro": "En utilisant des affirmations positives, il est possible d'éliminer la peur et de prendre des décisions décisives.",
-          "key_points": [
-            {
-              "title": "Le point de départ pour surmonter la peur",
-              "detail": "Confirmer qu'il n'y a aucune raison de craindre quoi que ce soit, est la première étape pour gérer le stress."
-            },
-            {
-              "title": "Créer des affirmations positives",
-              "detail": "Utiliser des expressions telles que « nous sommes bien » et « c'est très bien », afin d'exprimer un état positif."
-            },
-            {
-              "title": "Confirmer et renforcer",
-              "detail": "En répondant positivement, il est possible de confirmer la situation actuelle et de lui attribuer une valeur encore plus élevée."
-            },
-            {
-              "title": "Donner des instructions claires",
-              "detail": "Après avoir exprimé ses émotions, il faut donner des instructions d'action claires et précises, par exemple, demander de faire sortir un joueur de la première équipe."
-            },
-            {
-              "title": "Conclusion puissante",
-              "detail": "Il est possible de conclure avec une phrase forte pour donner du poids à l'action."
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Les bases psychologiques pour surmonter la peur",
-              "detail": "Il faut d'abord confirmer qu'il n'y a aucune raison de craindre quoi que ce soit, afin de renforcer la confiance en soi."
-            },
-            {
-              "title": "La puissance des affirmations positives",
-              "detail": "En utilisant répétitivement des mots positifs, il est possible de renforcer ses propres sentiments et son état d'esprit."
-            },
-            {
-              "title": "Transformer les émotions en actions",
-              "detail": "Il s'agit de transformer un état émotionnel positif en instructions claires et décisives, par exemple, demander de faire sortir un joueur de la première équipe."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Séparer les émotions des faits",
-              "detail": "Il faut distinguer la source du stress et les raisons objectives, afin d'éviter de prendre des décisions basées sur la peur."
-            },
-            {
-              "title": "La sincérité des mots positifs",
-              "detail": "Il est important que les affirmations positives soient sincères et authentiques, afin qu'elles aient un effet psychologique réel."
-            },
-            {
-              "title": "Fermeté des instructions",
-              "detail": "Les instructions d'action doivent être claires et précises après avoir exprimé ses émotions, afin d'éviter toute ambiguïté."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\fr.srt"
-        },
-        "hi": {
-          "title": "आरामदायक बातचीत: तनाव को कम करना और खेल पर चर्चा",
-          "one_liner": "सकारात्मक बातचीत के माध्यम से, तनाव की भावनाओं को कम करने और खेल प्रतियोगिता पर एक आरामदायक चर्चा व्यक्त की गई।",
-          "summary": "इस वीडियो में मुख्य रूप से एक प्रश्न पर ध्यान केंद्रित किया गया है, अर्थात् \"लोग इतने तनावग्रस्त क्यों हैं?\" वक्ता इस तनाव को दूर करने का प्रयास करता है और बताता है कि लोगों को डरने का कोई कारण नहीं होना चाहिए। इसके बाद बातचीत सकारात्मक आदान-प्रदान में बदल जाती है, जहाँ दोनों पक्ष एक दूसरे की पुष्टि करते हैं और \"हम अच्छे हैं\" और \"बहुत अच्छा\" जैसे भाव व्यक्त करते हैं। बाद में, बातचीत में खिलाड़ी डेनबेले का उल्लेख किया गया है, और उसे म्बापे के प्रति आभार व्यक्त किया गया है। अंत में, सामग्री को रिप्लेसमेंट बेंच पर चर्चा में बदल दिया गया है, जहाँ डेनबेले की आज रिप्लेसमेंट के रूप में खेलने और शुरुआती लाइनअप से बाहर होने की बात की गई है। बातचीत \"अच्छा जनरल\" कहकर समाप्त होती है।",
-          "outline": [
-            "चिंता और भय को कम करना",
-            "सकारात्मक भावनात्मक पुष्टि",
-            "खेल पर ध्यान केंद्रित चर्चा"
-          ],
-          "keypoints_intro": "सकारात्मक बातचीत के माध्यम से, तनाव की भावनाओं को कम करने और खेल प्रतियोगिता पर एक आरामदायक चर्चा व्यक्त की गई।",
-          "key_points": [
-            {
-              "title": "तनाव कम करना",
-              "detail": "वक्ता \"लोग इतने तनावग्रस्त क्यों हैं?\" इस प्रश्न का उत्तर देता है और बताता है कि लोगों को डरने का कोई कारण नहीं होना चाहिए।"
-            },
-            {
-              "title": "एक दूसरे की पुष्टि करना",
-              "detail": "दोनों पक्ष सकारात्मक भावनाओं को व्यक्त करते हैं, जैसे \"हम अच्छे हैं\" और \"बहुत अच्छा\"।"
-            },
-            {
-              "title": "खिलाड़ियों का उल्लेख",
-              "detail": "बातचीत में खिलाड़ी डेनबेले और म्बापे के प्रति आभार व्यक्त किया गया है।"
-            },
-            {
-              "title": "रिप्लेसमेंट बेंच की जानकारी",
-              "detail": "डेनबेले की आज रिप्लेसमेंट के रूप में खेलने और शुरुआती लाइनअप से बाहर होने की स्थिति पर चर्चा की गई है।"
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "चिंता और भय को कम करना",
-              "detail": "बातचीत का मुख्य विषय \"लोग इतने तनावग्रस्त क्यों हैं?\" इस प्रश्न का उत्तर देना और भावनात्मक रूप से समर्थन प्रदान करना है।"
-            },
-            {
-              "title": "सकारात्मक भावनात्मक पुष्टि",
-              "detail": "दोनों पक्ष \"हम अच्छे हैं\" और \"बहुत अच्छा\" जैसे भावों के माध्यम से एक सकारात्मक और मैत्रीपूर्ण बातचीत का माहौल बनाते हैं।"
-            },
-            {
-              "title": "खेल पर ध्यान केंद्रित चर्चा",
-              "detail": "इसमें खिलाड़ी (डेनबेले, म्बापे) की हल्की बातचीत और खेल में रिप्लेसमेंट बेंच की स्थिति शामिल है।"
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "सामग्री का स्वभाव को समझना",
-              "detail": "इस वीडियो की सामग्री विशिष्ट कदम या तकनीकी मार्गदर्शन प्रदान नहीं करती है, बल्कि यह एक आरामदायक बातचीत के माध्यम से भावनात्मक आदान-प्रदान है।"
-            },
-            {
-              "title": "जानकारी पर ध्यान केंद्रित करना",
-              "detail": "मुख्य ध्यान भावनाओं और सामाजिक संपर्क पर है, न कि विशिष्ट खेल रणनीति या डेटा विश्लेषण पर।"
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\hi.srt"
-        },
-        "id": {
-          "title": "Percakapan Santai: Mengurangi Kecemasan dan Diskusi Olahraga",
-          "one_liner": "Melalui interaksi positif, mengungkapkan pengurangan perasaan cemas dan diskusi olahraga yang santai.",
-          "summary": "Video ini berpusat pada pertanyaan, yaitu \"Mengapa semua orang begitu tegang\". Pembicara mencoba merespons kecemasan tersebut, menyatakan bahwa tidak ada alasan untuk takut. Kemudian, percakapan beralih ke interaksi positif, dengan kedua belah pihak saling menegaskan perasaan \"kami baik-baik saja\" dan \"sangat baik\". Dalam interaksi selanjutnya, disebutkan pemain Mbappe, serta ungkapan apresiasi terhadap Mbappe. Terakhir, konten bergeser ke diskusi tentang bangku cadangan, menyebutkan bahwa Mbappe bermain sebagai pengganti dan dikeluarkan dari starting lineup, dan diakhiri dengan kalimat \"Baik, jenderal\".",
-          "outline": [
-            "Mengurangi kecemasan dan ketakutan",
-            "Penegasan emosional positif",
-            "Diskusi fokus olahraga"
-          ],
-          "keypoints_intro": "Melalui interaksi positif, mengungkapkan pengurangan perasaan cemas dan diskusi olahraga yang santai.",
-          "key_points": [
-            {
-              "title": "Mengurangi kecemasan",
-              "detail": "Pembicara merespons pertanyaan \"Mengapa semua orang begitu tegang\" dan menyatakan bahwa tidak ada alasan untuk takut."
-            },
-            {
-              "title": "Saling menegaskan perasaan",
-              "detail": "Kedua belah pihak mengungkapkan perasaan positif melalui percakapan, seperti \"kami baik-baik saja\" dan \"sangat baik\"."
-            },
-            {
-              "title": "Penyebutan pemain",
-              "detail": "Percakapan menyebut pemain Dembele dan ucapan terima kasih kepada Mbappé."
-            },
-            {
-              "title": "Informasi bangku cadangan",
-              "detail": "Membahas situasi Dembele bermain sebagai pengganti hari ini dan dikeluarkan dari daftar utama."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Mengurangi kecemasan dan ketakutan",
-              "detail": "Inti dari percakapan adalah merespons pertanyaan \"Mengapa semua orang begitu tegang\" dan memberikan kenyamanan secara psikologis."
-            },
-            {
-              "title": "Penegasan emosional positif",
-              "detail": "Kedua belah pihak membangun suasana komunikasi yang positif dan ramah dengan saling mengungkapkan perasaan \"kami baik-baik saja\" dan \"sangat baik\"."
-            },
-            {
-              "title": "Diskusi fokus olahraga",
-              "detail": "Konten melibatkan interaksi pemain (Mbappe, Mbappe) secara santai, serta situasi di bangku cadangan dalam pertandingan."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Pemahaman sifat konten",
-              "detail": "Konten video ini bukan untuk memberikan langkah atau instruksi teknis, melainkan untuk melakukan interaksi emosional dalam bentuk percakapan yang santai."
-            },
-            {
-              "title": "Fokus informasi terpusat",
-              "detail": "Fokusnya adalah pada emosi dan interaksi sosial, bukan strategi pertandingan atau analisis data tertentu."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\id.srt"
-        },
-        "it": {
-          "title": "Conversazione rilassata: eliminare la tensione e comunicare sullo sport",
-          "one_liner": "Attraverso l'interazione positiva, hanno alleviato la tensione e discusso liberamente della partita sportiva.",
-          "summary": "Questo video si concentra su una domanda: 'Perché siete tutti così nervosi'. L'oratore cerca di rispondere a questa ansia e afferma che non ci sono motivi per avere paura. Successivamente la conversazione diventa positiva, entrambe le parti si confermano, esprimendo sentimenti di 'stiamo bene' e 'molto bene'. Durante l'interazione successiva, vengono menzionati i giocatori Dembele e il suo possibile gol, oltre alla gratitudine verso Mbappé. Infine, il discorso si sposta sulla panchina, menzionando che Dembele è entrato come sostituto oggi e non è stato incluso nella lista dei titolari, concludendo con 'Ottimo capitano'.",
-          "outline": [
-            "Eliminare ansia e paura",
-            "Affermazioni emotive positive",
-            "Discussione sul focus sportivo"
-          ],
-          "keypoints_intro": "Attraverso l'interazione positiva, hanno alleviato la tensione e discusso liberamente della partita sportiva.",
-          "key_points": [
-            {
-              "title": "Eliminare la tensione",
-              "detail": "L'oratore ha risposto al dubbio 'Perché siete tutti così nervosi', affermando che non ci sono motivi per avere paura."
-            },
-            {
-              "title": "Confermare i sentimenti reciproci",
-              "detail": "Entrambe le parti hanno espresso emozioni positive attraverso la conversazione, come 'stiamo bene' e 'molto bene'."
-            },
-            {
-              "title": "Menzione dei giocatori",
-              "detail": "La conversazione ha menzionato il giocatore Dembele e la gratitudine verso Mbappé."
-            },
-            {
-              "title": "Informazioni sulla panchina",
-              "detail": "Hanno discusso la situazione in cui Dembele è entrato come sostituto oggi e non è stato incluso nella lista dei titolari."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Eliminare ansia e paura",
-              "detail": "Il cuore della conversazione è rispondere al dubbio 'Perché siete tutti così nervosi' e offrire conforto psicologico."
-            },
-            {
-              "title": "Affermazioni emotive positive",
-              "detail": "Entrambe le parti hanno creato un'atmosfera positiva e amichevole esprimendo reciprocamente 'stiamo bene' e 'molto bene'."
-            },
-            {
-              "title": "Discussione sul focus sportivo",
-              "detail": "Il contenuto riguarda l'interazione rilassata tra i giocatori (Dembele, Mbappé) e la situazione in panchina durante la partita."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Comprensione della natura del contenuto",
-              "detail": "Il contenuto di questo video non fornisce istruzioni o guida tecniche specifiche, ma una comunicazione emotiva attraverso una conversazione rilassata."
-            },
-            {
-              "title": "Focus informativo concentrato",
-              "detail": "L'attenzione è rivolta alle emozioni e all'interazione sociale, non alle strategie o ai dati specifici della partita."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\it.srt"
-        },
-        "ja": {
-          "title": "緊張状態を管理し、ポジティブな肯定を活用する方法",
-          "one_liner": "積極的な自己肯定を通じて、恐怖を取り除き、決断を下すことができる。",
-          "summary": "動画はまず、緊張状態の原因を探り、誰も恐れる理由がないことを強調します。その後、内容がポジティブな肯定へと転換し、『私たちは大丈夫』と繰り返し述べ、さらに『とても素晴らしい』という評価を与えます。次に、肯定的な回答を通じて『はい』を確認し、再び『とても素晴らしい』と評価します。その後、動画はサッカー選手の登贝莱に関する具体的な状況を紹介し、『彼は今日の控え選手だ』と述べています。最後に、内容を明確な指示で締めくくり、『彼を先発メンバーから外せ』と要求し、『良い将軍』という力強い結論で締めくくります。",
-          "outline": [
-            "恐怖を取り除く心理的根拠",
-            "ポジティブな肯定の力の探求",
-            "感情から行動への転換"
-          ],
-          "keypoints_intro": "積極的な自己肯定を通じて、恐怖を取り除き、決断を下すことができる。",
-          "key_points": [
-            {
-              "title": "恐怖の起点を取り除く",
-              "detail": "自分が恐れる理由がないことを確認し、緊張状態を解消するための第一歩を踏む。"
-            },
-            {
-              "title": "ポジティブな肯定を確立する",
-              "detail": "'私たちは大丈夫'や『とても素晴らしい』などの言葉を使って、積極的な状態を表現する。"
-            },
-            {
-              "title": "確認と強化を行う",
-              "detail": "肯定的な回答を通じて現状を確認し、さらに高いレベルでの評価を与える。"
-            },
-            {
-              "title": "明確な指示を出す",
-              "detail": "肯定的な感情の後、具体的な行動指示を出します。例えば、先発メンバーから外すように要求する。"
-            },
-            {
-              "title": "力のまとめ",
-              "detail": "効果的な結論で締めくくり、行動に権威を与える。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "恐怖を取り除く心理的根拠",
-              "detail": "まず、恐れる理由がないことを確認し、自信を持つ心構えを築く。"
-            },
-            {
-              "title": "ポジティブな肯定の力の探求",
-              "detail": "繰り返し、肯定的な言葉を使って自己の感情や状態を強化する。"
-            },
-            {
-              "title": "感情から行動への転換",
-              "detail": "ポジティブな感情を明確で断固とした指示と行動に変換する。"
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "感情と現実の分離",
-              "detail": "緊張状態の原因と、実際に存在する客観的な理由を区別し、恐怖に基づいて誤った判断をしないようにする。"
-            },
-            {
-              "title": "肯定語彙の真実性",
-              "detail": "使用する肯定的な言葉が、誠実で本物であることを確認し、心理的な効果を発揮させる。"
-            },
-            {
-              "title": "指示の断固たる実行",
-              "detail": "感情を表現した後、行動指示は明確かつ曖昧さのないものでなければならない。"
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ja.srt"
-        },
-        "ko": {
-          "title": "긴장감을 관리하고 긍정적인 확언을 하는 방법",
-          "one_liner": "긍정적인 자기 확언을 통해 두려움을 없애고 단호한 결정을 내릴 수 있습니다.",
-          "summary": "영상은 먼저 긴장감의 원인을 탐구하고, 모든 사람이 두려워할 이유가 없다는 점을 강조합니다. 다음으로 긍정적인 확언인 '우리는 괜찮아'를 사용하고, 이를 더욱 강화하여 '정말 잘 해내'라고 말합니다. 그런 다음, '예'라는 답변을 통해 상황을 확인하고, 다시 한번 '정말 잘 해내'라는 평가를 제공합니다. 이후 영상은 축구 선수 뎀벨에 대한 구체적인 상황을 언급하며, '오늘 교체로 출전'이라고 설명합니다. 마지막으로, 영상은 명확한 지시를 통해 '그를 선발 라인업에서 제외시켜라'라고 요청하고, 강력한 결론으로 마무리하며 '훌륭한 장군'이라고 말합니다.",
-          "outline": [
-            "두려움을 극복하는 심리적 기반",
-            "긍정적인 확언의 힘",
-            "감정에서 행동으로의 전환"
-          ],
-          "keypoints_intro": "긍정적인 자기 확언을 통해 두려움을 없애고 단호한 결정을 내릴 수 있습니다.",
-          "key_points": [
-            {
-              "title": "두려움을 극복하는 시작",
-              "detail": "자신이 두려워할 이유가 없다는 것을 확인하는 것이 긴장감을 해소하는 첫 번째 단계입니다."
-            },
-            {
-              "title": "긍정적인 확언",
-              "detail": "'우리는 괜찮아'와 '정말 잘 해내' 등의 표현을 사용하여 긍정적인 상태를 나타냅니다."
-            },
-            {
-              "title": "확인 및 강화",
-              "detail": "긍정적인 답변을 통해 상황을 확인하고, 더욱 높은 수준의 평가를 제공합니다."
-            },
-            {
-              "title": "명확한 지시",
-              "detail": "감정을 확신한 후, 선발 명단에서 제외하라는 것과 같은 명확하고 단호한 행동 지시를 제공합니다."
-            },
-            {
-              "title": "결론의 힘",
-              "detail": "강력한 결론으로 마무리하여 행동에 권위를 부여합니다."
-            }
-          ],
-          "focuses": [
-            {
-              "title": "두려움을 극복하는 심리적 기반",
-              "detail": "먼저 두려워할 이유가 없다는 것을 확인하고, 자신감을 구축해야 합니다."
-            },
-            {
-              "title": "긍정적인 확언의 힘",
-              "detail": "반복적으로 긍정적인 단어를 사용하여 자기 감정과 상태를 강화합니다."
-            },
-            {
-              "title": "감정에서 행동으로의 전환",
-              "detail": "긍정적인 마음가짐을 명확하고 단호한 지시와 행동으로 전환합니다."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "감정과 사실의 분리",
-              "detail": "긴장감의 원인과 실제 존재하는 객관적인 이유를 구분하고, 두려움에 기반한 잘못된 판단을 피해야 합니다."
-            },
-            {
-              "title": "확언 단어의 진실성",
-              "detail": "사용하는 긍정적인 확언이 진실하며, 공허한 구호가 아니도록 해야 합니다. 그래야 심리적인 효과를 발휘할 수 있습니다."
-            },
-            {
-              "title": "지시의 단호함",
-              "detail": "감정을 표현한 후, 행동 지시는 명확하고 모호하지 않아야 합니다."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ko.srt"
-        },
-        "ms": {
-          "title": "Percakapan Santai: Mengurangi Kecemasan dan Diskusi Olahraga",
-          "one_liner": "Melalui interaksi positif, mengungkapkan peredaan emosi kecemasan dan diskusi santai tentang pertandingan olahraga.",
-          "summary": "Video ini berpusat pada pertanyaan, yaitu \"Mengapa semua orang begitu cemas\". Pembicara mencoba menanggapi perasaan tersebut, dan menyatakan bahwa tidak ada alasan untuk takut. Kemudian, percakapan beralih ke interaksi yang positif, di mana kedua belah pihak saling menegaskan, mengungkapkan perasaan \"kami baik-baik saja\" dan \"sangat baik\". Dalam interaksi selanjutnya, disebutkan pemain Dembele, dan ia menyebutkan secara santai bahwa dia mungkin mencetak gol, serta ucapan terima kasih kepada Mbappe. Terakhir, konten bergeser ke diskusi tentang bangku cadangan, yang membahas tentang Dembele bermain sebagai pengganti pada hari itu, dan akhirnya diakhiri dengan kalimat \"Baik, Tuan\".",
-          "outline": [
-            "Mengurangi Kecemasan dan Ketakutan",
-            "Penegasan Emosional Positif",
-            "Diskusi Fokus Olahraga"
-          ],
-          "keypoints_intro": "Melalui interaksi positif, mengungkapkan peredaan emosi kecemasan dan diskusi santai tentang pertandingan olahraga.",
-          "key_points": [
-            {
-              "title": "Mengurangi Kecemasan",
-              "detail": "Pembicara menanggapi pertanyaan \"Mengapa semua orang begitu cemas\", dan menyatakan bahwa tidak ada alasan untuk takut."
-            },
-            {
-              "title": "Mengesahkan Perasaan Bersama",
-              "detail": "Kedua belah pihak mengungkapkan perasaan positif melalui percakapan, seperti \"kami baik-baik saja\" dan \"sangat baik\"."
-            },
-            {
-              "title": "Penyebutan Pemain",
-              "detail": "Percakapan menyebutkan pemain Dembele serta ucapan terima kasih kepada Mbappe."
-            },
-            {
-              "title": "Informasi Bangku Cadangan",
-              "detail": "Diskusi membahas tentang Dembele bermain sebagai pengganti pada hari itu, dan ia dikeluarkan dari daftar starting."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Mengurangi Kecemasan dan Ketakutan",
-              "detail": "Inti dari percakapan adalah menanggapi pertanyaan \"Mengapa semua orang begitu cemas\", dan memberikan kenyamanan secara psikologis."
-            },
-            {
-              "title": "Penegasan Emosional Positif",
-              "detail": "Kedua belah pihak membangun suasana yang positif dan ramah melalui ekspresi saling, seperti \"kami baik-baik saja\" dan \"sangat baik\"."
-            },
-            {
-              "title": "Diskusi Fokus Olahraga",
-              "detail": "Konten melibatkan interaksi pemain (Dembele, Mbappe) secara santai, serta situasi di bangku cadangan dalam pertandingan."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Pemahaman Sifat Konten",
-              "detail": "Konten video ini bukan untuk memberikan langkah-langkah atau instruksi teknis, melainkan untuk melakukan pertukaran emosional dalam bentuk percakapan santai."
-            },
-            {
-              "title": "Fokus Informasi",
-              "detail": "Fokusnya adalah pada emosi dan interaksi sosial, bukan strategi pertandingan atau analisis data tertentu."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ms.srt"
-        },
-        "nl": {
-          "title": "Ontspannen gesprek: Vermindering van spanning en sportgesprek",
-          "one_liner": "Door positieve interactie werd angst verminderd en er werd ontspannen gesproken over de sportwedstrijd.",
-          "summary": "Dit video behandelt voornamelijk de vraag \"Waarom zijn jullie allemaal zo gespannen?\" De spreker probeert deze spanning te verlichten en stelt dat er geen reden is om bang te zijn. Vervolgens gaat het gesprek over naar een positieve uitwisseling, waarbij beide partijen aangeven \"dat het goed gaat\" en \"dat het fantastisch is\". In de verdere interactie wordt sprake van de speler Dembélé, met een ontspannen verwijzing naar het feit dat hij mogelijk scoort, evenals dankbaarheid voor Mbappé. Ten slotte draait het gesprek om de discussie over de bank, waarbij Dembélé wordt genoemd als vervanger en het laatste commentaar is \"Goed, mijnheer\".",
-          "outline": [
-            "Vermindering van angst en onzekerheid",
-            "Positieve emotionele bevestiging",
-            "Sportgerelateerde discussie"
-          ],
-          "keypoints_intro": "Door positieve interactie werd angst verminderd en er werd ontspannen gesproken over de sportwedstrijd.",
-          "key_points": [
-            {
-              "title": "Vermindering van spanning",
-              "detail": "De spreker beantwoordt de vraag \"Waarom zijn jullie zo gespannen?\" en stelt dat er geen reden is om bang te zijn."
-            },
-            {
-              "title": "Elkaar positief bevestigen",
-              "detail": "De beide partijen uiten positieve emoties, zoals \"dat het goed gaat\" en \"dat het fantastisch is\"."
-            },
-            {
-              "title": "Spelers genoemd",
-              "detail": "In het gesprek worden de spelers Dembélé en Mbappé genoemd, evenals dankbaarheid voor Mbappé."
-            },
-            {
-              "title": "Wissellijstinformatie",
-              "detail": "Er wordt gesproken over Dembélés positie als vervanger op de bank en dat hij niet in het basiselftal stond."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Vermindering van angst en onzekerheid",
-              "detail": "Het gesprek draait om het beantwoorden van de vraag \"Waarom zijn jullie zo gespannen?\" en het bieden van een psychologische troost."
-            },
-            {
-              "title": "Positieve emotionele bevestiging",
-              "detail": "De beide partijen creëren een positieve en vriendelijke sfeer door elkaar te bevestigen met uitdrukkingen als \"dat het goed gaat\" en \"dat het fantastisch is\"."
-            },
-            {
-              "title": "Sportgerelateerde discussie",
-              "detail": "Het gesprek omvat de ontspannen interactie met spelers (Dembélé, Mbappé) en de situatie op de bank."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Begrip van de aard van de inhoud",
-              "detail": "Deze video bevat geen specifieke stappen of technische instructies, maar is een ontspannen gesprek over emotionele uitwisseling."
-            },
-            {
-              "title": "Focus op informatie",
-              "detail": "De focus ligt op emoties en sociale interactie, niet op specifieke wedstrijdstrategieën of data-analyse."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\nl.srt"
-        },
-        "pl": {
-          "title": "Łatwa rozmowa: Redukcja napięcia i dyskusja na temat sportu",
-          "one_liner": "Poprzez aktywną interakcję, wyrażono ulgę w odczuwaniu napięcia i swobodną dyskusję na temat meczu.",
-          "summary": "Film skupia się wokół pytania: \"Dlaczego wszyscy są tak zestresowani?\" Mówca próbuje odpowiedzieć na to pytanie, sugerując, że nie ma powodu do lęku. Następnie rozmowa przechodzi w kierunku pozytywnej wymiany zdań, gdzie obie strony wyrażają uczucia takie jak \"Jesteśmy dobrze\" i \"Bardzo dobrze\". W dalszej części rozmowy wspomniano o zawodniku Dembele, a także wyrażono wdzięczność za Mbappe. Na koniec, dyskusja skupia się na temat rezerwowych, w tym informacja, że Dembele grał jako rezerwista i został usunięty z pierwszego składu, a rozmowa kończy się stwierdzeniem \"Dobry kapitan\".",
-          "outline": [
-            "Redukcja lęku i strachu",
-            "Pozytywne potwierdzanie emocji",
-            "Dyskusja na temat sportu"
-          ],
-          "keypoints_intro": "Poprzez aktywną interakcję, wyrażono ulgę w odczuwaniu napięcia i swobodną dyskusję na temat meczu.",
-          "key_points": [
-            {
-              "title": "Redukcja napięcia",
-              "detail": "Mówca odpowiada na pytanie \"Dlaczego wszyscy są tak zestresowani?\" i sugeruje, że nie ma powodu do lęku."
-            },
-            {
-              "title": "Wzajemne potwierdzanie uczuć",
-              "detail": "Obie strony wyrażają pozytywne emocje poprzez wymianę zdań, np. \"Jesteśmy dobrze\" i \"Bardzo dobrze\"."
-            },
-            {
-              "title": "Wspomnienie o zawodniku",
-              "detail": "Rozmowa wspomina o zawodniku Dembele oraz wyrażane wdzięczność za Mbappe."
-            },
-            {
-              "title": "Informacje o rezerwach",
-              "detail": "Dyskusja dotyczy sytuacji, w której Dembele grał jako rezerwista i został usunięty z pierwszego składu."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Redukcja lęku i strachu",
-              "detail": "Centralnym punktem rozmowy jest odpowiedź na pytanie \"Dlaczego wszyscy są tak zestresowani?\" oraz zapewnienie o braku powodów do niepokoju."
-            },
-            {
-              "title": "Pozytywne potwierdzanie emocji",
-              "detail": "Obie strony budują pozytywną i przyjazną atmosferę poprzez wzajemne wyrażanie uczuć takich jak \"Jesteśmy dobrze\" i \"Bardzo dobrze\"."
-            },
-            {
-              "title": "Dyskusja na temat sportu",
-              "detail": "Rozmowa obejmuje swobodną wymianę zdań z zawodnikami (Dembele, Mbappe) oraz dyskusję o sytuacji rezerwowych."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Zrozumienie charakteru treści",
-              "detail": "Ten film nie zawiera konkretnych instrukcji lub porad, lecz służy swobodnej wymianie emocjonalnej."
-            },
-            {
-              "title": "Skupienie na interakcji i emocjach",
-              "detail": "Kluczowe jest skupienie się na emocjach i interakcjach społecznych, a nie na konkretnych strategiach sportowych lub analizie danych."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\pl.srt"
-        },
-        "pt": {
-          "title": "Como gerenciar a ansiedade e afirmações positivas",
-          "one_liner": "Através de afirmações positivas, é possível eliminar o medo e tomar decisões assertivas.",
-          "summary": "O vídeo começa explorando as causas da ansiedade, enfatizando que não há motivos para ter medo. Em seguida, aborda a importância das afirmações positivas, como 'nós estamos bem' e 'estamos muito bem', reforçando essa ideia. Posteriormente, utiliza uma afirmação para confirmar 'sim' e reafirmar o estado positivo. O vídeo também menciona um exemplo específico, o jogador Dembélé, mencionando que ele 'substituiu no jogo'. Finalmente, conclui com uma instrução direta, pedindo para 'removê-lo da lista de titulares', com a frase poderosa: 'Bom capitão'.",
-          "outline": [
-            "Fundamentos psicológicos para eliminar o medo",
-            "O poder das afirmações positivas",
-            "Transformação de emoções em ação"
-          ],
-          "keypoints_intro": "Através de afirmações positivas, é possível eliminar o medo e tomar decisões assertivas.",
-          "key_points": [
-            {
-              "title": "O ponto de partida para eliminar o medo",
-              "detail": "Confirmar que não há motivos para ter medo, sendo este o primeiro passo para lidar com a ansiedade."
-            },
-            {
-              "title": "Criar afirmações positivas",
-              "detail": "Utilizar frases como 'nós estamos bem' e 'estamos muito bem' para expressar um estado positivo."
-            },
-            {
-              "title": "Confirmar e reforçar",
-              "detail": "Utilizar afirmações para confirmar a situação atual e atribuir uma avaliação ainda mais positiva."
-            },
-            {
-              "title": "Instruções claras",
-              "detail": "Após expressar as emoções, fornecer instruções de ação claras e diretas, como solicitar a remoção de um jogador da lista de titulares."
-            },
-            {
-              "title": "Conclusão poderosa",
-              "detail": "Utilizar uma frase poderosa para concluir, conferindo autoridade à ação."
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Fundamentos psicológicos para eliminar o medo",
-              "detail": "Primeiramente, confirmar que não há motivos para ter medo, estabelecendo uma mentalidade confiante."
-            },
-            {
-              "title": "O poder das afirmações positivas",
-              "detail": "Utilizar repetidamente palavras e frases positivas para reforçar os sentimentos e o estado de espírito."
-            },
-            {
-              "title": "Transformação de emoções em ação",
-              "detail": "Converter uma mentalidade positiva em instruções claras e ações decisivas, como solicitar a remoção de um jogador da lista de titulares."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Separação entre emoções e fatos",
-              "detail": "Distinguir a origem da ansiedade dos motivos objetivos reais, evitando tomar decisões baseadas no medo."
-            },
-            {
-              "title": "Veracidade das palavras positivas",
-              "detail": "Garantir que as afirmações sejam genuínas e não apenas frases vazias, para que possam ter um efeito psicológico eficaz."
-            },
-            {
-              "title": "Assertividade das instruções",
-              "detail": "As instruções de ação devem ser claras e inequívocas após a expressão das emoções, evitando ambiguidades."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\pt.srt"
-        },
-        "ru": {
-          "title": "Легкий диалог: снятие напряжения и спортивное общение",
-          "one_liner": "Через позитивное взаимодействие, выражено снятие напряжения и легкие обсуждения в спорте.",
-          "summary": "Основная тема видео – вопрос «Почему все так напряжены?». Говорящий пытается ответить на это чувство, утверждая, что у всех нет причин для страха. Затем начинается позитивный диалог, где обе стороны подтверждают друг друга, выражая чувства «Мы хорошо» и «Очень хорошо». В дальнейшем обсуждении упоминается игрок Дембеле, а также легкое упоминание о его возможном голе, а также благодарность за Мбаппе. В конце содержание переходит к обсуждению замены на скамейке запасных, где говорится о том, что Дембеле сегодня был в запасе и не вышел на поле, и диалог завершается фразой «Хороший капитан».",
-          "outline": [
-            "Снятие тревоги и страха",
-            "Позитивное эмоциональное подтверждение",
-            "Обсуждение спортивных тем"
-          ],
-          "keypoints_intro": "Через позитивное взаимодействие, выражено снятие напряжения и легкие обсуждения в спорте.",
-          "key_points": [
-            {
-              "title": "Снятие напряжения",
-              "detail": "Говорящий отвечает на вопрос «Почему все так напряжены?» и утверждает, что у всех нет причин для страха."
-            },
-            {
-              "title": "Взаимное подтверждение чувств",
-              "detail": "Обе стороны выражают позитивные эмоции, такие как «Мы хорошо» и «Очень хорошо»."
-            },
-            {
-              "title": "Упоминание игроков",
-              "detail": "В диалоге упоминаются игроки Дембеле и Мбаппе, а также благодарность за Мбаппе."
-            },
-            {
-              "title": "Информация о скамейке запасных",
-              "detail": "Обсуждается ситуация с тем, что Дембеле сегодня был в запасе и не вышел на поле."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Снятие тревоги и страха",
-              "detail": "Основная тема диалога – ответ на вопрос «Почему все так напряжены?» и предоставление психологической поддержки."
-            },
-            {
-              "title": "Позитивное эмоциональное подтверждение",
-              "detail": "Обе стороны создают позитивную и дружелюбную атмосферу общения, выражая чувства «Мы хорошо» и «Очень хорошо»."
-            },
-            {
-              "title": "Обсуждение спортивных тем",
-              "detail": "Содержание включает в себя легкое обсуждение с игроками (Дембеле, Мбаппе) и ситуацию на скамейке запасных."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Понимание природы содержания",
-              "detail": "Данное видео содержит не конкретные инструкции или технические советы, а легкое общение для эмоционального обмена."
-            },
-            {
-              "title": "Фокус информации",
-              "detail": "Основной акцент делается на эмоциях и социальном взаимодействии, а не на конкретных стратегиях или анализе данных."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\ru.srt"
-        },
-        "th": {
-          "title": "การสนทนาอย่างผ่อนคลาย: ลดความตึงเครียดและการพูดคุยเกี่ยวกับกีฬา",
-          "one_liner": "แสดงถึงการลดความตึงเครียดและความผ่อนคลายในการพูดคุยเกี่ยวกับการแข่งขันกีฬา",
-          "summary": "วิดีโอนี้เน้นที่คำถามว่า 'ทำไมทุกคนถึงตื่นเต้นขนาดนี้' ผู้พูดพยายามตอบสนองต่อความตึงเครียดนี้ และบอกว่าไม่มีเหตุผลให้กลัว จากนั้นบทสนทนาก็เข้าสู่การสื่อสารเชิงบวก ทั้งสองฝ่ายยืนยันซึ่งกันและกัน และแสดงความรู้สึก 'เราสบายดี' และ 'ดีมาก' ในการโต้ตอบต่อมา มีการกล่าวถึงผู้เล่นด้งเบเล่ และพูดถึงความเป็นไปได้ที่เขาจะทำประตู รวมถึงการขอบคุณมบาเป สุดท้าย เนื้อหาก็เปลี่ยนไปเป็นการพูดคุยเกี่ยวกับม้านั่งสำรอง โดยกล่าวถึงการที่ด้งเบเล่เป็นตัวสำรองในวันนี้และถูกตัดออกจากรายชื่อตัวจริง และจบลงด้วยคำว่า 'นายพลที่ดี'",
-          "outline": [
-            "ลดความวิตกกังวลและความกลัว",
-            "การยืนยันอารมณ์เชิงบวก",
-            "การพูดคุยเกี่ยวกับกีฬา"
-          ],
-          "keypoints_intro": "แสดงถึงการลดความตึงเครียดและความผ่อนคลายในการพูดคุยเกี่ยวกับการแข่งขันกีฬา",
-          "key_points": [
-            {
-              "title": "ลดความตึงเครียด",
-              "detail": "ผู้พูดตอบคำถามว่า \"ทำไมทุกคนถึงรู้สึกตึงเครียด\" และบอกว่าไม่มีเหตุผลให้กลัว"
-            },
-            {
-              "title": "ยืนยันอารมณ์ร่วมกัน",
-              "detail": "ทั้งสองฝ่ายแสดงความรู้สึกเชิงบวกผ่านการสนทนา เช่น \"เราดีมาก\" และ \"ยอดเยี่ยมมาก\""
-            },
-            {
-              "title": "กล่าวถึงนักกีฬา",
-              "detail": "บทสนทนาได้กล่าวถึงผู้เล่นด้งเบเล่และการขอบคุณมบาเป"
-            },
-            {
-              "title": "ข้อมูลผู้เล่นสำรอง",
-              "detail": "มีการพูดคุยเกี่ยวกับสถานการณ์ที่เดอบีเล่ไม่ได้ลงเล่นในตำแหน่งเริ่มต้น"
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "ลดความวิตกกังวลและความกลัว",
-              "detail": "หัวใจสำคัญของการสนทนาคือการตอบคำถามว่า \"ทำไมทุกคนถึงรู้สึกตึงเครียด\" และให้กำลังใจทางจิตใจ"
-            },
-            {
-              "title": "การยืนยันอารมณ์เชิงบวก",
-              "detail": "ทั้งสองฝ่ายสร้างบรรยากาศที่เป็นมิตรและผ่อนคลาย โดยการพูดว่า \"เราดีมาก\" และ \"ยอดเยี่ยมมาก\""
-            },
-            {
-              "title": "การพูดคุยเกี่ยวกับกีฬา",
-              "detail": "เนื้อหาเกี่ยวข้องกับการพูดคุยอย่างสบายๆ กับนักกีฬา (เดอบีเล่, มาร์กุซเปป) รวมถึงสถานการณ์ผู้เล่นสำรองในสนาม"
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "ความเข้าใจในลักษณะเนื้อหา",
-              "detail": "วิดีโอนี้ไม่ใช่การให้คำแนะนำหรือขั้นตอนเฉพาะ แต่เป็นการสนทนาอย่างผ่อนคลายเพื่อแลกเปลี่ยนอารมณ์"
-            },
-            {
-              "title": "จุดสนใจของข้อมูล",
-              "detail": "จุดสำคัญคือการพูดคุยเกี่ยวกับอารมณ์และความสัมพันธ์ทางสังคม มากกว่ากลยุทธ์หรือข้อมูลการแข่งขัน"
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\th.srt"
-        },
-        "tr": {
-          "title": "Rahat Sohbet: Gerginliği Azaltmak ve Sporla İlgili Tartışma",
-          "one_liner": "Olumlu etkileşim yoluyla, gerginliğin azaltılması ve spor müsabakasının rahat bir şekilde tartışılması ifade edildi.",
-          "summary": "Bu video, temel olarak \"Neden herkes bu kadar gergin?\" sorusuna odaklanmaktadır. Konuşmacı, bu gerginliği gidermeye çalışır ve dinleyicilerin korkacak bir nedenlerinin olmadığını belirtir. Daha sonra, konuşma olumlu bir etkileşim haline gelir, burada her iki taraf da birbirini onaylar ve \"Biz iyiyiz\" ve \"Çok iyi\" gibi duyguları ifade eder. Ardından, tartışmada oyuncu Dembele'den bahsedilir ve onun bir gol atabileceği belirtilirken, Mbappe'ye teşekkür edilir. Son olarak, içerik yedek kulübesine odaklanır ve Dembele'nin bugün yedek kulübesinde yer aldığı ve ilk 11'den çıkarıldığı bilgisi verilir ve konuşma \"İyi komutan\" ifadesiyle sona erer.",
-          "outline": [
-            "Kaygıyı ve Korkuyu Azaltmak",
-            "Olumlu Duygusal Onay",
-            "Spor Odaklı Tartışma"
-          ],
-          "keypoints_intro": "Olumlu etkileşim yoluyla, gerginliğin azaltılması ve spor müsabakasının rahat bir şekilde tartışılması ifade edildi.",
-          "key_points": [
-            {
-              "title": "Gerginliği Azaltmak",
-              "detail": "Konuşmacı, \"Neden herkes bu kadar gergin?\" sorusuna yanıt verir ve dinleyicilerin korkacak bir nedenlerinin olmadığını belirtir."
-            },
-            {
-              "title": "Birbirini Onaylamak",
-              "detail": "Her iki taraf da birbirini onaylayarak ve \"Biz iyiyiz\" ve \"Çok iyi\" gibi ifadeler kullanarak, olumlu duyguları ifade eder."
-            },
-            {
-              "title": "Oyuncuların Bahsedilmesi",
-              "detail": "Konuşmada Dembele ve Mbappe'den bahsedilir ve Mbappe'ye teşekkür edilir."
-            },
-            {
-              "title": "Yedek Kulübesi Bilgisi",
-              "detail": "Dembele'nin bugün yedek kulübesinde yer aldığı ve ilk 11'den çıkarıldığı bilgisi verilir."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Kaygıyı ve Korkuyu Azaltmak",
-              "detail": "Konuşmanın temel amacı, \"Neden herkes bu kadar gergin?\" sorusuna yanıt vermek ve psikolojik olarak rahatlatmaktır."
-            },
-            {
-              "title": "Olumlu Duygusal Onay",
-              "detail": "Her iki taraf da birbirini onaylayarak ve \"Biz iyiyiz\" ve \"Çok iyi\" gibi ifadeler kullanarak, olumlu ve arkadaşça bir iletişim atmosferi yaratır."
-            },
-            {
-              "title": "Spor Odaklı Tartışma",
-              "detail": "İçerik, oyuncuların (Dembele, Mbappe) rahat etkileşimlerini ve maçtaki yedek kulübesini içerir."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "İçerik Türünün Anlaşılması",
-              "detail": "Bu video içeriği, belirli adımlar veya teknik talimatlar sağlamak yerine, rahat bir sohbet formatında duygusal etkileşim sunmaktadır."
-            },
-            {
-              "title": "Bilgi Odaklılık",
-              "detail": "Odak noktası, duygu ve sosyal etkileşimdir, belirli maç stratejileri veya veri analizleri değildir."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\tr.srt"
-        },
-        "vi": {
-          "title": "Thoại thoại dễ dàng: Giảm căng thẳng và giao lưu về thể thao",
-          "one_liner": "Thông qua tương tác tích cực, thể hiện sự giảm bớt căng thẳng và thảo luận thoải mái về các trận đấu thể thao.",
-          "summary": "Video này chủ yếu xoay quanh câu hỏi 'Tại sao mọi người lại căng thẳng như vậy'. Người nói cố gắng trả lời sự lo lắng này và cho rằng mọi người không có lý do gì để sợ hãi. Sau đó cuộc trò chuyện trở nên tích cực, cả hai bên khẳng định lẫn nhau, bày tỏ cảm giác 'chúng ta rất ổn' và 'rất tuyệt'. Trong các tương tác tiếp theo, họ đề cập đến cầu thủ Dembele, nhắc đến khả năng anh ấy ghi bàn, và bày tỏ lòng biết ơn với Mbappé. Cuối cùng, nội dung chuyển sang thảo luận về ghế dự bị, đề cập đến việc Dembele đá dự bị hôm nay và bị loại khỏi đội hình xuất phát, kết thúc bằng câu 'Tướng quân tốt'.",
-          "outline": [
-            "Giảm lo lắng và sợ hãi",
-            "Xác nhận cảm xúc tích cực",
-            "Thảo luận về thể thao"
-          ],
-          "keypoints_intro": "Thông qua tương tác tích cực, thể hiện sự giảm bớt căng thẳng và thảo luận thoải mái về các trận đấu thể thao.",
-          "key_points": [
-            {
-              "title": "Giảm căng thẳng",
-              "detail": "Người nói đã trả lời câu hỏi \"Tại sao mọi người lại căng thẳng đến vậy?\" và cho rằng mọi người không có lý do để sợ hãi."
-            },
-            {
-              "title": "Khẳng định lẫn nhau về cảm xúc",
-              "detail": "Cả hai bên thể hiện cảm xúc tích cực thông qua giao tiếp, ví dụ như \"Chúng tôi ổn\" và \"Tuyệt vời\"."
-            },
-            {
-              "title": "Đề cập đến cầu thủ",
-              "detail": "Cuộc trò chuyện đề cập đến cầu thủ Dembele và lời cảm ơn dành cho Mbappe."
-            },
-            {
-              "title": "Thông tin về băng ghế dự bị",
-              "detail": "Thảo luận về việc Dembele đã vào sân thay thế và bị loại khỏi đội hình chính."
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "Giảm lo lắng và sợ hãi",
-              "detail": "Trọng tâm của cuộc trò chuyện là trả lời câu hỏi \"Tại sao mọi người lại căng thẳng đến vậy?\" và cung cấp sự an ủi về mặt tinh thần."
-            },
-            {
-              "title": "Xác nhận cảm xúc tích cực",
-              "detail": "Cả hai bên xây dựng bầu không khí giao tiếp tích cực, thân thiện thông qua việc thể hiện \"Chúng tôi ổn\" và \"Tuyệt vời\"."
-            },
-            {
-              "title": "Thảo luận về thể thao",
-              "detail": "Nội dung bao gồm tương tác thoải mái giữa các cầu thủ (Dembele, Mbappe) và tình hình trên băng ghế dự bị."
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "Hiểu về bản chất của nội dung",
-              "detail": "Video này không cung cấp các bước hoặc hướng dẫn cụ thể, mà là giao tiếp cảm xúc thông qua cuộc trò chuyện thoải mái."
-            },
-            {
-              "title": "Tập trung vào thông tin",
-              "detail": "Điểm nhấn nằm ở sự tương tác và giao tiếp về mặt cảm xúc, chứ không phải chiến lược hoặc phân tích dữ liệu cụ thể của trận đấu."
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\vi.srt"
-        },
-        "zh": {
-          "title": "如何管理紧张情绪与积极肯定",
-          "one_liner": "通过积极的自我肯定，可以消除恐惧并做出果断的决定。",
-          "summary": "视频首先探讨了紧张情绪的原因，并强调大家应该没有害怕的理由。接着，内容转向积极的肯定，表示‘我们很好’，并进一步强调这是‘非常好’。随后，通过一个肯定的回答，确认了‘是的’，并再次给予了‘非常好’的评价。接下来，视频引入了关于球员登贝莱的具体情境，提到他‘今天当替补’。最后，内容以一种果断的指令收尾，要求‘把他踢出首发名单’，并用一句充满力量的总结‘好的将军’。",
-          "outline": [
-            "消除恐惧的心理基础",
-            "积极肯定情绪的力量",
-            "从情绪到行动的转化"
-          ],
-          "keypoints_intro": "通过积极的自我肯定，可以消除恐惧并做出果断的决定。",
-          "key_points": [
-            {
-              "title": "消除恐惧的起点",
-              "detail": "确认自己没有害怕的理由，这是消除紧张情绪的第一步。"
-            },
-            {
-              "title": "建立积极肯定",
-              "detail": "使用‘我们很好’和‘非常好’等词汇来表达积极的状态。"
-            },
-            {
-              "title": "确认与强化",
-              "detail": "通过肯定的回答，进一步确认现状并给予更高层次的评价。"
-            },
-            {
-              "title": "明确指令",
-              "detail": "在肯定情绪后，给出清晰、果断的行动指令，例如要求踢出首发名单。"
-            },
-            {
-              "title": "总结力量",
-              "detail": "用一句有力的总结来收尾，赋予行动以权威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "消除恐惧的心理基础",
-              "detail": "首先要确认没有害怕的理由，建立自信的心态。"
-            },
-            {
-              "title": "积极肯定情绪的力量",
-              "detail": "通过反复使用积极的词汇来强化自我感受和状态。"
-            },
-            {
-              "title": "从情绪到行动的转化",
-              "detail": "将积极的心态转化为明确、果断的指令和行动。"
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "情绪与事实的分离",
-              "detail": "区分紧张情绪的来源和实际存在的客观理由，避免基于恐惧做出错误判断。"
-            },
-            {
-              "title": "肯定词汇的真实性",
-              "detail": "确保使用的积极肯定是真诚的，而不是空洞的口号，以发挥其心理作用。"
-            },
-            {
-              "title": "指令的果断性",
-              "detail": "在表达完情绪后，行动指令必须是明确且毫不含糊的，避免模糊不清。"
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\zh.srt"
-        },
-        "zh-Hant": {
-          "title": "如何管理焦慮情緒與積極肯定",
-          "one_liner": "透過積極的自我肯定，可以消除恐懼並做出果斷的決定。",
-          "summary": "影片首先探討了焦慮情緒的原因，並強調大家不應該有害怕的理由。接著，內容轉向積極的肯定，表示『我們很好』，並進一步強調這是『非常好』。隨後，透過一個肯定的回答，確認了『是的』，並再次給予『非常好』的評價。接下來，影片引入了關於球員登貝萊的具體情境，提到他『今天當替補』。最後，內容以一種果斷的指令收尾，要求『把他踢出首發名單』，並用一句充滿力量的總結『好的將軍』。",
-          "outline": [
-            "消除恐懼的心理基礎",
-            "積極肯定情緒的力量",
-            "從情緒到行動的轉化"
-          ],
-          "keypoints_intro": "透過積極的自我肯定，可以消除恐懼並做出果斷的決定。",
-          "key_points": [
-            {
-              "title": "消除恐懼的起點",
-              "detail": "確認自己沒有害怕的理由，這是消除焦慮情緒的第一步。"
-            },
-            {
-              "title": "建立積極肯定",
-              "detail": "使用『我們很好』和『非常好』等詞彙來表達積極的狀態。"
-            },
-            {
-              "title": "確認與強化",
-              "detail": "透過肯定的回答，進一步確認現狀並給予更高層次的評價。"
-            },
-            {
-              "title": "明確指令",
-              "detail": "在肯定情緒後，給出清晰、果斷的行動指令，例如要求踢出首發名單。"
-            },
-            {
-              "title": "總結力量",
-              "detail": "用一句有力的總結來收尾，賦予行動以權威感。"
-            }
-          ],
-          "focuses": [
-            {
-              "title": "消除恐懼的心理基礎",
-              "detail": "首先要確認沒有害怕的理由，建立自信的心態。"
-            },
-            {
-              "title": "積極肯定情緒的力量",
-              "detail": "透過重複使用積極的詞彙來強化自我感受和狀態。"
-            },
-            {
-              "title": "從情緒到行動的轉化",
-              "detail": "將積極的心態轉化為明確、果斷的指令和行動。"
-            }
-          ],
-          "hard_points": [
-            {
-              "title": "情緒與事實的分離",
-              "detail": "區分焦慮情緒的來源和實際存在的客觀理由，避免基於恐懼做出錯誤判斷。"
-            },
-            {
-              "title": "肯定詞彙的真實性",
-              "detail": "確保使用的積極肯定是真誠的，而不是空洞的口號，以發揮其心理作用。"
-            },
-            {
-              "title": "指令的果斷性",
-              "detail": "在表達完情緒後，行動指令必須是明確且毫不含糊的，避免模糊不清。"
-            }
-          ],
-          "srt_path": "D:\\MineWeb\\2026\\Vitual\\subtitle_pipeline\\downloads\\batch\\bilibili_BV1P6N76qEuJ\\subs\\zh-Hant.srt"
-        }
-      },
-      "cue_clock": "source",
-      "cues": [
-        {
-          "start": "00:00:00,000",
-          "end": "00:00:01,867",
-          "text": {
-            "ar": "لماذا الجميع متوتر للغاية؟",
-            "de": "Warum sind alle so angespannt?",
-            "en": "Why is everyone so nervous?",
-            "es": "¿Por qué todos están tan nerviosos?",
-            "fr": "Pourquoi tout le monde est si tendu ?",
-            "hi": "लोग इतने क्यों परेशान हैं",
-            "id": "Kenapa semua orang jadi begitu tegang?",
-            "it": "Perché tutti sono così tesi?",
-            "ja": "なぜみんなそんなに緊張してるの？",
-            "ko": "왜 다들 그렇게 긴장해?",
-            "ms": "Kenapa semua orang begitu tegang?",
-            "nl": "Waarom zijn jullie allemaal zo gespannen?",
-            "pl": "Dlaczego wszyscy są tak napięci?",
-            "pt": "Por que todos estão tão nervosos?",
-            "ru": "Почему все такие нервные?",
-            "th": "ทำไมทุกคนถึงตื่นตระหนก",
-            "tr": "Neden herkes bu kadar gergin?",
-            "vi": "Tại sao mọi người lại căng thẳng vậy?",
-            "zh": "为什么大家都这么紧张",
-            "zh-Hant": "為什麼大家都這麼紧張"
-          }
-        },
-        {
-          "start": "00:00:03,933",
-          "end": "00:00:06,533",
-          "text": {
-            "ar": "لا يوجد سبب يجعلكم خائفين مني",
-            "de": "Es gibt keinen Grund, warum ihr Angst haben solltet.",
-            "en": "There's no reason for you to be afraid.",
-            "es": "Supongo que no hay razón para tener miedo de mí.",
-            "fr": "Vous devriez ne pas avoir de raison de craindre",
-            "hi": "मुझे डरने का कोई कारण नहीं होना चाहिए",
-            "id": "Sepertinya tidak ada alasan bagi kalian untuk takut, kan?",
-            "it": "Non dovete avere motivo di paura di me, vero?",
-            "ja": "みんな、私を恐れる理由はないはずだ。",
-            "ko": "다들 나를 두려워할 이유가 없잖아",
-            "ms": "Mungkin tiada alasan untuk anda berasa takut, kan?",
-            "nl": "Jullie zouden geen reden moeten hebben om bang te zijn, toch?",
-            "pl": "Niektórzy nie mają powodu, by się bać mnie, prawda?",
-            "pt": "Vocês não deveriam ter medo de mim, certo?",
-            "ru": "У вас нет причин бояться меня, верно?",
-            "th": "ฉันไม่คิดว่ามีใครต้องกลัวฉัน",
-            "tr": "Herkesin bana korkacak bir sebebi yok, değil mi?",
-            "vi": "Các bạn không có lý do để sợ tôi nhỉ?",
-            "zh": "大家应该没有害怕我的理由吧",
-            "zh-Hant": "大家應該沒有害怕我的理由吧"
-          }
-        },
-        {
-          "start": "00:00:06,733",
-          "end": "00:00:07,733",
-          "text": {
-            "ar": "لا، ليس كذلك",
-            "de": "Nicht wirklich.",
-            "en": "No, no.",
-            "es": "No, no",
-            "fr": "Non, non",
-            "hi": "नहीं",
-            "id": "Tidak sama sekali",
-            "it": "No, non è vero.",
-            "ja": "なし",
-            "ko": "아니야",
-            "ms": "Tidak",
-            "nl": "Nee",
-            "pl": "Nie",
-            "pt": "Não, não",
-            "ru": "Нет, нет.",
-            "th": "ไม่มี",
-            "tr": "Yok",
-            "vi": "Không, không.",
-            "zh": "没没有",
-            "zh-Hant": "沒沒有"
-          }
-        },
-        {
-          "start": "00:00:08,200",
-          "end": "00:00:09,000",
-          "text": {
-            "ar": "نحن بخير",
-            "de": "Wir sind gut.",
-            "en": "We're fine.",
-            "es": "Estamos bien.",
-            "fr": "On va bien",
-            "hi": "हम ठीक हैं",
-            "id": "Kami baik-baik saja",
-            "it": "Stiamo bene.",
-            "ja": "私たちは大丈夫です",
-            "ko": "우리는 괜찮아",
-            "ms": "Kami baik-baik sahaja",
-            "nl": "We zijn goed",
-            "pl": "Jesteśmy w porządku",
-            "pt": "Estamos bem",
-            "ru": "Мы в порядке.",
-            "th": "พวกเราสบายดี",
-            "tr": "Biz iyiyiz",
-            "vi": "Chúng ta ổn thôi.",
-            "zh": "我们很好",
-            "zh-Hant": "我們很好"
-          }
-        },
-        {
-          "start": "00:00:09,200",
-          "end": "00:00:10,067",
-          "text": {
-            "ar": "ممتاز",
-            "de": "Sehr gut.",
-            "en": "Very good.",
-            "es": "Muy bien.",
-            "fr": "Très bien",
-            "hi": "बहुत अच्छा",
-            "id": "Sangat baik",
-            "it": "Molto bene.",
-            "ja": "とてもいい",
-            "ko": "아주 좋아",
-            "ms": "Sangat baik",
-            "nl": "Heel goed",
-            "pl": "Bardzo dobrze",
-            "pt": "Muito bem",
-            "ru": "Очень хорошо.",
-            "th": "ดีมาก",
-            "tr": "Çok iyi",
-            "vi": "Rất tốt.",
-            "zh": "非常好",
-            "zh-Hant": "非常好"
-          }
-        },
-        {
-          "start": "00:00:12,333",
-          "end": "00:00:12,960",
-          "text": {
-            "ar": "نعم",
-            "de": "Ja.",
-            "en": "Yes.",
-            "es": "Sí.",
-            "fr": "Oui",
-            "hi": "हाँ",
-            "id": "Ya",
-            "it": "Sì.",
-            "ja": "うん",
-            "ko": "응",
-            "ms": "Ya",
-            "nl": "Ja",
-            "pl": "Tak",
-            "pt": "Sim",
-            "ru": "Да.",
-            "th": "ใช่",
-            "tr": "Evet",
-            "vi": "Vâng.",
-            "zh": "是的",
-            "zh-Hant": "是的"
-          }
-        },
-        {
-          "start": "00:00:13,000",
-          "end": "00:00:14,267",
-          "text": {
-            "ar": "ممتاز",
-            "de": "Sehr gut.",
-            "en": "Very good.",
-            "es": "Muy bien.",
-            "fr": "Très bien",
-            "hi": "बहुत अच्छा",
-            "id": "Sangat baik",
-            "it": "Molto bene.",
-            "ja": "とてもいい",
-            "ko": "아주 좋아",
-            "ms": "Sangat baik",
-            "nl": "Heel goed",
-            "pl": "Bardzo dobrze",
-            "pt": "Muito bem",
-            "ru": "Очень хорошо.",
-            "th": "ดีมาก",
-            "tr": "Çok iyi",
-            "vi": "Rất tốt.",
-            "zh": "非常好",
-            "zh-Hant": "非常好"
-          }
-        },
-        {
-          "start": "00:00:15,067",
-          "end": "00:00:16,400",
-          "text": {
-            "ar": "ديمبيلي",
-            "de": "Dembélé",
-            "en": "Dembélé",
-            "es": "Dembélé",
-            "fr": "Dembélé",
-            "hi": "डेम्बेले",
-            "id": "Dembele",
-            "it": "Dembélé",
-            "ja": "デンベレ",
-            "ko": "뎀벨레",
-            "ms": "Dembele",
-            "nl": "Dembélé",
-            "pl": "Dembélé",
-            "pt": "Dembélé",
-            "ru": "Дембеле",
-            "th": "เดมเบเล่",
-            "tr": "Dembélé",
-            "vi": "Dembélé",
-            "zh": "登贝莱",
-            "zh-Hant": "登贝莱"
-          }
-        },
-        {
-          "start": "00:00:16,533",
-          "end": "00:00:19,133",
-          "text": {
-            "ar": "هل ستسجل هدفًا اليوم وتستمتع؟",
-            "de": "Du wirst heute ein Tor schießen, genieße es!",
-            "en": "You might score a goal today, enjoy it.",
-            "es": "Hoy puedes marcar un gol y disfrutar, ¿verdad?",
-            "fr": "Tu vas marquer aujourd'hui, profite-en",
-            "hi": "आज तुम एक गोल कर सकते हो, इसका आनंद लो",
-            "id": "Hari ini kamu mungkin mencetak gol, nikmati saja",
-            "it": "Oggi potresti segnare, goditi il momento.",
-            "ja": "今日はゴールを決めて楽しんでね",
-            "ko": "오늘 득점해서 즐기도록 해",
-            "ms": "Hari ini awak mungkin mencetak gol dan berseronok, ya?",
-            "nl": "Vandaag ga je misschien een goal maken, geniet ervan",
-            "pl": "Dziś możesz strzelić gola i dobrze się bawić",
-            "pt": "Você vai marcar um gol hoje e se divertir, certo?",
-            "ru": "Сегодня ты можешь забить гол, наслаждайся!",
-            "th": "วันนี้คุณอาจจะได้ทำประตูและสนุกกับมัน",
-            "tr": "Bugün gol atıp keyif alabilirsin",
-            "vi": "Hôm nay cậu có thể ghi bàn và tận hưởng nhé.",
-            "zh": "今天你可能会进一球好好享受吧",
-            "zh-Hant": "今天你可能會進一球好好享受吧"
-          }
-        },
-        {
-          "start": "00:00:19,467",
-          "end": "00:00:21,267",
-          "text": {
-            "ar": "حقاً؟ شكراً لك مبابي",
-            "de": "Wirklich? Danke, Mbappé.",
-            "en": "Really? Thank you, Mbappé.",
-            "es": "¿En serio? Gracias, Mbappé.",
-            "fr": "Vraiment ? Merci Mbappé",
-            "hi": "सच में? धन्यवाद, म्बापे",
-            "id": "Benarkah? Terima kasih, Mbappe",
-            "it": "Davvero? Grazie, Mbappé.",
-            "ja": "本当に？ありがとう、エムバペ",
-            "ko": "정말? 고마워, 姆바페",
-            "ms": "Benarkah? Terima kasih, Mbappe",
-            "nl": "Echt? Bedankt, Mbappé",
-            "pl": "Naprawdę? Dzięki, Mbappé",
-            "pt": "Sério? Obrigado, Mbappé",
-            "ru": "Правда? Спасибо, Мбапэ.",
-            "th": "จริงเหรอ ขอบคุณนะ มัปเป",
-            "tr": "Gerçekten mi? Teşekkürler Mbappé",
-            "vi": "Thật sao? Cảm ơn cậu, Mbappé.",
-            "zh": "真的吗谢谢你姆巴佩",
-            "zh-Hant": "真的吗谢谢你姆巴佩"
-          }
-        },
-        {
-          "start": "00:00:22,267",
-          "end": "00:00:23,067",
-          "text": {
-            "ar": "مبا",
-            "de": "Mbappé",
-            "en": "Mbapp",
-            "es": "Mbappé",
-            "fr": "Mbappé",
-            "hi": "म्बा",
-            "id": "Mbappé",
-            "it": "Mbappé",
-            "ja": "エムバ",
-            "ko": "姆바",
-            "ms": "Mbappe",
-            "nl": "Mbappé",
-            "pl": "Mbappé",
-            "pt": "Mbappé",
-            "ru": "Мба",
-            "th": "มบาเป่",
-            "tr": "Mbappé",
-            "vi": "Mbapp",
-            "zh": "姆巴",
-            "zh-Hant": "姆巴"
-          }
-        },
-        {
-          "start": "00:00:23,867",
-          "end": "00:00:24,667",
-          "text": {
-            "ar": "بي",
-            "de": "Pé",
-            "en": "Pe",
-            "es": "Pé",
-            "fr": "Pé",
-            "hi": "पे",
-            "id": "Pe",
-            "it": "Pe",
-            "ja": "ペ",
-            "ko": "페",
-            "ms": "Pe",
-            "nl": "Pé",
-            "pl": "Pé",
-            "pt": "Pé",
-            "ru": "Пэ",
-            "th": "เป",
-            "tr": "Pe",
-            "vi": "Pe",
-            "zh": "佩",
-            "zh-Hant": "佩"
-          }
-        },
-        {
-          "start": "00:00:25,600",
-          "end": "00:00:27,400",
-          "text": {
-            "ar": "من الذي تعتقد أنك تتحدث إليه؟",
-            "de": "Wer glaubst du, mit wem du sprichst?",
-            "en": "Who do you think you're talking to?",
-            "es": "¿A quién crees que estás hablando?",
-            "fr": "Qui pensez-vous que vous parlez ?",
-            "hi": "तुम किससे बात कर रहे हो?",
-            "id": "Siapa yang menurutmu sedang kamu bicarakan?",
-            "it": "Chi pensi di star parlando?",
-            "ja": "誰と話していると思ってるの？",
-            "ko": "누구랑 말하고 있는 건 생각해?",
-            "ms": "Siapa yang anda fikir anda bercakap?",
-            "nl": "Wie denk je dat je aan het woord bent?",
-            "pl": "Kogo myślisz, że rozmawiasz?",
-            "pt": "Quem você acha que está falando?",
-            "ru": "Кто вы думаете, с кем разговариваете?",
-            "th": "คุณคิดว่าคุณกำลังคุยกับใคร",
-            "tr": "Kiminle konuştuğunu sanıyorsun?",
-            "vi": "Các bạn đang nói chuyện với ai vậy?",
-            "zh": "你以为你在跟谁说话",
-            "zh-Hant": "你以為你在跟誰說話"
-          }
-        },
-        {
-          "start": "00:00:29,333",
-          "end": "00:00:30,133",
-          "text": {
-            "ar": "دوشان",
-            "de": "Deschamps",
-            "en": "Deschamps",
-            "es": "Deschamps",
-            "fr": "Deschamps",
-            "hi": "डेशम्प्स",
-            "id": "Deschamps",
-            "it": "Deschamps",
-            "ja": "デシャン",
-            "ko": "데샹",
-            "ms": "Deschamps",
-            "nl": "Deschamps",
-            "pl": "Deschamps",
-            "pt": "Deschamps",
-            "ru": "Дешам",
-            "th": "เดชอง",
-            "tr": "Deschamps",
-            "vi": "Deschamps",
-            "zh": "德尚",
-            "zh-Hant": "德尚"
-          }
-        },
-        {
-          "start": "00:00:30,733",
-          "end": "00:00:32,133",
-          "text": {
-            "ar": "ديمبيلي يلعب كبديل اليوم",
-            "de": "Dembélé ist heute Ersatzspieler.",
-            "en": "Dembélé is on the bench today.",
-            "es": "Dembélé es suplente hoy.",
-            "fr": "Dembélé est sur le banc aujourd'hui",
-            "hi": "डेम्बेले आज सब्सी के रूप में खेल रहा है",
-            "id": "Dembele jadi pemain pengganti hari ini",
-            "it": "Dembélé è in panchina oggi.",
-            "ja": "デンベレは今日控え",
-            "ko": "데렝베는 오늘 교체 출전",
-            "ms": "Dembele bermain sebagai pemain gantian hari ini",
-            "nl": "Dembélé speelt vandaag als reserve",
-            "pl": "Dembélé dzisiaj jest rezerwistą",
-            "pt": "Dembélé está no banco hoje",
-            "ru": "Дембеле сегодня в запасе.",
-            "th": "เดมเบเล่เป็นตัวสำรองวันนี้",
-            "tr": "Dembélé bugün yedek kulübede",
-            "vi": "Dembélé sẽ vào thay thế hôm nay.",
-            "zh": "登贝莱今天当替补",
-            "zh-Hant": "登贝莱今天當替補"
-          }
-        },
-        {
-          "start": "00:00:32,467",
-          "end": "00:00:34,133",
-          "text": {
-            "ar": "أخرجه من القائمة الأساسية",
-            "de": "Nimm ihn aus der Startelf",
-            "en": "Get him off the starting lineup.",
-            "es": "Llévalo fuera de la alineación titular.",
-            "fr": "Tu peux le sortir de la première équipe",
-            "hi": "उसे स्टार्टिंग लाइनअप से बाहर करो",
-            "id": "Keluarkan dia dari daftar starting",
-            "it": "Mettilo fuori dalla formazione titolare.",
-            "ja": "彼はスターティングメンバーから外す",
-            "ko": "그를 선발에서 제외해",
-            "ms": "Buang dia daripada senarai utama",
-            "nl": "Zet hem uit de basisopstelling",
-            "pl": "Wypchnij go z podstawowego składu",
-            "pt": "Tire-o da lista principal",
-            "ru": "Выпусти его из стартового состава.",
-            "th": "เอาเขาออกจากรายชื่อผู้เล่น",
-            "tr": "Onu ilk 11'den çıkarın",
-            "vi": "Hãy loại bỏ cậu khỏi danh sách chính thức.",
-            "zh": "把他踢出首发名单",
-            "zh-Hant": "把他踢出首發名單"
-          }
-        },
-        {
-          "start": "00:00:35,600",
-          "end": "00:00:36,467",
-          "text": {
-            "ar": "حسنًا، يا قائد",
-            "de": "Okay, General.",
-            "en": "Okay, General.",
-            "es": "De acuerdo, General.",
-            "fr": "D'accord, Général",
-            "hi": "ठीक है, जनरल",
-            "id": "Bagus, komandan",
-            "it": "Ok, Generale.",
-            "ja": "わかりました、将軍",
-            "ko": "알았어, 장군",
-            "ms": "Baik, General",
-            "nl": "Goede generaal",
-            "pl": "Dobry dowódco",
-            "pt": "Ok, General",
-            "ru": "Хорошо, генерал.",
-            "th": "ท่านแม่ทัพที่ดี",
-            "tr": "İyi komutan",
-            "vi": "Tướng quân tốt.",
-            "zh": "好的将军",
-            "zh-Hant": "好的将军"
           }
         }
       ]

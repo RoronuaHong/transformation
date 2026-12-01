@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { MaterialsHub } from "@/components/MaterialsHub";
+import { LazyMaterialsHub } from "@/components/lazy/HubLazyPanels";
 import { siteOrigin } from "@/lib/content";
 import { t } from "@/lib/copy";
 import { isLocale, locales, type Locale } from "@/lib/locales";
@@ -38,7 +38,7 @@ export default async function HubPage({
   const copy = t(locale).hub;
   return (
     <main className="home-page">
-      <MaterialsHub copy={copy} />
+      <LazyMaterialsHub copy={copy} />
     </main>
   );
 }

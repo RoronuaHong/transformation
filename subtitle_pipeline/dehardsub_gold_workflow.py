@@ -67,6 +67,10 @@ GOLD_TOP_BRIGHT_MAX = 0.01
 
 # fix_frame1_final2.py 对话带几何（仅作「无 dialogue 框」时的回退比例，不绑死像素）。
 _DIALOGUE_BAND_FRAC = (0.30, 0.78, 0.43, 0.95)  # x0,y0,x1,y1 as fractions of W,H
+# Confirmed dialogue box must itself carry several glyph-size bright low-sat
+# blobs before the padded band may be widened. A single big highlight (chin,
+# synthetic rectangle, watermark stroke) must never count as a subtitle line.
+_DIALOGUE_CORE_MIN_BLOBS = 3
 
 
 def top_gold_contract() -> dict[str, Any]:
@@ -359,10 +363,14 @@ def dialogue_glyphs_present(
     sat: np.ndarray,
     residual: np.ndarray,
     band: tuple[int, int, int, int],
+    box: dict[str, Any] | None = None,
 ) -> bool:
     """True only when the band looks like a subtitle line — skip no-sub close-ups.
 
     Teeth / fabric highlights are bright+low-sat but lack a wide multi-blob line.
+    The confirm box itself must also carry a real glyph density: the padded band
+    can otherwise pick up a bright chin / moving watermark and widen to the full
+    frame (BV14hAEzRENh f994), which makes LaMa paint a white stripe on the chin.
     """
     x0, y0, x1, y1 = band
     if x1 <= x0 or y1 <= y0:
@@ -372,6 +380,31 @@ def dialogue_glyphs_present(
         & (sat[y0:y1, x0:x1] < 90)
         & (residual[y0:y1, x0:x1] > 12)
     )
+    if box is not None:
+        H, W = gray.shape[:2]
+        bx0, by0, bx1, by1 = _xyxy(box, W, H)
+        bx0, bx1 = max(x0, bx0), min(x1, bx1)
+        by0, by1 = max(y0, by0), min(y1, by1)
+        if bx1 > bx0 and by1 > by0:
+            core = (
+                (gray[by0:by1, bx0:bx1] > 100)
+                & (sat[by0:by1, bx0:bx1] < 90)
+                & (residual[by0:by1, bx0:bx1] > 12)
+            )
+            ncore, _, cstats, _ = cv2.connectedComponentsWithStats(
+                core.astype(np.uint8) * 255, 8
+            )
+            core_blobs = sum(
+                1
+                for k in range(1, ncore)
+                if cstats[k, cv2.CC_STAT_AREA] >= 14
+                and cstats[k, cv2.CC_STAT_WIDTH] >= 3
+                and cstats[k, cv2.CC_STAT_HEIGHT] >= 4
+                and cstats[k, cv2.CC_STAT_WIDTH] <= 60
+                and cstats[k, cv2.CC_STAT_HEIGHT] <= 55
+            )
+            if core_blobs < _DIALOGUE_CORE_MIN_BLOBS:
+                return False
     px = int(sel.sum())
     if px < 90:
         return False
@@ -446,6 +479,12 @@ def _widen_band_to_glyphs(
     right = _walk_glyph_edge(col_frac, x1 - 1, direction=1, thr=thr, max_gap=18)
     gx0 = max(0, left - pad)
     gx1 = min(W, right + 1 + pad)
+    # Never let a bright chin / watermark chain drag the band across the frame.
+    # A real subtitle line may spill ~1 box-width past the confirm box, but never
+    # twice the frame centre. This keeps BV14 f994 from reaching the left logo.
+    max_spill = max(120, int((x1 - x0) * 0.65))
+    gx0 = max(gx0, x0 - max_spill)
+    gx1 = min(gx1, x1 + max_spill)
     return min(x0, gx0), y0, max(x1, gx1), y1
 
 
@@ -911,11 +950,38 @@ def build_gold_masks(
                 lama_mask[y0:y1, x0:x1],
                 cv2.dilate(sel.astype(np.uint8) * 255, np.ones((k, k), np.uint8)),
             )
+        # Some creator watermarks drift vertically out of their confirmed box
+        # (BV14hAEzRENh: "第七代导演峰爷" + horizontal bar floats from y412 to
+        # y341). Only when the box's own upper neighbour shows the SAME bright
+        # low-sat glyph+bar signature, extend the mask upward — never into a
+        # face/flat wall, which lacks the long horizontal bright run.
+        if x0 < int(W * 0.45) and y0 > 100:
+            up0 = max(0, y0 - 100)
+            band_gray = gray[up0:y0, x0:x1]
+            band_sat = sat[up0:y0, x0:x1]
+            band_res = residual[up0:y0, x0:x1]
+            drift = (
+                (band_gray > 170)
+                & (band_sat < 90)
+            ).astype(np.uint8) * 255
+            row_frac = (drift > 0).mean(axis=1) if drift.size else np.zeros(band_gray.shape[0])
+            long_rows = int(np.sum(row_frac > 0.35))
+            if long_rows >= 2:
+                ys, xs = np.where(drift > 0)
+                dy0 = int(np.percentile(ys, 2))
+                dy1 = int(np.percentile(ys, 98)) + 1
+                if dy1 > dy0:
+                    m = cv2.dilate(
+                        drift[dy0:dy1], np.ones((7, 7), np.uint8)
+                    )
+                    lama_mask[up0 + dy0:up0 + dy1, x0:x1] = np.maximum(
+                        lama_mask[up0 + dy0:up0 + dy1, x0:x1], m
+                    )
 
     dlg = dialogue[0] if dialogue else None
     band = _dialogue_band_xyxy(dlg, W, H)
     # No-sub frames (close-ups, teeth, etc.): do not touch dialogue band at all.
-    if dialogue_glyphs_present(gray, sat, residual, band):
+    if dialogue_glyphs_present(gray, sat, residual, band, box=dlg):
         x0, y0, x1, y1 = _widen_band_to_glyphs(
             gray, sat, residual, band, W=W
         )

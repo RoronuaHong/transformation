@@ -1328,8 +1328,17 @@ def ensure_top_up_watermark_min_h(
     min_h_ratio: float = 0.10,
     min_h_px: int | None = None,
 ) -> dict[str, int]:
-    """Grow short top-edge up_watermark boxes so glyphs+outline fit."""
+    """Grow short top-edge up_watermark boxes so glyphs+outline fit.
+
+    ``tight=True`` marks a manually refined box whose ink was measured from the
+    source frame (e.g. a 480x852 portrait where the watermark is only ~27px but
+    the generic 10%%H rule would force 85px and erase 58px of real sky).  Such
+    boxes are returned unchanged: respect the human measurement.
+    """
     b = {k: int(box[k]) for k in ("x", "y", "w", "h")}
+    if box.get("tight"):
+        b["tight"] = True
+        return b
     y0 = int(b["y"])
     if y0 > max(4, int(round(height * 0.12))):
         return b
@@ -1384,6 +1393,8 @@ def build_dehardsub_gates(
             "h": int(b["h"]),
             "role": b.get("role", "dialogue"),
         }
+        if b.get("tight"):
+            bb["tight"] = True
         if bb["role"] == "up_watermark":
             grown = ensure_top_up_watermark_min_h(bb, width, height)
             grown["role"] = "up_watermark"
@@ -1397,6 +1408,8 @@ def build_dehardsub_gates(
     for b in norm_boxes:
         if b.get("role") != "up_watermark":
             continue
+        if b.get("tight"):
+            continue  # 人工按水印实测收紧的框，跳过通用最小高度约束
         if int(b.get("y") or 0) > max(4, int(height * 0.12)):
             continue
         if int(b.get("h") or 0) < need:

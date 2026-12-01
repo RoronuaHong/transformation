@@ -21,6 +21,12 @@ import {
 
 const API_BASE = "/ops-api/admin/crawler";
 const TOKEN_KEY = "vitual_crawler_token";
+
+function savedToken(): string {
+  if (typeof localStorage === "undefined") return "local-admin";
+  return localStorage.getItem(TOKEN_KEY) || "local-admin";
+}
+
 const HISTORY_KEY = "vitual_crawler_history";
 const HISTORY_LIMIT = 8;
 const EXAMPLE_QUERIES = ["露营", "AI 教程", "街头美食", "收纳技巧", "城市骑行"];
@@ -187,7 +193,7 @@ function fmtDuration(sec: unknown): string {
 }
 
 export default function CrawlerConsole() {
-  const [token, setToken] = useState<string>("local-admin");
+  const [token, setToken] = useState<string>(savedToken);
   const [mode, setMode] = useState<"idle" | "loading" | "done" | "error">("idle");
   const [platforms, setPlatforms] = useState<Record<string, boolean>>(
     () => Object.fromEntries(KEYS.map((k) => [k, true])),
@@ -214,7 +220,7 @@ export default function CrawlerConsole() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [authOpen, setAuthOpen] = useState(false);
   const [authMsg, setAuthMsg] = useState("需要 Admin Token");
-  const [authInput, setAuthInput] = useState("local-admin");
+  const [authInput, setAuthInput] = useState(savedToken);
   const [searching, setSearching] = useState(false);
   const [importing, setImporting] = useState(false);
   const [toasts, setToasts] = useState<{ id: number; msg: string; type: string }[]>([]);
@@ -230,12 +236,17 @@ export default function CrawlerConsole() {
   const inputRef = useRef<HTMLInputElement | null>(null);
   const comboRef = useRef<HTMLDivElement | null>(null);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const toastTimersRef = useRef<Set<ReturnType<typeof setTimeout>>>(new Set());
 
   const tid = useMemo(() => ({ v: 0 }), []);
   const toast = useCallback((msg: string, type = "info") => {
     const id = ++tid.v;
     setToasts((t) => [...t, { id, msg, type }]);
-    setTimeout(() => setToasts((t) => t.filter((x) => x.id !== id)), 4600);
+    const timer = setTimeout(() => {
+      toastTimersRef.current.delete(timer);
+      setToasts((t) => t.filter((x) => x.id !== id));
+    }, 4600);
+    toastTimersRef.current.add(timer);
   }, [tid]);
 
   const api = useCallback(
@@ -289,8 +300,6 @@ export default function CrawlerConsole() {
 
   useEffect(() => {
     document.title = "素材采集 · Vitual";
-    const saved = typeof localStorage !== "undefined" ? localStorage.getItem(TOKEN_KEY) : null;
-    if (saved) setToken(saved);
     setHistory(readHistory());
     loadCaps();
     void loadRecent();
@@ -468,6 +477,8 @@ export default function CrawlerConsole() {
     () => () => {
       abortRef.current?.abort();
       if (timerRef.current) clearTimeout(timerRef.current);
+      for (const timer of toastTimersRef.current) clearTimeout(timer);
+      toastTimersRef.current.clear();
     },
     [],
   );
@@ -551,10 +562,11 @@ export default function CrawlerConsole() {
       abortRef.current = ctrl;
       if (timerRef.current) clearTimeout(timerRef.current);
       let timedOut = false;
-      timerRef.current = setTimeout(() => {
+      const timer = setTimeout(() => {
         timedOut = true;
         ctrl.abort();
       }, SEARCH_TIMEOUT_MS);
+      timerRef.current = timer;
 
       setSearching(true);
       setMode("loading");
@@ -608,10 +620,8 @@ export default function CrawlerConsole() {
         setErrorDetail(msg);
         toast("搜索失败：" + msg, "error");
       } finally {
-        if (timerRef.current) {
-          clearTimeout(timerRef.current);
-          timerRef.current = null;
-        }
+        clearTimeout(timer);
+        if (timerRef.current === timer) timerRef.current = null;
         if (seq === seqRef.current) {
           setSearching(false);
           abortRef.current = null;
@@ -684,9 +694,8 @@ export default function CrawlerConsole() {
     setToken(t);
     if (typeof localStorage !== "undefined") localStorage.setItem(TOKEN_KEY, t);
     setAuthOpen(false);
-    loadCaps();
-    void loadRecent();
-  }, [authInput, loadCaps, loadRecent]);
+    // token 变化会让 api/loadCaps/loadRecent 换新引用，由挂载 effect 统一刷新，避免重复请求。
+  }, [authInput]);
 
   const activePlatforms = useMemo(() => KEYS.filter((k) => platforms[k]), [platforms]);
   const suggestions = useMemo<Suggestion[]>(() => {
@@ -1367,14 +1376,15 @@ export default function CrawlerConsole() {
         .hero::after { content: ""; position: absolute; width: 460px; height: 460px; left: -140px; bottom: -330px;
           background: radial-gradient(circle, rgba(56, 189, 248, 0.3), transparent 68%); }
         .hero > * { position: relative; z-index: 1; }
-        .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+        .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
         .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: 0.12em;
           text-transform: uppercase; color: rgba(255, 255, 255, 0.82); font-weight: 600; }
         .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: #7af0c8;
           box-shadow: 0 0 0 5px rgba(122, 240, 200, 0.16); }
-        .hero-actions { display: flex; gap: 10px; }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
         .ghost-btn { background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.22);
           color: #fff; padding: 9px 16px; border-radius: 11px; font-size: 13px; font-weight: 600;
+          white-space: nowrap; flex: none;
           transition: background 0.18s ease, transform 0.18s ease; }
         .ghost-btn:hover { background: rgba(255, 255, 255, 0.2); transform: translateY(-1px); }
         .ghost-btn .cnt { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 20px;

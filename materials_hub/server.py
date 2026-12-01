@@ -46,6 +46,10 @@ PORT = int(os.environ.get("VITUAL_HUB_PORT") or "3402")
 # 上传大小上限(防整包请求体进内存):默认 2048MB,可用 VITUAL_UPLOAD_MAX_MB 调整。
 # 超限 413 直接拒绝(更合适走链接引用 ingest_external 或 CLI 分批入库)。
 _UPLOAD_MAX_MB = int(os.environ.get("VITUAL_UPLOAD_MAX_MB") or "2048")
+# 非上传 POST(JSON/表单)统一 body 上限:默认 32MB,防超大请求体打满内存。
+# 与上传上限分离,避免影响视频上传。
+_POST_MAX_MB = int(os.environ.get("VITUAL_POST_MAX_MB") or "32")
+_POST_MAX_BYTES = _POST_MAX_MB * 1024 * 1024
 # 鉴权(可选):设置 VITUAL_HUB_TOKEN 后,所有请求(含面板)都需带 token(Bearer 头或 ?token=),
 # 否则返回 401。未设置则保持本地开放(向后兼容)。
 HUB_TOKEN = os.environ.get("VITUAL_HUB_TOKEN", "").strip()
@@ -205,16 +209,25 @@ def parse_multipart(raw, boundary):
     files = {}
     parts = raw.split(b"--" + boundary)
     for part in parts:
-        if b"filename=" not in part:
+        # 同时覆盖 filename="..." 与 RFC 5987 的 filename*=UTF-8''...
+        if b"filename" not in part:
             continue
         header, _, content = part.partition(b"\r\n\r\n")
         if content.endswith(b"\r\n"):
             content = content[:-2]
         fn = re.search(rb'filename="([^"]*)"', header)
+        star = re.search(rb"filename\*\s*=\s*UTF-8''([^;\s]*)", header, re.I)
         nm = re.search(rb'name="([^"]*)"', header)
-        if fn:
-            key = nm.group(1).decode() if nm else "file"
-            files[key] = (fn.group(1).decode("utf-8", "ignore"), content)
+        if fn or star:
+            # errors="replace":非 UTF-8 字节既不抛异常,也不静默丢字符
+            key = nm.group(1).decode("utf-8", "replace") if nm else "file"
+            filename = fn.group(1).decode("utf-8", "replace") if fn else ""
+            if star:
+                # 百分号编码按 UTF-8 还原,兼容中文/日文文件名(优先级高于 filename=)
+                filename = urllib.parse.unquote(
+                    star.group(1).decode("ascii", "replace"),
+                    encoding="utf-8", errors="replace")
+            files[key] = (filename, content)
     return files
 
 
@@ -703,10 +716,15 @@ class Handler(BaseHTTPRequestHandler):
         elif p == "/hub-api":
             p = "/api"
         length = int(self.headers.get("Content-Length", 0))
-        if p == "/api/upload" and length > _UPLOAD_MAX_MB * 1024 * 1024:
-            # 先于 rfile.read 拒绝:不把超限请求体读进内存;断开连接防 keepalive 残包
+        if p == "/api/upload":
+            if length > _UPLOAD_MAX_MB * 1024 * 1024:
+                # 先于 rfile.read 拒绝:不把超限请求体读进内存;断开连接防 keepalive 残包
+                self.close_connection = True
+                return self._json({"error": "file_too_large", "max_mb": _UPLOAD_MAX_MB}, 413)
+        elif length > _POST_MAX_BYTES:
+            # 非上传 POST(JSON/表单)统一上限:超限直接 413,不影响视频上传通路
             self.close_connection = True
-            return self._json({"error": "file_too_large", "max_mb": _UPLOAD_MAX_MB}, 413)
+            return self._json({"error": "payload_too_large", "max_mb": _POST_MAX_MB}, 413)
         raw = self.rfile.read(length) if length else b""
 
         if p == "/api/upload":

@@ -826,13 +826,6 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
     loading: boolean;
     error: string | null;
   }>(null);
-  const [dhTask, setDhTask] = useState<null | {
-    task_id: string;
-    status: string;
-    work_dir: string;
-    result_url: string | null;
-    error: string | null;
-  }>(null);
   const dhGateRef = useRef({ skip: false, forceNoDehardsub: false });
   const onSubmitRef = useRef<((e: React.FormEvent) => void) | null>(null);
   const [poll, setPoll] = useState<Poll | null>(null);
@@ -841,6 +834,7 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
   const [queuePaused, setQueuePaused] = useState(false);
   const [jobActionBusy, setJobActionBusy] = useState<number | null>(null);
   const [groupActionBusy, setGroupActionBusy] = useState<string | null>(null);
+  const [localOpenBusy, setLocalOpenBusy] = useState<string | null>(null);
   const [statusDrawerOpen, setStatusDrawerOpen] = useState(false);
   const [workView, setWorkView] = useState<"new" | "active" | "done">("new");
   const [batchOpen, setBatchOpen] = useState(true);
@@ -1729,6 +1723,31 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
     [refreshJobs, refreshHistory, schedulePoll]
   );
 
+  const openLocal = useCallback(
+    async (jobId: number, kind: "file" | "folder" | "primary", rel = "") => {
+      const key = `${kind}:${jobId}:${rel}`;
+      setLocalOpenBusy(key);
+      try {
+        const path =
+          kind === "primary"
+            ? `/api/try/${jobId}/open-primary`
+            : kind === "file"
+              ? `/api/try/${jobId}/open-file?rel=${encodeURIComponent(rel)}`
+              : `/api/try/${jobId}/reveal${rel ? `?rel=${encodeURIComponent(rel)}` : ""}`;
+        const r = await fetch(`${API}${path}`, { method: "POST" });
+        if (!r.ok) {
+          const body = (await r.json().catch(() => ({}))) as { detail?: string };
+          throw new Error(body.detail || r.statusText);
+        }
+      } catch (e) {
+        setErr(e instanceof Error ? e.message : String(e));
+      } finally {
+        setLocalOpenBusy(null);
+      }
+    },
+    []
+  );
+
   const runBatchAction = useCallback(
     async (busyKey: string, ids: number[], name: string, action: "delete" | "retry") => {
       if (!ids.length) return;
@@ -1906,13 +1925,6 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
         setDhConfirm({ ...dh, loading: false, error: j.detail || j.error || "启动去字幕失败" });
         return;
       }
-      setDhTask({
-        task_id: j.task_id,
-        status: "processing",
-        work_dir: dh.work_dir,
-        result_url: null,
-        error: null,
-      });
       setDhConfirm(null);
       // Resume the real submit: skip the gate; pipeline won't re-run dehardsub.
       dhGateRef.current.skip = true;
@@ -1922,32 +1934,6 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
       setDhConfirm({ ...dh, loading: false, error: String(e) });
     }
   }
-
-  // Poll the dehardsub background task until it finishes.
-  useEffect(() => {
-    if (!dhTask || dhTask.status !== "processing") return;
-    let alive = true;
-    const timer = setInterval(async () => {
-      try {
-        const r = await fetch(`${API}/api/try/dehardsub/status/${dhTask.task_id}`);
-        const j = await r.json();
-        if (!alive) return;
-        if (j.status === "done") {
-          setDhTask((t) => (t ? { ...t, status: "done", result_url: j.result_url } : t));
-          clearInterval(timer);
-        } else if (j.status === "error") {
-          setDhTask((t) => (t ? { ...t, status: "error", error: j.error } : t));
-          clearInterval(timer);
-        }
-      } catch {
-        /* keep polling */
-      }
-    }, 3000);
-    return () => {
-      alive = false;
-      clearInterval(timer);
-    };
-  }, [dhTask]);
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -2680,6 +2666,39 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
     ) : null;
 
   const packTasksList = renderPackTasks(poll?.pack_tasks || []);
+
+  const firstProductRel = (jobId: number): string | null => {
+    for (const t of jobDetails[jobId]?.pack_tasks || []) {
+      const rel = t.products?.[0]?.rel;
+      if (rel) return rel;
+    }
+    return null;
+  };
+
+  const localOpenButtons = (jobId: number | undefined, btnClass: string, rel?: string | null) => {
+    if (!jobId) return null;
+    return (
+      <>
+        <button
+          type="button"
+          className={`watch-btn secondary ${btnClass}`}
+          disabled={localOpenBusy !== null}
+          title={rel || undefined}
+          onClick={() => void openLocal(jobId, rel ? "file" : "primary", rel || "")}
+        >
+          {copy.openFile}
+        </button>
+        <button
+          type="button"
+          className={`watch-btn secondary ${btnClass}`}
+          disabled={localOpenBusy !== null}
+          onClick={() => void openLocal(jobId, "folder", rel || "")}
+        >
+          {copy.openFolder}
+        </button>
+      </>
+    );
+  };
 
   return (
     <div className="try-panel">
@@ -3489,34 +3508,6 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
 
       {err ? <p className="try-error">{err}</p> : null}
 
-          {dhTask ? (
-            <div className="try-derived">
-              <p className="try-derived-title">{copy.workflowRailDehardsub}</p>
-              {dhTask.status === "processing" ? (
-                <p>去字幕处理中…（可离开此页，完成后在此显示）</p>
-              ) : null}
-              {dhTask.status === "error" ? (
-                <p className="try-error">{dhTask.error}</p>
-              ) : null}
-              {dhTask.status === "done" && dhTask.result_url ? (
-                <ul>
-                  <li>
-                    <video
-                      src={dhTask.result_url}
-                      controls
-                      style={{ maxWidth: 320, borderRadius: 8 }}
-                    />
-                  </li>
-                  <li>
-                    <a href={dhTask.result_url} download>
-                      下载去字幕成品（clean.mp4）
-                    </a>
-                  </li>
-                </ul>
-              ) : null}
-            </div>
-          ) : null}
-
           {dhConfirm ? (
             <DehardsubConfirmModal
               previewSrc={dhConfirm.previewSrc}
@@ -3654,6 +3645,11 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
                           {copy.jobCancel}
                         </button>
                       ) : null}
+                      {localOpenButtons(
+                        lead?.job_id,
+                        "try-history-group-btn",
+                        lead ? firstProductRel(lead.job_id) : null
+                      )}
                     </div>
                   </div>
                   {showProgress && !gOpen ? (
@@ -3733,6 +3729,11 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
                                     {copy.jobRetry}
                                   </button>
                                 ) : null}
+                                {localOpenButtons(
+                                  j.job_id,
+                                  "try-batch-job-btn",
+                                  firstProductRel(j.job_id)
+                                )}
                               </div>
                             </div>
                             {rowProgress ? (
@@ -3840,6 +3841,7 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
               {doneGroups.map((group) => {
                 const gOpen = expandedGroupKeys.has(group.key);
                 const statusChips = groupStatusChips(group.jobs, copy);
+                const lead = group.jobs[0];
                 return (
                   <li key={group.key} className={`try-history-group${gOpen ? " detail-open" : ""}`}>
                     <div className="try-history-group-head">
@@ -3911,6 +3913,11 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
                         >
                           {copy.jobDelete}
                         </button>
+                        {localOpenButtons(
+                          lead?.job_id,
+                          "try-history-group-btn",
+                          lead ? firstProductRel(lead.job_id) : null
+                        )}
                       </div>
                     </div>
                     {gOpen ? (
@@ -3969,6 +3976,11 @@ export function TryForm({ locale, copy }: { locale: Locale; copy: TryCopy }) {
                                   >
                                     {copy.jobDelete}
                                   </button>
+                                  {localOpenButtons(
+                                    j.job_id,
+                                    "try-batch-job-btn",
+                                    firstProductRel(j.job_id)
+                                  )}
                                 </div>
                               </div>
                               {j.updated_sec_ago != null ? (

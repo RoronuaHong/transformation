@@ -2,12 +2,16 @@
 
 from __future__ import annotations
 
+import ipaddress
 import json
+import os
 import shutil
+import socket
 import threading
 import time
 import uuid
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from discover.content_db import ContentDB
 from discover.export_site import main as export_main
@@ -1038,6 +1042,39 @@ def resolve_try_pack_file(job_id: int, rel: str) -> tuple[Path, str, str]:
         ".wav": "audio/wav",
     }.get(suffix, "application/octet-stream")
     return path, media, path.name
+
+
+def resolve_job_work_dir(job_id: int) -> Path:
+    """Resolve a job's pack work_dir (directory, no client-supplied path)."""
+    queue = QueueDB()
+    try:
+        job = queue.get_job(int(job_id))
+        if job is None:
+            raise FileNotFoundError("job not found")
+        work = _work_dir(job["platform"], job["video_id"]).resolve()
+        base = WORK_ROOT.resolve()
+        if work != base and base not in work.parents:
+            raise ValueError("work_dir escapes WORK_ROOT")
+        return work
+    finally:
+        queue.close()
+
+
+def primary_product_rel(job_id: int) -> str | None:
+    """Pick the job's primary product rel (no client-supplied path)."""
+    from workflows import workflow_products
+
+    queue = QueueDB()
+    try:
+        job = queue.get_job(int(job_id))
+        if job is None:
+            return None
+        work = _work_dir(job["platform"], job["video_id"])
+        wf = _job_workflow(job)
+        products = workflow_products(work, wf) if wf else []
+        return products[0]["rel"] if products else None
+    finally:
+        queue.close()
 
 
 def build_try_pack_zip(job_id: int) -> tuple[bytes, str]:
@@ -2558,6 +2595,54 @@ def job_snapshot(job_id: int) -> dict:
             content.close()
 
 
+def _hls_host_error(url: str) -> str | None:
+    """Best-effort SSRF guard for user-supplied HLS URLs.
+
+    Local HLS sources can be enabled explicitly with VITUAL_ALLOW_PRIVATE_MEDIA_HOSTS=1.
+    DNS is resolved here only for validation; yt-dlp/ffmpeg resolve again when probing.
+    """
+    if os.environ.get("VITUAL_ALLOW_PRIVATE_MEDIA_HOSTS", "").strip().lower() in {
+        "1", "true", "yes", "on"
+    }:
+        return None
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return "invalid media URL"
+    if parts.scheme.lower() not in {"http", "https"}:
+        return "only http/https media URLs are allowed"
+    if parts.username or parts.password:
+        return "media URLs with credentials are not allowed"
+    host = (parts.hostname or "").rstrip(".").lower()
+    if not host:
+        return "media URL host is missing"
+    try:
+        port = parts.port
+    except ValueError:
+        return "invalid media URL port"
+    addrs: list[ipaddress.IPv4Address | ipaddress.IPv6Address]
+    try:
+        addrs = [ipaddress.ip_address(host)]
+    except ValueError:
+        try:
+            infos = socket.getaddrinfo(host, port or None, type=socket.SOCK_STREAM)
+        except OSError:
+            return "cannot resolve media URL host"
+        addrs = []
+        for info in infos:
+            try:
+                addr = ipaddress.ip_address(info[4][0])
+            except ValueError:
+                continue
+            if addr not in addrs:
+                addrs.append(addr)
+        if not addrs:
+            return "cannot resolve media URL host"
+    if any(not addr.is_global for addr in addrs):
+        return "private/local media hosts are blocked"
+    return None
+
+
 def probe_url_duration(url: str) -> dict:
     """Probe URL: duration + whether cookies are required/usable for try form."""
     from fetch_media import resolve_cookies_file
@@ -2569,6 +2654,10 @@ def probe_url_duration(url: str) -> dict:
         platform, video_id = parse_url(url)
     except ValueError as e:
         return {"ok": False, "error": str(e)}
+    if platform == "hls":
+        err = _hls_host_error(url)
+        if err:
+            return {"ok": False, "error": err, "platform": platform, "video_id": video_id}
 
     cookies_required = bool((COOKIE_POLICY.get(platform) or {}).get("required"))
     cookies_present = resolve_cookies_file() is not None
@@ -2669,6 +2758,7 @@ def probe_url_duration(url: str) -> dict:
             "no_warnings": True,
             "skip_download": True,
             "noplaylist": True,
+            "socket_timeout": 10,
         }
         cf = resolve_cookies_file()
         if cf is not None:
@@ -2731,6 +2821,11 @@ def probe_urls(urls: list[str], *, pasted_cookies: str | None = None) -> dict:
         except ValueError as e:
             invalid.append({"url": url, "error": str(e)})
             continue
+        if platform == "hls":
+            err = _hls_host_error(url)
+            if err:
+                invalid.append({"url": url, "error": err})
+                continue
         valid.append(url)
         counts[platform] = counts.get(platform, 0) + 1
 
@@ -2820,6 +2915,15 @@ def submit_urls(
     valid = probe.get("valid_urls") or []
     if not valid:
         return {"ok": False, "error": probe.get("message") or "no valid urls"}
+    for url in valid:
+        try:
+            platform, _ = parse_url(url)
+        except ValueError:
+            continue
+        if platform == "hls":
+            err = _hls_host_error(url)
+            if err:
+                return {"ok": False, "error": f"{err}: {url}"}
 
     entry_by_url: dict[str, dict] = {}
     for raw in entries or []:
@@ -2928,6 +3032,10 @@ def submit_url(
         platform, video_id = parse_url(url)
     except ValueError as e:
         return {"ok": False, "error": str(e)}
+    if platform == "hls":
+        err = _hls_host_error(url)
+        if err:
+            return {"ok": False, "error": err}
 
     sid = (sessionid or "").strip()
     if sid:
@@ -3177,6 +3285,7 @@ def _prepare_upload(file_bytes: bytes, filename: str) -> tuple[Path, str]:
                 whisper_wav_cmd(ffmpeg, src, wav),
                 check=True,
                 capture_output=True,
+                timeout=900,
             )
         except subprocess.CalledProcessError:
             # Audio extraction failed despite a reported stream: keep going
@@ -3199,6 +3308,7 @@ def _prepare_upload(file_bytes: bytes, filename: str) -> tuple[Path, str]:
                 ],
                 check=True,
                 capture_output=True,
+                timeout=900,
             )
         else:
             shutil.copy2(src, target)

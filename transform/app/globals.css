@@ -3647,6 +3647,8 @@ html[data-theme="dark"] .theme-toggle-track {
   display: flex;
   flex: none;
   align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 0.35rem;
 }
 
@@ -3817,29 +3819,6 @@ html[data-theme="dark"] .theme-toggle-track {
   padding: 1.1rem 1.15rem 1.35rem;
   border-top: 1px solid var(--line);
   background: color-mix(in srgb, var(--tile) 35%, var(--paper));
-}
-
-.try-derived {
-  margin: 0.75rem 0 0;
-}
-
-.try-derived-title {
-  margin: 0 0 0.35rem;
-  font-size: 0.86rem;
-  font-weight: 650;
-}
-
-.try-derived ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  gap: 0.3rem;
-}
-
-.try-derived a {
-  color: var(--primary);
-  font-size: 0.88rem;
 }
 
 .remix-player {

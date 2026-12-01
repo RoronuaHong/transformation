@@ -306,7 +306,7 @@ export function getArticle(topic: string, slug: string): SampleArticle | undefin
 }
 
 export function siteOrigin(): string {
-  return process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  return process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3401";
 }
 
 export function previewPoints(article: SampleArticle, locale: Locale): KeyPoint[] {

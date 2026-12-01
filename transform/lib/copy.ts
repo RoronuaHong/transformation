@@ -129,6 +129,8 @@ export type TryCopy = {
   jobRetry: string;
   jobDelete: string;
   jobDeleteConfirm: string;
+  openFile: string;
+  openFolder: string;
   queuePause: string;
   queueResume: string;
   queuePaused: string;
@@ -696,6 +698,8 @@ const en: UiCopy = {
     jobRetry: "Retry",
     jobDelete: "Delete",
     jobDeleteConfirm: "Delete {n} finished task(s) for “{name}”? Only the queue record is removed; files and notes are kept.",
+    openFile: "Open file",
+    openFolder: "Open folder",
     queuePause: "Pause queue",
     queueResume: "Resume queue",
     queuePaused: "Queue paused — running jobs finish, then no new jobs start.",
@@ -1257,6 +1261,8 @@ const zh: UiCopy = {
     jobRetry: "重跑",
     jobDelete: "删除",
     jobDeleteConfirm: "删除「{name}」下的 {n} 条已完成任务？只移除队列记录，文件和笔记保留。",
+    openFile: "打开文件",
+    openFolder: "打开所在文件夹",
     queuePause: "暂停队列",
     queueResume: "继续队列",
     queuePaused: "队列已暂停 — 进行中的任务跑完后不再启动新任务。",
@@ -1804,6 +1810,8 @@ const zhHant: UiCopy = {
     jobRetry: "重跑",
     jobDelete: "刪除",
     jobDeleteConfirm: "刪除「{name}」下的 {n} 條已完成任務？只移除佇列記錄，檔案和筆記保留。",
+    openFile: "開啟檔案",
+    openFolder: "開啟所在資料夾",
     queuePause: "暫停佇列",
     queueResume: "繼續佇列",
     queuePaused: "佇列已暫停 — 進行中的任務跑完後不再啟動新任務。",

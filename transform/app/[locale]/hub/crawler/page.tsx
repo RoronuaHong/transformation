@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import CrawlerConsole from "@/components/CrawlerConsole";
+import { LazyCrawlerConsole } from "@/components/lazy/HubLazyPanels";
 import { isLocale, type Locale } from "@/lib/locales";
 
 export async function generateMetadata({
@@ -22,5 +22,5 @@ export default async function CrawlerPage({
   if (!isLocale(raw)) notFound();
   const _locale = raw as Locale;
   void _locale;
-  return <CrawlerConsole />;
+  return <LazyCrawlerConsole />;
 }

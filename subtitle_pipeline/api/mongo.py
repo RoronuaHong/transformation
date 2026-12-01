@@ -37,6 +37,9 @@ class MongoStore:
             [("platform", ASCENDING), ("video_id", ASCENDING)],
             unique=True,
         )
+        # list_links() sorts by updated_at DESC; without this index Mongo
+        # scans the whole collection and sorts in memory on every poll.
+        self.links.create_index([("updated_at", DESCENDING)])
         self.logs.create_index([("ts", DESCENDING)])
         self.alerts.create_index([("ts", DESCENDING)])
         self.alerts.create_index([("acked", ASCENDING)])

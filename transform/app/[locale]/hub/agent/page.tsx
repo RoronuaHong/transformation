@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { HubAgentPanel } from "@/components/HubAgentPanel";
+import { LazyHubAgentPanel } from "@/components/lazy/HubLazyPanels";
 import { siteOrigin } from "@/lib/content";
 import { t } from "@/lib/copy";
 import { isLocale, locales, type Locale } from "@/lib/locales";
@@ -38,7 +38,7 @@ export default async function HubAgentPage({
   const copy = t(locale).hub;
   return (
     <main className="home-page">
-      <HubAgentPanel copy={copy} />
+      <LazyHubAgentPanel copy={copy} />
     </main>
   );
 }

@@ -146,25 +146,50 @@ export function RemixPlayer({
 
     let raf = 0;
     const tick = () => {
-      if (!el.paused && !el.ended) onTime();
+      if (el.paused || el.ended) {
+        raf = 0;
+        return;
+      }
+      onTime();
       raf = requestAnimationFrame(tick);
     };
-    raf = requestAnimationFrame(tick);
+    const startTicker = () => {
+      if (!raf) raf = requestAnimationFrame(tick);
+    };
+    const stopTicker = () => {
+      if (raf) cancelAnimationFrame(raf);
+      raf = 0;
+    };
+    const onPlay = () => {
+      onTime();
+      startTicker();
+    };
+    const onPause = () => {
+      onTime();
+      stopTicker();
+    };
+    const onEnded = () => {
+      onTime();
+      stopTicker();
+    };
 
     el.addEventListener("timeupdate", onTime);
     el.addEventListener("seeked", onTime);
-    el.addEventListener("pause", onTime);
-    el.addEventListener("play", onTime);
+    el.addEventListener("pause", onPause);
+    el.addEventListener("play", onPlay);
+    el.addEventListener("ended", onEnded);
+    if (!el.paused && !el.ended) startTicker();
     onTime();
 
     return () => {
-      if (raf) cancelAnimationFrame(raf);
+      stopTicker();
       unbindTrack?.();
       el.textTracks.removeEventListener("addtrack", attach);
       el.removeEventListener("timeupdate", onTime);
       el.removeEventListener("seeked", onTime);
-      el.removeEventListener("pause", onTime);
-      el.removeEventListener("play", onTime);
+      el.removeEventListener("pause", onPause);
+      el.removeEventListener("play", onPlay);
+      el.removeEventListener("ended", onEnded);
     };
   }, [src, cues, vttUrl]);
 

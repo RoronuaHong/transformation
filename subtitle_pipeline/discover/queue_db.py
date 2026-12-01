@@ -50,6 +50,12 @@ CREATE TABLE IF NOT EXISTS jobs (
 CREATE INDEX IF NOT EXISTS idx_jobs_status_score
   ON jobs(status, priority, score DESC);
 
+CREATE INDEX IF NOT EXISTS idx_jobs_status_priority_created
+  ON jobs(status, priority, created_at);
+
+CREATE INDEX IF NOT EXISTS idx_jobs_status_priority_updated
+  ON jobs(status, priority, updated_at);
+
 CREATE TABLE IF NOT EXISTS job_steps (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   job_id INTEGER NOT NULL,
@@ -126,6 +132,16 @@ class QueueDB:
         self._ensure_workflow_unique()
         self._conn.execute(
             "CREATE INDEX IF NOT EXISTS idx_jobs_pack ON jobs(pack_id, created_at ASC)"
+        )
+        # Composite indexes for the hot status/priority-ordered queries.
+        # IF NOT EXISTS keeps this idempotent and safe for existing DBs.
+        self._conn.execute(
+            "CREATE INDEX IF NOT EXISTS idx_jobs_status_priority_created "
+            "ON jobs(status, priority, created_at)"
+        )
+        self._conn.execute(
+            "CREATE INDEX IF NOT EXISTS idx_jobs_status_priority_updated "
+            "ON jobs(status, priority, updated_at)"
         )
 
     def _unique_covers_workflow(self) -> bool:
@@ -235,6 +251,10 @@ class QueueDB:
             ALTER TABLE jobs_wf RENAME TO jobs;
             CREATE INDEX IF NOT EXISTS idx_jobs_status_score
               ON jobs(status, priority, score DESC);
+            CREATE INDEX IF NOT EXISTS idx_jobs_status_priority_created
+              ON jobs(status, priority, created_at);
+            CREATE INDEX IF NOT EXISTS idx_jobs_status_priority_updated
+              ON jobs(status, priority, updated_at);
             CREATE INDEX IF NOT EXISTS idx_jobs_pack
               ON jobs(pack_id, created_at ASC);
             """

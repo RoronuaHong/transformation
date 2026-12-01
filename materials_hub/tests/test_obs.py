@@ -130,6 +130,26 @@ def test_aggregate_from_logs_crosses_processes():
         _clean(d)
 
 
+def test_aggregate_cache_includes_log_dir():
+    d1 = _tmp()
+    d2 = None
+    try:
+        obs.record("search", duration_ms=10.0)
+        assert obs.aggregate_from_logs(days=1)["search"]["count"] == 1
+        d2 = tempfile.mkdtemp()
+        obs.LOG_DIR = d2
+        obs.record("http", duration_ms=5.0)
+        agg = obs.aggregate_from_logs(days=1)
+        assert "http" in agg
+        assert "search" not in agg
+    finally:
+        obs.LOG_DIR = _ORIG_LOG_DIR
+        obs.reset()
+        shutil.rmtree(d1, ignore_errors=True)
+        if d2:
+            shutil.rmtree(d2, ignore_errors=True)
+
+
 def test_new_id_unique():
     ids = {obs.new_id() for _ in range(100)}
     assert len(ids) == 100

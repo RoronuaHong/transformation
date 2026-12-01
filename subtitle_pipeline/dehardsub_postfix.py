@@ -10,6 +10,8 @@
     3. 字幕带压黑块：dialogue 框内 clean 相对 source 出现成片压暗（字形/环带
        的暗连通块）。用同帧环带中值回填该块。
 - 修复只改检测到的帧/区域，其余帧原样透传；保留源音轨。
+- dialogue 字幕残留只检测不修复（整框 NS 破坏动态画面，已否决）；
+  真正去字走 dehardsub_lama_glyph.py 从 source 重新出片。
 - opt-out 开关 VITUAL_DEHARDSUB_POSTFIX=0 可关闭（默认开）。
 
 入口：
@@ -127,6 +129,7 @@ def _scan_detections(
     wm_hits: list[tuple[int, int]] = []
     bright_hits: list[tuple[int, int]] = []
     dark_hits: list[int] = []
+    text_residual_hits: list[int] = []
     src_n = 0
     clean_n = 0
     fi = 0
@@ -182,12 +185,17 @@ def _scan_detections(
                 continue
             wm_hits.append((fi, bi))
 
-        if dark_enabled and dialogue:
+        if dialogue:
             x0, y0, x1, y1 = _clamp_box(dialogue, H, W)
             if x1 > x0 and y1 > y0:
-                mask = _dark_blob_mask(_gray(s[y0:y1, x0:x1]), _gray(c[y0:y1, x0:x1]))
-                if mask is not None and int((mask > 0).sum()) >= max(40, int(mask.size * 0.004)):
-                    dark_hits.append(fi)
+                if dark_enabled:
+                    mask = _dark_blob_mask(_gray(s[y0:y1, x0:x1]), _gray(c[y0:y1, x0:x1]))
+                    if mask is not None and int((mask > 0).sum()) >= max(40, int(mask.size * 0.004)):
+                        dark_hits.append(fi)
+                # 亮字残留：源框内有亮字簇，clean 同位置仍亮（字幕没擦掉）。
+                # 用颜色无关的高对比亮像素 + 连通块，适配黄字/白字/任意颜色。
+                if _dialogue_text_residual(_gray(s[y0:y1, x0:x1]), _gray(c[y0:y1, x0:x1])):
+                    text_residual_hits.append(fi)
         fi += 1
     cs.release(); cc.release()
     return {
@@ -195,6 +203,7 @@ def _scan_detections(
         "watermark_hits": wm_hits,
         "bright_hits": bright_hits,
         "dark_hits": dark_hits,
+        "text_residual_hits": text_residual_hits,
         "source_frames": src_n,
         "clean_frames": clean_n,
     }
@@ -266,6 +275,39 @@ def detect_bright_watermark_residual(source: str | Path, clean: str | Path,
     if not watermarks:
         return []
     return _scan_detections(source, clean, watermarks, None, False)["bright_hits"]
+
+
+def _dialogue_text_residual(gs: np.ndarray, gc: np.ndarray) -> bool:
+    """dialogue 框内字幕残留：source 有高对比亮字簇，clean 同位置仍然亮。
+
+    颜色无关（黄字/白字/任意颜色），用灰度高对比 + 笔画成行：
+      - source 框内亮笔画（>中值+35 且绝对>120）成簇；
+      - clean 同位置仍有相当比例的亮笔画 → 字没擦掉。
+    完全擦净后 clean 框内亮笔画占比会骤降；原画纹理不会"恰好"在 source
+    亮字位置上同比例保留。阈值相对同帧两框，不含视频特定值。
+    """
+    if gs.size < 200 or float(gs.std()) < 12:
+        return False
+    # 只处理"字幕卡"（纯色暗底 + 亮字）：动态画面帧的框内是丰富场景，
+    # 高对比亮像素是人物/物体，不能当残留（实测误报率 100%）。
+    if float((gs < 45).mean()) < 0.5:
+        return False
+    s_med = float(np.median(gs))
+    s_ink = (gs > s_med + 35) & (gs > 120)
+    n_s = int(s_ink.sum())
+    if n_s < 40:
+        return False
+    # 字幕字是"多个小笔画"：>=4 个中等连通块(面积 8..600)。
+    # 单个大亮团（灯/衣服/黄色物体）不满足，避免整框 NS 把物体抹成亮斑。
+    ink_u8 = s_ink.astype(np.uint8) * 255
+    n_lab, _lab, st, _cen = cv2.connectedComponentsWithStats(ink_u8, 8)
+    comps = [int(st[k, 4]) for k in range(1, n_lab) if 8 <= int(st[k, 4]) <= 600]
+    if len(comps) < 4:
+        return False
+    c_med = float(np.median(gc))
+    c_ink = (gc > max(c_med + 30, 105))
+    overlap = int((s_ink & c_ink).sum())
+    return overlap >= max(25, n_s * 0.35)
 
 
 def _dark_blob_mask(gs: np.ndarray, gc: np.ndarray) -> np.ndarray | None:
@@ -527,6 +569,7 @@ def run_postfix(source: str | Path, clean: str | Path, out: str | Path,
     stats: dict[str, Any] = {
         "cut_repeat_frames": [], "watermark_smear": [],
         "bright_watermark_residual": [], "dark_patch_frames": [],
+        "dialogue_text_residual": [],
         "engine": "postfix", "source": str(source), "clean_in": str(clean), "out": str(out),
     }
     dialogue, watermarks = _load_boxes(regions_path)
@@ -540,10 +583,11 @@ def run_postfix(source: str | Path, clean: str | Path, out: str | Path,
         wm_hits = scan["watermark_hits"]
         bright_hits = scan["bright_hits"]
         dark_frames = scan["dark_hits"] if dark_enabled else []
+        text_residual_frames = scan["text_residual_hits"]
         src_n, clean_n = scan["source_frames"], scan["clean_frames"]
     except Exception as exc:
         stats["scan_error"] = str(exc)
-        cut_frames, wm_hits, bright_hits, dark_frames = [], [], [], []
+        cut_frames, wm_hits, bright_hits, dark_frames, text_residual_frames = [], [], [], [], []
         src_n = _count_frames_cv2(source)
         clean_n = _count_frames_cv2(clean)
 
@@ -564,12 +608,15 @@ def run_postfix(source: str | Path, clean: str | Path, out: str | Path,
     stats["watermark_smear"] = [[f, bi] for f, bi in wm_hits]
     stats["bright_watermark_residual"] = [[f, bi] for f, bi in bright_hits]
     stats["dark_patch_frames"] = dark_frames
+    stats["dialogue_text_residual"] = text_residual_frames
     print(f"[postfix] detected: cut={cut_frames} wm={wm_hits[:20]}({len(wm_hits)}) "
           f"bright={bright_hits[:20]}({len(bright_hits)}) "
           f"dark={dark_frames[:20]}({len(dark_frames)}) "
+          f"text_residual={text_residual_frames[:20]}({len(text_residual_frames)}) "
           f"frames={src_n}/{clean_n} align={alignment}", flush=True)
 
     cut_set = set(cut_frames)
+    text_residual_set = set(text_residual_frames)
     wm_by_frame: dict[int, list[int]] = {}
     for f, bi in wm_hits:
         wm_by_frame.setdefault(f, []).append(bi)
@@ -578,7 +625,7 @@ def run_postfix(source: str | Path, clean: str | Path, out: str | Path,
         bright_by_frame.setdefault(f, []).append(bi)
     dark_set = set(dark_frames)
 
-    if not (cut_set or wm_by_frame or bright_by_frame or dark_set) and alignment == "ok":
+    if not (cut_set or wm_by_frame or bright_by_frame or dark_set or text_residual_set) and alignment == "ok":
         # 无瑕疵且帧数一致：直接复制（保留音轨）
         import shutil
         shutil.copy2(clean, out)
@@ -595,7 +642,7 @@ def run_postfix(source: str | Path, clean: str | Path, out: str | Path,
                          (int(cc.get(3)), int(cc.get(4))))
     H = W = None
     fi = 0
-    cut_done = 0; wm_done = 0; bright_done = 0; dark_done = 0
+    cut_done = 0; wm_done = 0; bright_done = 0; dark_done = 0; text_residual_done = 0
     for fi, (s, c) in enumerate(zip(_limited_frames(cs, target), _limited_frames(cc, target))):
         if H is None:
             H, W = c.shape[:2]
@@ -625,6 +672,12 @@ def run_postfix(source: str | Path, clean: str | Path, out: str | Path,
                         continue
                     cur = _ns_source_box(cur, watermarks[bi])
                     bright_done += 1
+        # 字幕残留：只记录，不修复。
+        # 整框 NS 曾用于补擦，但逐帧核对（BV1W1t86wEg7，296 帧）证明它会把
+        # 动态画面抹成黑块（286 帧梯度损失 >50%），属破坏性修复，已否决。
+        # 需要真正去字时从 source 走 dehardsub_lama_glyph.py 重新出片。
+        if fi in text_residual_set and dialogue:
+            text_residual_done += 1
         # 压黑块：环带中值回填
         if fi in dark_set and dialogue:
             x0, y0, x1, y1 = _clamp_box(dialogue, H, W)
@@ -661,11 +714,12 @@ def run_postfix(source: str | Path, clean: str | Path, out: str | Path,
 
     stats.update({"cut_fixed": cut_done, "wm_fixed": wm_done,
                   "bright_fixed": bright_done, "dark_fixed": dark_done,
+                  "text_residual_fixed": text_residual_done,
                   "cut_watermark_donor_fixed": donor_fixed,
                   "cut_watermark_ns_fallback": ns_fixed,
                   "frames": written, "output_frames": written})
     print(f"[postfix] done: cut={cut_done} wm={wm_done} bright={bright_done} "
-          f"dark={dark_done} frames={written} → {out}", flush=True)
+          f"dark={dark_done} text_residual={text_residual_done} frames={written} → {out}", flush=True)
     if stats_out:
         Path(stats_out).write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding="utf-8")
     return stats

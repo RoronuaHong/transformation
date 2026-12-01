@@ -413,6 +413,7 @@ function highlightText(text: string, kw: string): ReactNode {
 }
 
 const SUBS_PAGE = 300; // 长字幕分页渲染,避免一次挂几千 DOM 节点
+const SYS_TAG_RE = /^(sp|bilibili|job:|type:|parent:|role:|lang:|asr|demux|upload)/;
 
 const CAP_LANG: Record<string, string> = {
   zh: "中文", "zh-Hant": "繁中", en: "英文", vi: "越南文", ja: "日文", ko: "韩文",
@@ -741,6 +742,8 @@ const HubCard = memo(function HubCard({ m, copy, kindLabel, tagLabelMap, locale,
   // 整卡一点开详情:hub-card-body::after 铺满 article(含缩略图左右空白);
   // 选/删/藏 z-index 更高;视频画面叠在 stretch 之上保留 hover 预览。
   const open = () => onOpen(m);
+  // 同一张卡片只算一次子分面徽标（此前 length 判断 + map 各算一遍）。
+  const badges = facetBadges(m);
   return (
     <article className={"hub-card" + (selected ? " selected" : "")}>
       <div className="hub-thumb">
@@ -857,9 +860,9 @@ const HubCard = memo(function HubCard({ m, copy, kindLabel, tagLabelMap, locale,
         onClick={open}
       >
         <strong title={displayName(m)}>{displayName(m)}</strong>
-        {facetBadges(m).length > 0 && (
+        {badges.length > 0 && (
           <span className="hub-card-badges">
-            {facetBadges(m).map((b) => (
+            {badges.map((b) => (
               <span key={b.label} className="hub-mini-badge" title={copy[b.label]}>
                 <span aria-hidden="true">{b.icon}</span> {copy[b.label]}
               </span>
@@ -1484,7 +1487,7 @@ export function MaterialsHub({ copy }: { copy: HubCopy }) {
     } catch {
       /* 保留上一次的 stats/tags,不让一次失败清空分面 */
     }
-  }, [locale, copy.error]);
+  }, [locale]);
 
   // 完整刷新(上传/删除/保存后调用):查询 + 全局元信息一起并行拉。
   const load = useCallback(async () => {
@@ -1728,7 +1731,6 @@ export function MaterialsHub({ copy }: { copy: HubCopy }) {
   });
   // 标签分业务/系统:系统标签来自流水线内部(sp/bilibili/job:/type:/parent:/role:/lang:/asr/demux/upload),默认收起
   // album: 在「我的合集」专区展示,不进普通业务标签列表。
-  const SYS_TAG_RE = /^(sp|bilibili|job:|type:|parent:|role:|lang:|asr|demux|upload)/;
   const bizTags = useMemo(
     () => (tags || []).filter((t) => !SYS_TAG_RE.test(t.tag) && !t.tag.startsWith("album:")),
     [tags],
@@ -1844,7 +1846,7 @@ export function MaterialsHub({ copy }: { copy: HubCopy }) {
     }
   }, [kind, tag, formSel, topicSel, usageSel]);
 
-  async function onUpload(files: FileList | null) {
+  const onUpload = useCallback(async (files: FileList | null) => {
     if (!files?.length) return;
     let added = 0;
     let dup = 0;
@@ -1884,7 +1886,7 @@ export function MaterialsHub({ copy }: { copy: HubCopy }) {
     setPage(1);
     await Promise.all([load(), loadPending()]);
     if (fileRef.current) fileRef.current.value = "";
-  }
+  }, [copy.tooLarge, copy.uploading, copy.uploadSummary, load, loadPending, maxUp, upForm, upTopics, upUsage]);
 
   async function saveDetail() {
     if (!detail) return;
